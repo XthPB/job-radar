@@ -1,7 +1,72 @@
 {
-  "generated_at": "2026-11-28T11:03:11.153913+00:00",
-  "count": 33667,
+  "generated_at": "2026-11-28T19:00:08.841566+00:00",
+  "count": 33656,
   "postings": [
+    {
+      "uid": "workday:barclays:/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137728-1",
+      "company": "Barclays",
+      "title": "Software Engineer - AI",
+      "location": "Pune, Gera Commerzone SEZ",
+      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137728-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "bank",
+        "uk"
+      ],
+      "first_seen": "2026-11-28T19:00:08.841566+00:00",
+      "last_seen": "2026-11-28T19:00:08.841566+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:hpe:/job/Kondapur-Telangana-India/Software-Quality-Assurance-Engineer--ITOM-_1216951-1",
+      "company": "HPE",
+      "title": "Software Quality Assurance Engineer (ITOM)",
+      "location": "Kondapur, Telangana, India",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Kondapur-Telangana-India/Software-Quality-Assurance-Engineer--ITOM-_1216951-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-28T19:00:08.841566+00:00",
+      "last_seen": "2026-11-28T19:00:08.841566+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:eeho:351449",
+      "company": "Oracle",
+      "title": "Support Engineer 1",
+      "location": "BENGALURU, KARNATAKA, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351449",
+      "ats": "oraclecloud",
+      "posted_at": "2026-11-25",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-28T19:00:08.841566+00:00",
+      "last_seen": "2026-11-28T19:00:08.841566+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:marvell:/job/Hsinchu-City/Intern--Product-and-Testing-Engineering--SiPho-and-Optical-Module-_2604619",
+      "company": "Marvell",
+      "title": "Intern, Product and Testing Engineering (SiPho and Optical Module)",
+      "location": "Hsinchu City",
+      "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hsinchu-City/Intern--Product-and-Testing-Engineering--SiPho-and-Optical-Module-_2604619",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "internship",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-28T19:00:08.841566+00:00",
+      "last_seen": "2026-11-28T19:00:08.841566+00:00",
+      "active": true
+    },
     {
       "uid": "oraclecloud:fa-evmr-saasfaprod1:42026",
       "company": "Nokia",
@@ -6327,23 +6392,6 @@
       "title": "Private Cloud OpenShift DevOps Engineer",
       "location": "2 Locations",
       "url": "https://rbs.wd3.myworkdayjobs.com/en-US/RBS/job/Edinburgh/Private-Cloud-Openshift-DevOps-Engineer_R-00288040-1",
-      "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "uk"
-      ],
-      "first_seen": "2026-11-26T20:19:17.112460+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:rbs:/job/Bengaluru/MS-Dynamics-365-Engineer--AVP_R-00288523",
-      "company": "NatWest Group",
-      "title": "MS Dynamics 365 Engineer, AVP",
-      "location": "3 Locations",
-      "url": "https://rbs.wd3.myworkdayjobs.com/en-US/RBS/job/Bengaluru/MS-Dynamics-365-Engineer--AVP_R-00288523",
       "ats": "workday",
       "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
@@ -17594,22 +17642,6 @@
       "title": "Software Development Consultant (Cerner Command Language)",
       "location": "BENGALURU, KARNATAKA, India",
       "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351506",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-25",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-25T19:28:33.876852+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:eeho:351580",
-      "company": "Oracle",
-      "title": "Platform Software Engineer 2",
-      "location": "Kansas City, MO, United States",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351580",
       "ats": "oraclecloud",
       "posted_at": "2026-11-25",
       "category": "full-time",
@@ -67793,22 +67825,6 @@
       "active": true
     },
     {
-      "uid": "workday:marvell:/job/Taipei/Intern--Product-and-Testing-Engineering--SiPho-and-Optical-Module-_2604619",
-      "company": "Marvell",
-      "title": "Intern, Product and Testing Engineering (SiPho and Optical Module)",
-      "location": "Taipei",
-      "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Taipei/Intern--Product-and-Testing-Engineering--SiPho-and-Optical-Module-_2604619",
-      "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-18T20:01:34.870821+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:marvell:/job/Hsinchu-City/Intern--Test-Engineering_2603828",
       "company": "Marvell",
       "title": "Intern, Test Engineering",
@@ -68801,23 +68817,6 @@
       "tags": [
         "fintech",
         "bank"
-      ],
-      "first_seen": "2026-11-18T11:59:17.977791+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:barclays:/job/Pune-Gera-Commerzone-SEZ/Data-Engineer_JR-0000114792-1",
-      "company": "Barclays",
-      "title": "Data Engineer",
-      "location": "Pune, Gera Commerzone SEZ",
-      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Engineer_JR-0000114792-1",
-      "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "uk"
       ],
       "first_seen": "2026-11-18T11:59:17.977791+00:00",
       "last_seen": "2026-11-28T02:51:20.770039+00:00",
@@ -78950,6 +78949,22 @@
       "active": true
     },
     {
+      "uid": "workday:spgi:/job/Gurugram-Haryana/Apprentice--Client-Support_332888-1",
+      "company": "S&P Global",
+      "title": "Apprentice, Client Support",
+      "location": "Gurugram, Haryana",
+      "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Client-Support_332888-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "internship",
+      "tags": [
+        "fintech"
+      ],
+      "first_seen": "2026-11-17T13:56:56.585669+00:00",
+      "last_seen": "2026-11-28T19:00:08.841566+00:00",
+      "active": true
+    },
+    {
       "uid": "workday:broadridge:/job/Hyderabad-Hi-Tec-City/Implementation-Engineer_JR1085787",
       "company": "Broadridge",
       "title": "Implementation Engineer",
@@ -84388,6 +84403,23 @@
       ],
       "first_seen": "2026-11-16T22:23:10.286740+00:00",
       "last_seen": "2026-11-28T02:51:20.770039+00:00",
+      "active": true
+    },
+    {
+      "uid": "ashby:prior-labs:d494833a-3b94-4826-9545-591951a9c1e7",
+      "company": "Prior Labs",
+      "title": "Security Engineer",
+      "location": "Berlin",
+      "url": "https://jobs.ashbyhq.com/prior-labs/d494833a-3b94-4826-9545-591951a9c1e7",
+      "ats": "ashby",
+      "posted_at": "2026-11-16T16:22:50.995+00:00",
+      "category": "full-time",
+      "tags": [
+        "ai",
+        "europe"
+      ],
+      "first_seen": "2026-11-16T22:23:10.286740+00:00",
+      "last_seen": "2026-11-28T19:00:08.841566+00:00",
       "active": true
     },
     {
@@ -116789,22 +116821,6 @@
       "active": true
     },
     {
-      "uid": "workday:intel:/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0286550",
-      "company": "Intel",
-      "title": "Module Development Engineer",
-      "location": "US, Oregon, Hillsboro",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0286550",
-      "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-10T21:32:40.692689+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:intel:/job/US-New-Mexico-Albuquerque/WPM-NM-C4-Electroplating-Module-Engineer_JR0288660",
       "company": "Intel",
       "title": "WPM NM C4 Electroplating Module Engineer",
@@ -127287,11 +127303,11 @@
     {
       "uid": "greenhouse:axon:7816769003",
       "company": "Axon",
-      "title": "Software Engineer I",
+      "title": "Junior Android Developer ",
       "location": "Romania-Bucharest Office; Romania-Timisoara Office",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7816769003",
       "ats": "greenhouse",
-      "posted_at": "2026-11-20T14:12:41-05:00",
+      "posted_at": "2026-11-28T07:45:16-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -165725,22 +165741,6 @@
       "active": true
     },
     {
-      "uid": "workday:cisco:/job/North-Sydney-Australia/Solutions-Engineer---Splunk-Shared-Services--Sydney-_2028831-1",
-      "company": "Cisco",
-      "title": "Solutions Engineer - Splunk Shared Services (Sydney)",
-      "location": "North Sydney, Australia",
-      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/North-Sydney-Australia/Solutions-Engineer---Splunk-Shared-Services--Sydney-_2028831-1",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-02T16:39:53.549066+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:cisco:/job/Krakow-Poland/Early-in-Career-Software-Engineer--Webex-Media-Team_2030569",
       "company": "Cisco",
       "title": "Early in Career Software Engineer, Webex Media Team",
@@ -174811,22 +174811,6 @@
       "active": true
     },
     {
-      "uid": "workday:genpact:/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Engineering-Leader---Software-Development-Engineering-1_JR10033872",
-      "company": "Genpact",
-      "title": "Engineering Leader - Software Development Engineering",
-      "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
-      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Engineering-Leader---Software-Development-Engineering-1_JR10033872",
-      "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-30T09:14:58.784654+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:genpact:/job/1702-HS-Malaysia-Sunway-Geo-Tower-Jalan-Selangor-Malaysia/Data-Engineer---Data-Engineering-4A_JR10024825",
       "company": "Genpact",
       "title": "Data Engineer - Data Engineering 4A",
@@ -182994,22 +182978,6 @@
       "active": true
     },
     {
-      "uid": "workday:dxctechnology:/job/AUS---VIC---MELBOURNE/ADABAS-Database-Administrator-OR-an-ADABAS-Natural-Developer_51588595",
-      "company": "DXC Technology",
-      "title": "ADABAS Database Administrator OR an ADABAS Natural Developer",
-      "location": "AUS - VIC - MELBOURNE",
-      "url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/AUS---VIC---MELBOURNE/ADABAS-Database-Administrator-OR-an-ADABAS-Natural-Developer_51588595",
-      "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-29T00:30:37.880603+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:edel:22675",
       "company": "Fortinet",
       "title": "React JS Developer",
@@ -185264,23 +185232,6 @@
         "quant",
         "swe",
         "europe"
-      ],
-      "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:egug:26015724",
-      "company": "American Express",
-      "title": "Data Engineer II",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015724",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-26",
-      "category": "full-time",
-      "tags": [
-        "fintech",
-        "bank"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
       "last_seen": "2026-11-28T02:51:20.770039+00:00",
@@ -190240,22 +190191,6 @@
       "active": true
     },
     {
-      "uid": "workday:intel:/job/US-California-Folsom/GPU-Design-Verification-Engineer_JR0288428",
-      "company": "Intel",
-      "title": "GPU Design Verification Engineer",
-      "location": "US, California, Folsom",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Folsom/GPU-Design-Verification-Engineer_JR0288428",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-27T23:18:33.785892+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:intel:/job/US-New-Mexico-Albuquerque/C4-FBE-Metro-Module-Engineer-in-WPM-Organization_JR0286111-1",
       "company": "Intel",
       "title": "C4/FBE Metro Module Engineer in WPM Organization",
@@ -194925,22 +194860,6 @@
       "title": "AI CX Solutions Consultant -  5+yrs - AI tools, Python/Node.js",
       "location": "3 Locations",
       "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/AI-CX-Solutions-Consultant----5-yrs---AI-tools--Python-Nodejs_2027367-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-27T08:05:08.815542+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:cisco:/job/Bangalore-India/Cloud-Engineer----4-to-8yrs---Java--Python--AI-Tools--Distributed-Systems--Docker--Kubernetes_2025402-1",
-      "company": "Cisco",
-      "title": "Cloud Engineer -  4 to 8yrs - Java, Python, AI Tools, Distributed Systems, Docker, Kubernetes",
-      "location": "Bangalore, India",
-      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer----4-to-8yrs---Java--Python--AI-Tools--Distributed-Systems--Docker--Kubernetes_2025402-1",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -209578,22 +209497,6 @@
       "active": true
     },
     {
-      "uid": "workday:intel:/job/US-California-Santa-Clara/IP-Design-Verification-Engineer_JR0288395",
-      "company": "Intel",
-      "title": "IP Design Verification Engineer",
-      "location": "2 Locations",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/IP-Design-Verification-Engineer_JR0288395",
-      "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-22T23:45:02.424137+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:kla:/job/Boise-ID/Customer-Support-Engineer_2639641",
       "company": "KLA",
       "title": "Customer Support Engineer",
@@ -212105,7 +212008,7 @@
       "location": "Los Angeles, CA",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8191664",
       "ats": "greenhouse",
-      "posted_at": "2026-11-27T19:17:27-05:00",
+      "posted_at": "2026-11-28T07:18:48-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -229714,22 +229617,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:eeho:347343",
-      "company": "Oracle",
-      "title": "Support Engineer 2",
-      "location": "India",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/347343",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-25",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-19T21:36:45.430019+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:sec:/job/12100-Samsung-Blvd-Austin-TX-USA/Gas---Chemical-Systems---Reliability-Engineer_R121327",
       "company": "Samsung",
       "title": "Gas & Chemical Systems - Reliability Engineer",
@@ -238881,7 +238768,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-11-28T03:31:23-05:00",
+      "posted_at": "2026-11-28T11:31:26-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -246422,7 +246309,7 @@
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
       "ats": "greenhouse",
-      "posted_at": "2026-11-27T19:17:29-05:00",
+      "posted_at": "2026-11-28T07:18:51-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -256249,22 +256136,6 @@
       "title": "Test Development Engineering Technical Leader",
       "location": "Bangalore, India",
       "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Test-Development-Engineering-Technical-Leader_2026974",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-13T08:40:04.075056+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:cisco:/job/Vimercate-Italy/Optical-Engineering-Technical-Leader_2026104",
-      "company": "Cisco",
-      "title": "Optical Engineering Technical Leader",
-      "location": "Vimercate, Italy",
-      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Vimercate-Italy/Optical-Engineering-Technical-Leader_2026104",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -287005,23 +286876,6 @@
         "ai",
         "swe",
         "europe"
-      ],
-      "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true
-    },
-    {
-      "uid": "ashby:ema:1119c04d-6cbe-4edc-96f5-9cc3a6c16741",
-      "company": "Ema",
-      "title": "IT Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://jobs.ashbyhq.com/ema/1119c04d-6cbe-4edc-96f5-9cc3a6c16741",
-      "ats": "ashby",
-      "posted_at": "2026-10-05T13:28:47.942+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai",
-        "swe"
       ],
       "first_seen": "2026-10-05T18:37:17.354026+00:00",
       "last_seen": "2026-11-28T02:51:20.770039+00:00",
@@ -397668,24 +397522,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:abb:/job/Shanghai-Shanghai-China/Supplier-Quality---Development-Engineer_JR00042993",
-      "company": "ABB",
-      "title": "Supplier Quality & Development Engineer",
-      "location": "Shanghai, Shanghai, China",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Shanghai-Shanghai-China/Supplier-Quality---Development-Engineer_JR00042993",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-28T11:03:11.153913+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:abb:/job/Mannheim-Baden-Wurttemberg-Germany/MSc-or-BSc-Thesis---Internship--m-f-d--AI-for-Intent-Based-Networking_JR00043251-1",
       "company": "ABB",
       "title": "MSc or BSc Thesis / Internship (m/f/d) AI for Intent-Based Networking",
@@ -453803,23 +453639,6 @@
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-28T02:51:20.770039+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:nike:/job/Karnataka-India/Software-Engineer-II--ITC_R-86716",
-      "company": "Nike",
-      "title": "Software Engineer II, ITC",
-      "location": "Karnataka, India",
-      "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Software-Engineer-II--ITC_R-86716",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe"
       ],
@@ -514443,7 +514262,7 @@
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8194576",
       "ats": "greenhouse",
-      "posted_at": "2026-11-27T19:17:27-05:00",
+      "posted_at": "2026-11-28T07:18:47-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -526385,7 +526204,7 @@
       "location": "San Francisco, CA | New York City, NY",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5382750008",
       "ats": "greenhouse",
-      "posted_at": "2026-08-21T12:50:48-04:00",
+      "posted_at": "2026-11-28T09:37:00-05:00",
       "category": "full-time",
       "tags": [
         "ai",
@@ -526402,7 +526221,7 @@
       "location": "San Francisco, CA | New York City, NY",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5382744008",
       "ats": "greenhouse",
-      "posted_at": "2026-08-21T12:50:48-04:00",
+      "posted_at": "2026-11-28T09:36:24-05:00",
       "category": "full-time",
       "tags": [
         "ai",
@@ -531954,7 +531773,7 @@
       "location": "India",
       "url": "https://job-boards.greenhouse.io/bitgo/jobs/7429337002",
       "ats": "greenhouse",
-      "posted_at": "2026-11-27T05:39:58-05:00",
+      "posted_at": "2026-11-28T09:51:49-05:00",
       "category": "full-time",
       "tags": [
         "crypto"
@@ -553859,7 +553678,7 @@
       "location": "Hanoi OR Ho Chi Minh City",
       "url": "https://job-boards.greenhouse.io/worldquant/jobs/4665338006",
       "ats": "greenhouse",
-      "posted_at": "2026-09-22T04:07:31-04:00",
+      "posted_at": "2026-11-28T06:15:50-05:00",
       "category": "full-time",
       "tags": [
         "quant"
@@ -554291,7 +554110,7 @@
       "location": "Hanoi OR Ho Chi Minh City",
       "url": "https://job-boards.greenhouse.io/worldquant/jobs/4065713006",
       "ats": "greenhouse",
-      "posted_at": "2026-07-28T06:03:43-04:00",
+      "posted_at": "2026-11-28T06:18:06-05:00",
       "category": "full-time",
       "tags": [
         "quant"
