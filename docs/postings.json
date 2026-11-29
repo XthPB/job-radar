@@ -1,7 +1,220 @@
 {
-  "generated_at": "2026-11-29T17:00:31.989946+00:00",
-  "count": 33544,
+  "generated_at": "2026-11-29T23:13:12.948003+00:00",
+  "count": 33396,
   "postings": [
+    {
+      "uid": "gsgraphql:189476_GS_MID_CAREER",
+      "company": "Goldman Sachs",
+      "title": "Asset & Wealth Management-Data Engineer-Associate-Richardson",
+      "location": "Richardson",
+      "url": "https://higher.gs.com/roles/189476_GS_MID_CAREER",
+      "ats": "gsgraphql",
+      "posted_at": "2026-11-29T19:35:34.553Z",
+      "category": "full-time",
+      "tags": [
+        "bank",
+        "quant",
+        "swe"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "gsgraphql:189477_GS_MID_CAREER",
+      "company": "Goldman Sachs",
+      "title": "Asset & Wealth Management-Software Engineering-Associate-Richardson",
+      "location": "Richardson",
+      "url": "https://higher.gs.com/roles/189477_GS_MID_CAREER",
+      "ats": "gsgraphql",
+      "posted_at": "2026-11-29T17:02:13.518Z",
+      "category": "full-time",
+      "tags": [
+        "bank",
+        "quant",
+        "swe"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:recruitment.macquarie.com:25109",
+      "company": "Macquarie",
+      "title": "Lending Platform - Business Analysis",
+      "location": "Sydney Office",
+      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=25109",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "bank"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:spgi:/job/Mumbai-Maharastra/Index-Management---Summer-Intern_332665-1",
+      "company": "S&P Global",
+      "title": "Index Management - Summer Intern",
+      "location": "Mumbai, Maharastra",
+      "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Mumbai-Maharastra/Index-Management---Summer-Intern_332665-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "internship",
+      "tags": [
+        "fintech"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:spgi:/job/Mumbai-Maharastra/Index-Design-Intern_332682-1",
+      "company": "S&P Global",
+      "title": "Index Design Intern",
+      "location": "Mumbai, Maharastra",
+      "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Mumbai-Maharastra/Index-Design-Intern_332682-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "internship",
+      "tags": [
+        "fintech"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "smartrecruiters:deliveryhero:744000164188729",
+      "company": "Delivery Hero",
+      "title": "Tech Internship Program (They/She/He)",
+      "location": "Barcelona, es",
+      "url": "https://jobs.smartrecruiters.com/deliveryhero/744000164188729",
+      "ats": "smartrecruiters",
+      "posted_at": "2026-11-29T21:55:13.464Z",
+      "category": "internship",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:salesforce:/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439",
+      "company": "Salesforce",
+      "title": "Machine Learning Engineer - MTS",
+      "location": "3 Locations",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10616176",
+      "company": "Amazon",
+      "title": "Software Development Engineer III",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10616176/software-development-engineer-iii",
+      "ats": "amazon",
+      "posted_at": "2026-11-29",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:jobs.ea.com:216301",
+      "company": "Electronic Arts",
+      "title": "Technical Animation Intern",
+      "location": "Stockholm, Sweden",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Animation-Intern/216301",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "internship",
+      "tags": [
+        "gaming"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:micron:/job/Sanand---303A---ATSSDMOD-India/SNR-ENGINEER--PKG-RELIABILITY--Data-Science-and-AI-Focused-_JR115158",
+      "company": "Micron",
+      "title": "SNR ENGINEER, PKG RELIABILITY (Data Science and AI Focused)",
+      "location": "Sanand - 303A - AT/SSD/MOD, India",
+      "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/SNR-ENGINEER--PKG-RELIABILITY--Data-Science-and-AI-Focused-_JR115158",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:amat:/job/RehovotISR/Algorithm-Developer_R2630109",
+      "company": "Applied Materials",
+      "title": "Algorithm Developer",
+      "location": "Rehovot,ISR",
+      "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/RehovotISR/Algorithm-Developer_R2630109",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:fa-extu-saasfaprod1:4615",
+      "company": "Akamai",
+      "title": "Production Service Engineer II",
+      "location": "United States",
+      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4615",
+      "ats": "oraclecloud",
+      "posted_at": "2026-11-29",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "lever:mobileye:a26d63ee-55ae-4e81-b7c7-a600e723e8d2",
+      "company": "Mobileye",
+      "title": "Experienced Python Infrastructure Developer - Farm Infrastructure",
+      "location": "Jerusalem, Israel",
+      "url": "https://jobs.eu.lever.co/mobileye/a26d63ee-55ae-4e81-b7c7-a600e723e8d2",
+      "ats": "lever",
+      "posted_at": "2026-11-24T06:39:12.812000+00:00",
+      "category": "full-time",
+      "tags": [
+        "ai"
+      ],
+      "first_seen": "2026-11-29T23:13:12.948003+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
     {
       "uid": "workday:cmcmarkets:/job/Singapore/Finance-Intern_CMC5912",
       "company": "CMC Markets",
@@ -3486,22 +3699,6 @@
       "active": true
     },
     {
-      "uid": "workday:citi:/job/Pune-Maharashtra-India/Application-Developer-Programmer-Analyst_26999189",
-      "company": "Citi",
-      "title": "Application Developer Programmer Analyst",
-      "location": "Pune Maharashtra India",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Developer-Programmer-Analyst_26999189",
-      "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-27T11:48:14.373605+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:citi:/job/Pune-Maharashtra-India/Full-Stack-Angular-UI-Developer_261008533-1",
       "company": "Citi",
       "title": "Full Stack Angular UI Developer",
@@ -4650,22 +4847,6 @@
       "active": true
     },
     {
-      "uid": "workday:salesforce:/job/India---Bangalore/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
-      "company": "Salesforce",
-      "title": "Software Engineering PMTS (NodeJs, Javascript, Distributed Systems)",
-      "location": "India - Bangalore",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
-      "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-27T11:48:14.373605+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:adobe:/job/Noida/Software-Development-Engineer-3_R173673",
       "company": "Adobe",
       "title": "Software Development Engineer 3",
@@ -5569,22 +5750,6 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8406761",
       "ats": "greenhouse",
       "posted_at": "2026-11-27T10:24:23-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-27T11:48:14.373605+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:fa-extu-saasfaprod1:4658",
-      "company": "Akamai",
-      "title": "Software Engineer",
-      "location": "India",
-      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4658",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-27",
       "category": "full-time",
       "tags": [
         "swe"
@@ -8960,22 +9125,6 @@
       "active": true
     },
     {
-      "uid": "workday:bpinternational:/job/India---Pune/Software-Engineer_RQ118021",
-      "company": "BP",
-      "title": "Software Engineer",
-      "location": "India - Pune",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpCareers/job/India---Pune/Software-Engineer_RQ118021",
-      "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-26T20:19:17.112460+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:ciena:/job/Ottawa/Analog-Layout-Engineer_R032187",
       "company": "ciena",
       "title": "Analog Layout Engineer",
@@ -9426,22 +9575,6 @@
       "title": "Applied AI AM Associate",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811097",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-26",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-26T11:11:26.927949+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:jpmc:210811408",
-      "company": "J.P. Morgan",
-      "title": "Security Engineer III - Java/Python, Kubernetes, AI",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811408",
       "ats": "oraclecloud",
       "posted_at": "2026-11-26",
       "category": "full-time",
@@ -11125,22 +11258,6 @@
       "url": "https://synopsys.avature.net/careers/JobDetail/MIPI-IP-Application-Engineer-19934/19934?businessTitle=MIPI+IP+Application+Engineer",
       "ats": "avature",
       "posted_at": null,
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-26T11:11:26.927949+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:edbz:25018760",
-      "company": "Texas Instruments",
-      "title": "Validation Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018760",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-26",
       "category": "full-time",
       "tags": [
         "swe"
@@ -17704,22 +17821,6 @@
       "active": true
     },
     {
-      "uid": "workday:hpe:/job/Pune-Mahrshtra-India/Presales-System-Engineer---Networking_1217746-2",
-      "company": "HPE",
-      "title": "Presales System Engineer - Networking",
-      "location": "Pune, Mahārāshtra, India",
-      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Pune-Mahrshtra-India/Presales-System-Engineer---Networking_1217746-2",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-25T19:28:33.876852+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:hpe:/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214080",
       "company": "HPE",
       "title": "Intern - Bachelors Tech",
@@ -19252,22 +19353,6 @@
       "active": true
     },
     {
-      "uid": "workday:citi:/job/Pune-Maharashtra-India/Backend-Java-Developer_261005908",
-      "company": "Citi",
-      "title": "Backend Java Developer",
-      "location": "Pune Maharashtra India",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Backend-Java-Developer_261005908",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-25T09:23:33.575773+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:citi:/job/Dubai-United-Arab-Emirates/Equity-Capital-Markets--Placement-Analyst---Dubai--UAE-2027_261008794-1",
       "company": "Citi",
       "title": "Equity Capital Markets, Placement Analyst,  Dubai, UAE 2027",
@@ -20670,22 +20755,6 @@
       "ats": "workday",
       "posted_at": "Posted 4 Days Ago",
       "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-25T09:23:33.575773+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:salesforce:/job/India---Bangalore/Software-Engineering-LMTS--Database-Engineering-_JR368679-1",
-      "company": "Salesforce",
-      "title": "Software Engineering LMTS (Database Engineering)",
-      "location": "India - Bangalore",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS--Database-Engineering-_JR368679-1",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe"
       ],
@@ -23536,23 +23605,6 @@
       "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/professional/job/Bristol/System-Design---Integration-Lead-Engineer_JR6163370-2",
       "ats": "workday",
       "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-11-25T00:55:44.411609+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:unilever:/job/Uniops-Bangalore-Centre/Product-Owner---Finance-AI_R-1191729-1",
-      "company": "Unilever",
-      "title": "Product Owner - Finance AI",
-      "location": "Uniops Bangalore Centre",
-      "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Product-Owner---Finance-AI_R-1191729-1",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe",
@@ -26636,22 +26688,6 @@
       "active": true
     },
     {
-      "uid": "workday:citi:/job/Pune-Maharashtra-India/Data-Engineer-Hadoop--Scala--Java--Spark--Hive_261002598",
-      "company": "Citi",
-      "title": "Data Engineer_Hadoop, Scala, Java, Spark, Hive",
-      "location": "Pune Maharashtra India",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer-Hadoop--Scala--Java--Spark--Hive_261002598",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-24T16:02:09.304104+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:citi:/job/Warsaw--Poland/Technology---Application-Development--Summer-Analyst--Warsaw-2027_261011726",
       "company": "Citi",
       "title": "Technology - Application Development, Summer Analyst, Warsaw 2027",
@@ -26948,23 +26984,6 @@
       "title": "SOFTWARE SOLUTIONS DEVELOPMENT ASSOCIATE I - FINANZAS -  ENGINEERING COLOMBIA",
       "location": "11001, Bogotá. D.C., Distrito Capital de Bogotá",
       "url": "https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/job/11001-Bogot-DC-Distrito-Capital-de-Bogot/SOFTWARE-SOLUTIONS-DEVELOPMENT-ASSOCIATE-I---FINANZAS----ENGINEERING-COLOMBIA_JR00120437",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-11-24T16:02:09.304104+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bbva:/job/11001-Bogot-DC-Distrito-Capital-de-Bogot/SOFTWARE-SOLUTIONS-DEVELOPMENT-ASSOCIATE-I---CREDIT-CARDS-PROGRAM----ENGINEERING-COLOMBIA_JR00120287",
-      "company": "BBVA",
-      "title": "SOFTWARE SOLUTIONS DEVELOPMENT ASSOCIATE I - CREDIT CARDS PROGRAM -  ENGINEERING COLOMBIA",
-      "location": "11001, Bogotá. D.C., Distrito Capital de Bogotá",
-      "url": "https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/job/11001-Bogot-DC-Distrito-Capital-de-Bogot/SOFTWARE-SOLUTIONS-DEVELOPMENT-ASSOCIATE-I---CREDIT-CARDS-PROGRAM----ENGINEERING-COLOMBIA_JR00120287",
       "ats": "workday",
       "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
@@ -27494,22 +27513,6 @@
       "title": "Global Safety & Security Systems Analyst – Physical Security Systems Solutions Engineering Physical Security Technology",
       "location": "IN - Bengaluru, India",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Global-Safety---Security-Systems-Analyst---Physical-Security-Systems-Solutions-Engineering-Physical-Security-Technology_REF088925W",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-11-24T16:02:09.304104+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:visa:/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF090607W",
-      "company": "Visa",
-      "title": "SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)",
-      "location": "IN - Bengaluru, India",
-      "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF090607W",
       "ats": "workday",
       "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
@@ -28711,23 +28714,6 @@
       "ats": "workday",
       "posted_at": "Posted 5 Days Ago",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-24T16:02:09.304104+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:philips:/job/Bangalore/Software-Technologist-I-II---Mobile-Automation_593519",
-      "company": "Philips",
-      "title": "Software Technologist I/II  -Mobile Automation",
-      "location": "Bangalore",
-      "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Software-Technologist-I-II---Mobile-Automation_593519",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -30961,22 +30947,6 @@
       "ats": "workday",
       "posted_at": "Posted 5 Days Ago",
       "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-24T16:02:09.304104+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:gehc:/job/Oslo/Tekniker-i-Engineering_R4042787-1",
-      "company": "GE Healthcare",
-      "title": "Tekniker i Engineering",
-      "location": "Oslo",
-      "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Oslo/Tekniker-i-Engineering_R4042787-1",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe"
       ],
@@ -34904,23 +34874,6 @@
       "active": true
     },
     {
-      "uid": "workday:rabobank:/job/Utrecht-Croeselaan-18/Quantitative-Analyst-Investments---Rabo-Investment-Office---Utrecht_JR_00147884-1",
-      "company": "Rabobank",
-      "title": "Quantitative Analyst Investments | Rabo Investment Office | Utrecht",
-      "location": "Utrecht Croeselaan 18",
-      "url": "https://rabobank.wd3.myworkdayjobs.com/en-US/jobs/job/Utrecht-Croeselaan-18/Quantitative-Analyst-Investments---Rabo-Investment-Office---Utrecht_JR_00147884-1",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-11-23T20:40:56.706695+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:rabobank:/job/Utrecht-Croeselaan-18/Junior-Business-Analyst-IAM---Early-Career-Program-IT---Utrecht_JR_00148259",
       "company": "Rabobank",
       "title": "Junior Business Analyst IAM | Early Career Program IT | Utrecht",
@@ -35783,23 +35736,6 @@
       "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Taufkirchen--Ottobrunn/ML-Engineer--Model-Development--m-f-_JR10459539",
       "ats": "workday",
       "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-23T20:40:56.706695+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:ag:/job/Toulouse-Area/Aircraft-Performance-Engineer---High-Speed--M-F-_JR10458335",
-      "company": "Airbus",
-      "title": "Aircraft Performance Engineer - High Speed (M/F)",
-      "location": "Toulouse Area",
-      "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/Aircraft-Performance-Engineer---High-Speed--M-F-_JR10458335",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe",
@@ -36886,23 +36822,6 @@
       "title": "Supplier Quality Engineer (SQE)",
       "location": "Vittuone, Milano, Italy",
       "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Vittuone-Milano-Italy/Supplier-Quality-Engineer--SQE-_JR00053509-1",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-23T20:40:56.706695+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Bangalore-East-Karnataka-India/UX-Designer_JR00053402",
-      "company": "ABB",
-      "title": "UX Engineer",
-      "location": "Bangalore East, Karnataka, India",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Bangalore-East-Karnataka-India/UX-Designer_JR00053402",
       "ats": "workday",
       "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
@@ -39186,7 +39105,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8395051?gh_jid=8395051",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:32:40-05:00",
+      "posted_at": "2026-11-29T14:34:16-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -40952,22 +40871,6 @@
       "active": true
     },
     {
-      "uid": "workday:expedia:/job/India---Gurgaon/Security-Engineer-II_R-110931",
-      "company": "Expedia",
-      "title": "Security Engineer II",
-      "location": "India - Gurgaon",
-      "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Security-Engineer-II_R-110931",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-23T08:36:58.637176+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:hpe:/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2",
       "company": "HPE",
       "title": "Embedded Software Developer - Entry",
@@ -41581,22 +41484,6 @@
       "title": "RR-0452080-Insurance Software Engineer",
       "location": "IND - HR - NOIDA",
       "url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/IND---HR---NOIDA/RR-0452080-Insurance-Software-Engineer_51592353",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-23T08:36:58.637176+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:dxctechnology:/job/IND---TN---CHENNAI/RR-0376053---Analyst-II-Software-Engineering_51580814-2",
-      "company": "DXC Technology",
-      "title": "RR-0376053 - Analyst II Software Engineering",
-      "location": "IND - TN - CHENNAI",
-      "url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/IND---TN---CHENNAI/RR-0376053---Analyst-II-Software-Engineering_51580814-2",
       "ats": "workday",
       "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
@@ -45845,7 +45732,7 @@
       "company": "Synopsys",
       "title": "ASIC Digital Design Engineer",
       "location": "",
-      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Sr-Engineer/19819?businessTitle=ASIC+Digital+Design+Engineer",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Sr-Engineer-19819/19819?businessTitle=ASIC+Digital+Design+Engineer",
       "ats": "avature",
       "posted_at": null,
       "category": "full-time",
@@ -46679,23 +46566,6 @@
       "active": true
     },
     {
-      "uid": "workday:barclays:/job/Pune-Gera-Commerzone-SEZ/Data-Engineer_JR-0000136754",
-      "company": "Barclays",
-      "title": "Data Engineer",
-      "location": "2 Locations",
-      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Engineer_JR-0000136754",
-      "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "uk"
-      ],
-      "first_seen": "2026-11-20T17:03:23.635274+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:barclays:/job/Pune-Gera-Commerzone-SEZ/Avaloq-Developer_JR-0000112102",
       "company": "Barclays",
       "title": "Avaloq Developer",
@@ -46784,22 +46654,6 @@
       "title": "Java-Python Application Developer",
       "location": "DLF CYBERCITY 12B",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/Java-Python-Application-Developer_26979800",
-      "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-20T17:03:23.635274+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:citi:/job/Pune-Maharashtra-India/Java-Developer_261006897",
-      "company": "Citi",
-      "title": "Java Developer",
-      "location": "Pune Maharashtra India",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Java-Developer_261006897",
       "ats": "workday",
       "posted_at": "Posted 9 Days Ago",
       "category": "full-time",
@@ -47559,23 +47413,6 @@
       "active": true
     },
     {
-      "uid": "workday:ag:/job/Immenstaad-am-Bodensee/AI-Software-Engineer---Platform-Engineer--d-m-f----Talent-Pool_JR10459948",
-      "company": "Airbus",
-      "title": "AI Software Engineer / Platform Engineer (d/m/f)",
-      "location": "Immenstaad am Bodensee",
-      "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Immenstaad-am-Bodensee/AI-Software-Engineer---Platform-Engineer--d-m-f----Talent-Pool_JR10459948",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-20T17:03:23.635274+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:ag:/job/Hamburg-Area/SYSTEM-SAFETY-ENGINEER--D-F-M-_JR10459236",
       "company": "Airbus",
       "title": "SYSTEM SAFETY ENGINEER (D/F/M)",
@@ -47992,23 +47829,6 @@
       "ats": "workday",
       "posted_at": "Posted 9 Days Ago",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-20T17:03:23.635274+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:asml:/job/Eindhoven-Netherlands/Computer-Systems-Storage-software-engineer_J-00355917-2",
-      "company": "ASML",
-      "title": "Computer Systems Storage software engineer",
-      "location": "2 Locations",
-      "url": "https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/Eindhoven-Netherlands/Computer-Systems-Storage-software-engineer_J-00355917-2",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -55373,23 +55193,6 @@
       "active": true
     },
     {
-      "uid": "workday:barclays:/job/Pune-Gera-Commerzone-SEZ/DevTool-Engineer_JR-0000139398",
-      "company": "Barclays",
-      "title": "DevTool Engineer",
-      "location": "Pune, Gera Commerzone SEZ",
-      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/DevTool-Engineer_JR-0000139398",
-      "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "uk"
-      ],
-      "first_seen": "2026-11-19T18:43:28.290471+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:eofe:82922",
       "company": "BNY",
       "title": "Internship Program - 2027 - (Paris, France)",
@@ -58753,22 +58556,6 @@
       "active": true
     },
     {
-      "uid": "workday:expedia:/job/India---Bangalore/Data-Engineer-III_R-109695",
-      "company": "Expedia",
-      "title": "Data Engineer III",
-      "location": "India - Bangalore",
-      "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Bangalore/Data-Engineer-III_R-109695",
-      "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-19T18:43:28.290471+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:generalmotors:/job/Warren-Michigan-United-States-of-America/Data-Scientist---Safety-Analytics--Python-Databricks-_JR-202623754",
       "company": "General Motors",
       "title": "Data Scientist – Safety Analytics (Python/Databricks)",
@@ -59061,7 +58848,7 @@
       "company": "Synopsys",
       "title": "FPGA Prototyping Engineer",
       "location": "",
-      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Staff-Engineer/19698?businessTitle=FPGA+Prototyping+Engineer",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Staff-Engineer-19698/19698?businessTitle=FPGA+Prototyping+Engineer",
       "ats": "avature",
       "posted_at": null,
       "category": "full-time",
@@ -60172,23 +59959,6 @@
       "active": true
     },
     {
-      "uid": "workday:lseg:/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102",
-      "company": "LSEG",
-      "title": "Intern, Accounts Receivables",
-      "location": "2 Locations",
-      "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102",
-      "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "uk"
-      ],
-      "first_seen": "2026-11-19T09:39:26.502598+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:lseg:/job/Colombo-Sri-Lanka/Graduate-Associate--Cyber-Security-_R0125413",
       "company": "LSEG",
       "title": "Graduate Associate (Cyber Security)",
@@ -60200,22 +59970,6 @@
       "tags": [
         "fintech",
         "uk"
-      ],
-      "first_seen": "2026-11-19T09:39:26.502598+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:broadridge:/job/Bengaluru-EPIP-Industrial-Area/AVP---Revport-Engineering_JR1087509",
-      "company": "Broadridge",
-      "title": "AVP - Revport Engineering",
-      "location": "Bengaluru-EPIP Industrial Area",
-      "url": "https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Bengaluru-EPIP-Industrial-Area/AVP---Revport-Engineering_JR1087509",
-      "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech"
       ],
       "first_seen": "2026-11-19T09:39:26.502598+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -64392,23 +64146,6 @@
       "active": true
     },
     {
-      "uid": "workday:ameriprise:/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/ServiceNow-Administrator_R26_4461",
-      "company": "Columbia Threadneedle",
-      "title": "ServiceNow Developer and Operations",
-      "location": "2 Locations",
-      "url": "https://ameriprise.wd5.myworkdayjobs.com/en-US/Ameriprise/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/ServiceNow-Administrator_R26_4461",
-      "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "asset-mgmt",
-        "uk"
-      ],
-      "first_seen": "2026-11-18T20:01:34.870821+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:nngroup:/job/The-Hague/HBO-Stagiair-e--Events---Hospitality_REQ2709374-1",
       "company": "NN Group",
       "title": "HBO Stagiair(e) Events & Hospitality",
@@ -68389,7 +68126,7 @@
       "location": "Vancouver, British Columbia, Canada",
       "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:32:53-05:00",
+      "posted_at": "2026-11-29T14:34:30-05:00",
       "category": "internship",
       "tags": [
         "gaming"
@@ -69051,22 +68788,6 @@
       "title": "Java Fullstack Developer",
       "location": "DLF CYBERCITY 12B",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/Java-Fullstack-Developer_261007111",
-      "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-18T11:59:17.977791+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:citi:/job/DLF-CYBERCITY-12B/Data-Engineer_261004570-1",
-      "company": "Citi",
-      "title": "Data Engineer",
-      "location": "DLF CYBERCITY 12B",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/Data-Engineer_261004570-1",
       "ats": "workday",
       "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
@@ -77854,7 +77575,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8386848?gh_jid=8386848",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:32:48-05:00",
+      "posted_at": "2026-11-29T14:34:25-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -81722,23 +81443,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:egug:26016647",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Bengaluru, KA, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016647",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-26",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-11-17T04:39:18.172531+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:jpmc:210804732",
       "company": "J.P. Morgan",
       "title": "Site Reliability Engineer II-Production Engineer",
@@ -83291,7 +82995,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:35:02-05:00",
+      "posted_at": "2026-11-29T14:36:35-05:00",
       "category": "new-grad",
       "tags": [
         "gaming"
@@ -83404,22 +83108,6 @@
       "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162572",
       "ats": "oraclecloud",
       "posted_at": "2026-11-17",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-17T04:39:18.172531+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:lowes:/job/Bengaluru/Software-Engineer-Java-SpringBoot-Microservices-ReactJS_JR-02685686",
-      "company": "Lowe's",
-      "title": "Software Engineer_Java_SpringBoot_Microservices_ReactJS",
-      "location": "Bengaluru",
-      "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Bengaluru/Software-Engineer-Java-SpringBoot-Microservices-ReactJS_JR-02685686",
-      "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -84207,23 +83895,6 @@
       "tags": [
         "commodities",
         "uk"
-      ],
-      "first_seen": "2026-11-16T22:23:10.286740+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:vattenfall:744000161798674",
-      "company": "Vattenfall",
-      "title": "Working Student Photovoltaics System Design CAD",
-      "location": "Berlin, BE, de",
-      "url": "https://jobs.smartrecruiters.com/vattenfall/744000161798674",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-11-16T12:56:23.671Z",
-      "category": "internship",
-      "tags": [
-        "commodities",
-        "europe"
       ],
       "first_seen": "2026-11-16T22:23:10.286740+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -85318,23 +84989,6 @@
       "title": "Maintenance PLC Programmer",
       "location": "USA, MS, Senatobia",
       "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/USA-MS-Senatobia/Maintenance-PLC-Programmer_JR00051192",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-16T22:23:10.286740+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Madrid-Madrid-Spain/Field-Service-Technician---Motors-and-Generators_JR00053072",
-      "company": "ABB",
-      "title": "Field Service Engineer - Motors and Generators",
-      "location": "2 Locations",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Madrid-Madrid-Spain/Field-Service-Technician---Motors-and-Generators_JR00053072",
       "ats": "workday",
       "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
@@ -86826,7 +86480,7 @@
       "company": "Synopsys",
       "title": "Graduate Electronic Engineer",
       "location": "",
-      "url": "https://synopsys.avature.net/careers/JobDetail/SOC-Engineering-Sr-Engineer/19672?businessTitle=Graduate+Electronic+Engineer",
+      "url": "https://synopsys.avature.net/careers/JobDetail/SOC-Engineering-Sr-Engineer-19672/19672?businessTitle=Graduate+Electronic+Engineer",
       "ats": "avature",
       "posted_at": null,
       "category": "full-time",
@@ -87992,6 +87646,22 @@
       ],
       "first_seen": "2026-11-16T12:11:53.578385+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:jpmc:210804723",
+      "company": "J.P. Morgan",
+      "title": "Software Engineer III- ( Java  Fullstack, AWS)",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804723",
+      "ats": "oraclecloud",
+      "posted_at": "2026-11-29",
+      "category": "full-time",
+      "tags": [
+        "bank"
+      ],
+      "first_seen": "2026-11-16T12:11:53.578385+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
       "active": true
     },
     {
@@ -89376,45 +89046,11 @@
       "active": true
     },
     {
-      "uid": "workday:abb:/job/Bangalore-Karnataka-India/Associate-Project-engineer_JR00049727",
-      "company": "ABB",
-      "title": "Associate Project engineer",
-      "location": "Bangalore, Karnataka, India",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Bangalore-Karnataka-India/Associate-Project-engineer_JR00049727",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-16T12:11:53.578385+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:abb:/job/Bergamo-Bergamo-Italy/Associate-Engineer-in-R-D-electromechanical-department_JR00053167",
       "company": "ABB",
       "title": "Associate Engineer in R&D electromechanical department",
       "location": "Bergamo, Bergamo, Italy",
       "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Bergamo-Bergamo-Italy/Associate-Engineer-in-R-D-electromechanical-department_JR00053167",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-16T12:11:53.578385+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Quartino-Ticino-Switzerland/R-D-Engineer-Control-Firmware--80--100--_JR00050718",
-      "company": "ABB",
-      "title": "R&D Engineer Control Firmware (80 -100%)",
-      "location": "Quartino, Ticino, Switzerland",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Quartino-Ticino-Switzerland/R-D-Engineer-Control-Firmware--80--100--_JR00050718",
       "ats": "workday",
       "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
@@ -90207,22 +89843,6 @@
       "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020282",
       "ats": "oraclecloud",
       "posted_at": "2026-11-16",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-16T12:11:53.578385+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:iaziqy:304583",
-      "company": "Uber",
-      "title": "Software Engineer II - Machine Learning Engineer",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/304583",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-27",
       "category": "full-time",
       "tags": [
         "swe"
@@ -91338,23 +90958,6 @@
       "tags": [
         "ai",
         "swe"
-      ],
-      "first_seen": "2026-11-15T23:38:14.424798+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:roche:/job/Hyderabad/Custom-Software-Developer--IT-Software-Engineer--Workflow-Automation---Engineering-Excellence---Experience_202611-129036-1",
-      "company": "Roche",
-      "title": "Custom Software Developer, IT Software Engineer, Workflow Automation - Engineering Excellence & Experience",
-      "location": "Hyderabad",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Hyderabad/Custom-Software-Developer--IT-Software-Engineer--Workflow-Automation---Engineering-Excellence---Experience_202611-129036-1",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
       ],
       "first_seen": "2026-11-15T23:38:14.424798+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -95471,23 +95074,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:egug:26016044",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016044",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-23",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-11-13T16:35:30.877713+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:barclays:/job/Bengaluru-Maruthi-Onyx---TESCO-TSA/Software-Engineer---Developer-Experience_JR-0000103127",
       "company": "Barclays",
       "title": "Software Engineer - Flink",
@@ -96024,23 +95610,6 @@
       "tags": [
         "fintech",
         "europe"
-      ],
-      "first_seen": "2026-11-13T16:35:30.877713+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:fnz:/job/Johannesburg---South-Africa/Operations-Graduate_REQ-17769",
-      "company": "FNZ",
-      "title": "Operations Graduate",
-      "location": "Johannesburg - South Africa",
-      "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Johannesburg---South-Africa/Operations-Graduate_REQ-17769",
-      "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech",
-        "uk"
       ],
       "first_seen": "2026-11-13T16:35:30.877713+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -104394,23 +103963,6 @@
       "category": "internship",
       "tags": [
         "bank"
-      ],
-      "first_seen": "2026-11-12T12:03:50.807180+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:statestreet:/job/Hyderabad-India/Cloud-Platform-Engineer---API--Officer_R-792624",
-      "company": "State Street",
-      "title": "Cloud Platform Engineer - AI, Officer",
-      "location": "Hyderabad, India",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Cloud-Platform-Engineer---API--Officer_R-792624",
-      "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
       ],
       "first_seen": "2026-11-12T12:03:50.807180+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -114393,7 +113945,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8356764?gh_jid=8356764",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:33:30-05:00",
+      "posted_at": "2026-11-29T14:35:07-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -114996,23 +114548,6 @@
       "category": "full-time",
       "tags": [
         "bank"
-      ],
-      "first_seen": "2026-11-10T21:32:40.692689+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:statestreet:/job/Hyderabad-India/Performance-Engineer---QA--Officer_R-798067",
-      "company": "State Street",
-      "title": "Performance Engineer - QA, Officer",
-      "location": "Hyderabad, India",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Performance-Engineer---QA--Officer_R-798067",
-      "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
       ],
       "first_seen": "2026-11-10T21:32:40.692689+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -117569,24 +117104,6 @@
       "tags": [
         "commodities",
         "uk"
-      ],
-      "first_seen": "2026-11-10T15:54:47.212766+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:shell:/job/Denmark-Odense/Automation-Engineer---PLC---SCADA-Programming-for-Green-Energy-Solutions_R214902",
-      "company": "Shell",
-      "title": "Automation Engineer – PLC & SCADA Programming for Green Energy Solutions",
-      "location": "Denmark-Odense",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Denmark-Odense/Automation-Engineer---PLC---SCADA-Programming-for-Green-Energy-Solutions_R214902",
-      "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
       ],
       "first_seen": "2026-11-10T15:54:47.212766+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -124303,22 +123820,6 @@
       "active": true
     },
     {
-      "uid": "workday:citi:/job/Seef--Bahrain/Technology---Application-Development--Summer-Analyst--Bahrain-2027_261005063",
-      "company": "Citi",
-      "title": "Technology - Application Development, Summer Analyst, Bahrain 2027",
-      "location": "Seef  Bahrain",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Seef--Bahrain/Technology---Application-Development--Summer-Analyst--Bahrain-2027_261005063",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-09T17:01:03.323661+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:jpmc:210793061",
       "company": "J.P. Morgan",
       "title": "Quant Analytics Associate",
@@ -125013,38 +124514,6 @@
       "active": true
     },
     {
-      "uid": "workday:mastercard:/job/Riyadh-Saudi-Arabia/Associate-Analyst--Account-Management_R-284589-2",
-      "company": "Mastercard",
-      "title": "Global Markets Rotational Launch Program2027 - Associate Analyst, Account Management - Riyadh, Saudi Arabia",
-      "location": "Riyadh, Saudi Arabia",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Analyst--Account-Management_R-284589-2",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
-      "category": "new-grad",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-11-09T17:01:03.323661+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:mastercard:/job/Riyadh-Saudi-Arabia/Associate-Analyst--Account-Management_R-284589-1",
-      "company": "Mastercard",
-      "title": "Global Markets Rotational Launch Program2027 - Associate Analyst, Account Management - Riyadh, Saudi Arabia",
-      "location": "Riyadh, Saudi Arabia",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Riyadh-Saudi-Arabia/Associate-Analyst--Account-Management_R-284589-1",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
-      "category": "new-grad",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-11-09T17:01:03.323661+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "rippling:rippling:c42ff09d-bc37-48c9-995b-1685d8d61f46",
       "company": "Rippling",
       "title": "Software Engineer II",
@@ -125694,23 +125163,6 @@
       "ats": "smartrecruiters",
       "posted_at": "2026-11-09T07:59:51.908Z",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-09T17:01:03.323661+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:roche:/job/Hyderabad/Automation-Engineer-Submission-Data-and-Content-Generation---Reuse--AIDCG----Pharma-R-D_202607-119668",
-      "company": "Roche",
-      "title": "Automation Engineer Submission Data and Content Generation & Reuse (AIDCG) - Pharma R&D",
-      "location": "Hyderabad",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Hyderabad/Automation-Engineer-Submission-Data-and-Content-Generation---Reuse--AIDCG----Pharma-R-D_202607-119668",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -127199,22 +126651,6 @@
       "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4426",
       "ats": "oraclecloud",
       "posted_at": "2026-11-09",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-09T17:01:03.323661+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:dxctechnology:/job/IND---MH---MUMBAI/Analyst-II-Software-Engineering_51585151",
-      "company": "DXC Technology",
-      "title": "Analyst II Software Engineering",
-      "location": "IND - MH - MUMBAI",
-      "url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/IND---MH---MUMBAI/Analyst-II-Software-Engineering_51585151",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -131786,54 +131222,6 @@
       "active": true
     },
     {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Graduate-Upstream-Corrosion-and-Materials-Engineer-AZ_RQ118026",
-      "company": "BP",
-      "title": "Graduate-Upstream-Corrosion and Materials Engineer-AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Graduate-Upstream-Corrosion-and-Materials-Engineer-AZ_RQ118026",
-      "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T22:29:28.561181+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern-Upstream-Tax-AZ_RQ118024",
-      "company": "BP",
-      "title": "Intern-Upstream-Tax-AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern-Upstream-Tax-AZ_RQ118024",
-      "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T22:29:28.561181+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern-Upstream-Corrosion-and-Materials-Engineer-AZ_RQ118023",
-      "company": "BP",
-      "title": "Intern-Upstream-Corrosion and Materials Engineer-AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern-Upstream-Corrosion-and-Materials-Engineer-AZ_RQ118023",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T22:29:28.561181+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:edel:24894",
       "company": "Fortinet",
       "title": "Early Careers: Technical Content DevOps Developer",
@@ -132370,23 +131758,6 @@
       "tags": [
         "bank",
         "europe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:statestreet:/job/Hyderabad-India/Cloud-Platform-Engineer---Azure--Officer_R-794702",
-      "company": "State Street",
-      "title": "Cloud Platform Engineer - Azure, Officer",
-      "location": "Hyderabad, India",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Cloud-Platform-Engineer---Azure--Officer_R-794702",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
       ],
       "first_seen": "2026-11-06T17:35:13.889281+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -133466,62 +132837,11 @@
       "active": true
     },
     {
-      "uid": "workday:abb:/job/Johannesburg-Gauteng-South-Africa/Engineer-In-Training_JR00052774",
-      "company": "ABB",
-      "title": "Engineer In Training",
-      "location": "Johannesburg, Gauteng, South Africa",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Johannesburg-Gauteng-South-Africa/Engineer-In-Training_JR00052774",
-      "ats": "workday",
-      "posted_at": "Posted 21 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Johannesburg-Gauteng-South-Africa/Graduate-in-Traning_JR00052784",
-      "company": "ABB",
-      "title": "Graduate in Traning",
-      "location": "Johannesburg, Gauteng, South Africa",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Johannesburg-Gauteng-South-Africa/Graduate-in-Traning_JR00052784",
-      "ats": "workday",
-      "posted_at": "Posted 21 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:abb:/job/Vaesteras-Vastmanland-County-Sweden/Cyber-Security-Engineer---Industrial-Control-Systems-_JR00051014",
       "company": "ABB",
       "title": "Cyber Security Engineer – Industrial Control Systems ",
       "location": "Vaesteras, Vastmanland County, Sweden",
       "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Vaesteras-Vastmanland-County-Sweden/Cyber-Security-Engineer---Industrial-Control-Systems-_JR00051014",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Skien-Telemark-Norway/R-D-Engineer_JR00051730",
-      "company": "ABB",
-      "title": "R&D Engineer",
-      "location": "Skien, Telemark, Norway",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Skien-Telemark-Norway/R-D-Engineer_JR00051730",
       "ats": "workday",
       "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
@@ -134619,198 +133939,6 @@
       "category": "internship",
       "tags": [
         "ai"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Graduate---Upstream---Geology---AZ_RQ116170",
-      "company": "BP",
-      "title": "Graduate - Upstream - Geology - AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Graduate---Upstream---Geology---AZ_RQ116170",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern---Upstream---Geomechanics-PPFG---AZ_RQ118001-1",
-      "company": "BP",
-      "title": "Intern - Upstream - Geomechanics/PPFG - AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern---Upstream---Geomechanics-PPFG---AZ_RQ118001-1",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Graduate---Upstream---Geophysics---AZ_RQ118007",
-      "company": "BP",
-      "title": "Graduate - Upstream - Geophysics - AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Graduate---Upstream---Geophysics---AZ_RQ118007",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern-Upstream-Rotating-Equipment-Engineer-AZ_RQ118006",
-      "company": "BP",
-      "title": "Intern-Upstream-Rotating Equipment Engineer-AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern-Upstream-Rotating-Equipment-Engineer-AZ_RQ118006",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern-Upstream-Pressure-Systems-and-Integrity-Engineer-AZ_RQ118002",
-      "company": "BP",
-      "title": "Intern-Upstream-Pressure Systems and Integrity Engineer-AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern-Upstream-Pressure-Systems-and-Integrity-Engineer-AZ_RQ118002",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern-Upstream-Process-Engineer-AZ_RQ118000",
-      "company": "BP",
-      "title": "Intern-Upstream-Process Engineer-AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern-Upstream-Process-Engineer-AZ_RQ118000",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern---Upstream---Geoscience---AZ_RQ117999",
-      "company": "BP",
-      "title": "Intern - Upstream - Geoscience - AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern---Upstream---Geoscience---AZ_RQ117999",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern-Upstream-Instrument-and-Control_RQ117998",
-      "company": "BP",
-      "title": "Intern-Upstream-Instrument and Control",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern-Upstream-Instrument-and-Control_RQ117998",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern---Upstream---Petroleum-Reservoir-Engineer---AZ_RQ117997",
-      "company": "BP",
-      "title": "Intern - Upstream - Petroleum/Reservoir Engineer - AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern---Upstream---Petroleum-Reservoir-Engineer---AZ_RQ117997",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern-Upstream-Pipeline-Engineer-AZ_RQ117995",
-      "company": "BP",
-      "title": "Intern-Upstream-Pipeline Engineer-AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern-Upstream-Pipeline-Engineer-AZ_RQ117995",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Graduate---Upstream---Petroleum-Engineer--AZ_RQ117248",
-      "company": "BP",
-      "title": "Graduate - Upstream - Petroleum Engineer- AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Graduate---Upstream---Petroleum-Engineer--AZ_RQ117248",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Graduate---Upstream---Reservoir-Engineer--AZ_RQ115898",
-      "company": "BP",
-      "title": "Graduate - Upstream - Reservoir Engineer- AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Graduate---Upstream---Reservoir-Engineer--AZ_RQ115898",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
       ],
       "first_seen": "2026-11-06T17:35:13.889281+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -136424,38 +135552,6 @@
       "ats": "greenhouse",
       "posted_at": "2026-11-20T02:11:00-05:00",
       "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T10:03:38.558837+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Intern---Upstream---Wells---AZ_RQ117988",
-      "company": "BP",
-      "title": "Intern - Upstream - Wells - AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Intern---Upstream---Wells---AZ_RQ117988",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T10:03:38.558837+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Azerbaijan---Baku/Graduate---Upstream--Geomechanics-PPFG---AZ_RQ117985",
-      "company": "BP",
-      "title": "Graduate - Upstream- Geomechanics/PPFG - AZ",
-      "location": "Azerbaijan - Baku",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Azerbaijan---Baku/Graduate---Upstream--Geomechanics-PPFG---AZ_RQ117985",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe"
       ],
@@ -140133,7 +139229,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8243631?gh_jid=8243631",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:37:25-05:00",
+      "posted_at": "2026-11-29T14:38:45-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -141965,23 +141061,6 @@
       "active": true
     },
     {
-      "uid": "workday:abb:/job/Bangalore-Karnataka-India/R-D-Application-Engineer_JR00051710",
-      "company": "ABB",
-      "title": "R&D Application Engineer",
-      "location": "Bangalore, Karnataka, India",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Bangalore-Karnataka-India/R-D-Application-Engineer_JR00051710",
-      "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-05T16:35:34.927107+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:abb:/job/Thesis-Work-for-Seeing-Is-Verifying--Simulation-in-the-Loop-Development-of-AI-Generated-Robot-Programs-with-Local-Vision-Language-Models_JR00052638",
       "company": "ABB",
       "title": "Thesis Work for Seeing Is Verifying: Simulation-in-the-Loop Development of AI-Generated Robot Programs with Local Vision-Language Models",
@@ -143234,23 +142313,6 @@
       "active": true
     },
     {
-      "uid": "workday:statestreet:/job/Bangalore-India/Technology-Early-Career-Entry-Program_R-800791",
-      "company": "State Street",
-      "title": "Technology Early Career Entry Program",
-      "location": "2 Locations",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Bangalore-India/Technology-Early-Career-Entry-Program_R-800791",
-      "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
-      "category": "new-grad",
-      "tags": [
-        "bank",
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-11-05T08:01:00.862050+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:lgt:/job/Sydney/Infrastructure-Engineer_JR8435-1",
       "company": "LGT",
       "title": "Infrastructure Engineer",
@@ -143541,23 +142603,6 @@
       "ats": "smartrecruiters",
       "posted_at": "2026-11-05T03:52:53.659Z",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-05T08:01:00.862050+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:philips:/job/Bangalore/Data-Scientist_592335",
-      "company": "Philips",
-      "title": "Data Scientist",
-      "location": "Bangalore",
-      "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Data-Scientist_592335",
-      "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -147824,22 +146869,6 @@
       "active": true
     },
     {
-      "uid": "workday:cadence:/job/NOIDA/Firmware-Engineer-II_R57094",
-      "company": "Cadence",
-      "title": "Firmware Engineer II",
-      "location": "NOIDA",
-      "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/NOIDA/Firmware-Engineer-II_R57094",
-      "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-04T20:59:58.645968+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:cisco:/job/Milpitas-California-US/Software-Engineering-Technical-Leader---Embedded-Systems_2027138",
       "company": "Cisco",
       "title": "Software Engineering Technical Leader - Embedded Systems",
@@ -149043,23 +148072,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:egug:26016056",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016056",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-27",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-11-04T14:56:15.690358+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:barclays:/job/Bengaluru-Maruthi-Onyx---TESCO-TSA/Data-Engineer_JR-0000088850-9",
       "company": "Barclays",
       "title": "Software Engineer",
@@ -150184,23 +149196,6 @@
       "ats": "smartrecruiters",
       "posted_at": "2026-11-04T13:29:58.374Z",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-04T14:56:15.690358+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Istanbul-stanbul-Trkiye/Automation-Engineer_JR00051986",
-      "company": "ABB",
-      "title": "Automation Engineer",
-      "location": "Istanbul, İstanbul, Türkiye",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Istanbul-stanbul-Trkiye/Automation-Engineer_JR00051986",
-      "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -153885,7 +152880,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8317583?gh_jid=8317583",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:34:39-05:00",
+      "posted_at": "2026-11-29T14:36:12-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -154114,23 +153109,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:egug:26016059",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016059",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-26",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-11-03T19:39:54.922208+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:capitalone:/job/Plano-TX/Full-Stack-Engineer-4--Go---Angular---Cloud-Operations-Resilience-Engineering-_R1005054-1",
       "company": "Capital One",
       "title": "Full Stack Engineer 4 (Go & Angular) (Cloud Operations Resilience Engineering)",
@@ -154294,22 +153272,6 @@
       "active": true
     },
     {
-      "uid": "workday:mufgub:/job/Italy/XMLNAME-2027-MUFG-Analyst-Programme--Global-Coverage---Invesment-Banking_10080537-WD",
-      "company": "MUFG",
-      "title": "2027 MUFG Analyst Programme: Global Coverage & Invesment Banking",
-      "location": "Italy",
-      "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Italy/XMLNAME-2027-MUFG-Analyst-Programme--Global-Coverage---Invesment-Banking_10080537-WD",
-      "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-03T19:39:54.922208+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:td:/job/Toronto-Ontario/Quality-Engineer-I_R_1501547",
       "company": "TD Bank",
       "title": "Quality Engineer I",
@@ -154353,23 +153315,6 @@
       "tags": [
         "bank",
         "uk"
-      ],
-      "first_seen": "2026-11-03T19:39:54.922208+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bbva:/job/99000-EXTRANJERO-Zurich/Project-Management-Office-Internship_JR00119191",
-      "company": "BBVA",
-      "title": "Project Management Office Internship",
-      "location": "99000, EXTRANJERO, Zurich",
-      "url": "https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/job/99000-EXTRANJERO-Zurich/Project-Management-Office-Internship_JR00119191",
-      "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "europe"
       ],
       "first_seen": "2026-11-03T19:39:54.922208+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -156472,7 +155417,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8325759?gh_jid=8325759",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:34:30-05:00",
+      "posted_at": "2026-11-29T14:36:05-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -156725,22 +155670,6 @@
       "active": true
     },
     {
-      "uid": "workday:vanguard:/job/Hyderabad-India/Application-Engineer---II-Data---ESG-Reference-GIFS_182443",
-      "company": "Vanguard",
-      "title": "Application Engineer - II Data - ESG/Reference GIFS",
-      "location": "Hyderabad, India",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Hyderabad-India/Application-Engineer---II-Data---ESG-Reference-GIFS_182443",
-      "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-11-03T12:10:11.822220+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:ardian:/job/Zurich/Customized-Solutions-Intern---March---July-2027---Zurich--M-F-_JR1002285",
       "company": "Ardian",
       "title": "Customized Solutions Intern - March & July 2027 | Zurich (M/F)",
@@ -156817,22 +155746,6 @@
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/XMLNAME-Net-Developer_261004121",
       "ats": "workday",
       "posted_at": "Posted 23 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-03T12:10:11.822220+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:citi:/job/Pune-Maharashtra-India/Big-Data-Engineering-AVP_261004212",
-      "company": "Citi",
-      "title": "Big Data Engineering AVP",
-      "location": "Pune Maharashtra India",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Big-Data-Engineering-AVP_261004212",
-      "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank"
@@ -162395,7 +161308,7 @@
       "company": "Synopsys",
       "title": "System Validation Engineer",
       "location": "",
-      "url": "https://synopsys.avature.net/careers/JobDetail/Hardware-Engineering-Staff-Engineer/19222?businessTitle=System+Validation+Engineer",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Hardware-Engineering-Staff-Engineer-19222/19222?businessTitle=System+Validation+Engineer",
       "ats": "avature",
       "posted_at": null,
       "category": "full-time",
@@ -163307,22 +162220,6 @@
       "active": true
     },
     {
-      "uid": "workday:blackrock:/job/Bengaluru-India/Associate--AI-Data-Scientist--Private-Markets_R264031",
-      "company": "BlackRock",
-      "title": "Associate, AI Data Scientist- Private Markets",
-      "location": "Bengaluru, India",
-      "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Bengaluru-India/Associate--AI-Data-Scientist--Private-Markets_R264031",
-      "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-11-02T16:39:53.549066+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:fmr:/job/200-Seaport-Blvd-Boston-MA/Quantitative-Risk-Developer_2137688",
       "company": "Fidelity",
       "title": "Quantitative Risk Developer",
@@ -163663,22 +162560,6 @@
       "title": "Java React Full stack Developer",
       "location": "1/124, SHIVAJI GARDENS, MOONLI",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/1124-SHIVAJI-GARDENS-MOONLI/Java-React-Full-stack-Developer_261002577",
-      "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-02T16:39:53.549066+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:citi:/job/Warsaw--Poland/Technology---Infrastructure--Full-Time-Analyst--Warsaw-2027_26999153",
-      "company": "Citi",
-      "title": "Technology - Infrastructure, Full Time Analyst, Warsaw 2027",
-      "location": "Warsaw  Poland",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Technology---Infrastructure--Full-Time-Analyst--Warsaw-2027_26999153",
       "ats": "workday",
       "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
@@ -164514,23 +163395,6 @@
       "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Duales-Studium-Bachelor-of-Engineering-Maschinenbau--Standort-Basel-Kaiseraugst--ab-September-2027-_202611-128090-1",
       "ats": "workday",
       "posted_at": "Posted 19 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-02T16:39:53.549066+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:roche:/job/Hyderabad/Test-Automation-Development-Engineer---RDT-Engineering-Excellence---Experience_202611-128077-1",
-      "company": "Roche",
-      "title": "Test Automation Development Engineer - RDT Engineering Excellence & Experience",
-      "location": "Hyderabad",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Hyderabad/Test-Automation-Development-Engineer---RDT-Engineering-Excellence---Experience_202611-128077-1",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe",
@@ -169362,23 +168226,6 @@
       "active": true
     },
     {
-      "uid": "workday:fil:/job/Luxembourg-Office/EMEA-Distribution-Platform-Assistant-Manager_J72104",
-      "company": "Fidelity International",
-      "title": "EMEA Distribution Platform Specialist",
-      "location": "",
-      "url": "https://fil.wd3.myworkdayjobs.com/en-US/001/job/Luxembourg-Office/EMEA-Distribution-Platform-Assistant-Manager_J72104",
-      "ats": "workday",
-      "posted_at": null,
-      "category": "full-time",
-      "tags": [
-        "asset-mgmt",
-        "uk"
-      ],
-      "first_seen": "2026-10-30T20:55:49.523469+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:capitalone:/job/McLean-VA/Workday-Integration-Engineer-4--Finance-_R1004926-1",
       "company": "Capital One",
       "title": "Workday Integration Engineer 4 (Finance)",
@@ -171252,7 +170099,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8304210?gh_jid=8304210",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:35:08-05:00",
+      "posted_at": "2026-11-29T14:36:40-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -173002,22 +171849,6 @@
       "active": true
     },
     {
-      "uid": "workday:ebay:/job/Bengaluru-India/Data-Scientist_R0076347",
-      "company": "eBay",
-      "title": "Data Scientist",
-      "location": "Bengaluru, India",
-      "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Data-Scientist_R0076347",
-      "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-30T16:04:51.221953+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:generalmotors:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---EPSR-Lab_JR-202623300",
       "company": "General Motors",
       "title": "2027 Summer Intern - Research and Development - EPSR Lab",
@@ -174545,22 +173376,6 @@
       "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161294",
       "ats": "oraclecloud",
       "posted_at": "2026-11-02",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-30T09:14:58.784654+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:ibqbjb:161215",
-      "company": "Honeywell",
-      "title": "Systems Engr I",
-      "location": "Pune, Maharashtra, India",
-      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161215",
-      "ats": "oraclecloud",
-      "posted_at": "2026-10-30",
       "category": "full-time",
       "tags": [
         "swe"
@@ -180242,22 +179057,6 @@
       "active": true
     },
     {
-      "uid": "workday:cadence:/job/BANGALORE/Firmware-Engineer-II_R55520",
-      "company": "Cadence",
-      "title": "Firmware Engineer II",
-      "location": "BANGALORE",
-      "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/BANGALORE/Firmware-Engineer-II_R55520",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-29T13:49:01.976441+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:cadence:/job/BANGALORE/Lead-Firmware-Engineer_R53370",
       "company": "Cadence",
       "title": "Design Engineer II",
@@ -184984,22 +183783,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:jpmc:210787644",
-      "company": "J.P. Morgan",
-      "title": "Quant Analytics Analyst",
-      "location": "Mumbai, Maharashtra, India",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787644",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-17",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:jpmc:210796775",
       "company": "J.P. Morgan",
       "title": "Software Engineer III - Asset & Wealth Management Tech | Know Your Client",
@@ -187361,57 +186144,6 @@
       "active": true
     },
     {
-      "uid": "workday:roche:/job/Hyderabad/UX-UI-Engineer-Submission-Data-and-Content-Generation---Reuse--AIDCG----Pharma-R-D_202607-119671",
-      "company": "Roche",
-      "title": "UX/UI Engineer Submission Data and Content Generation & Reuse (AIDCG) - Pharma R&D",
-      "location": "Hyderabad",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Hyderabad/UX-UI-Engineer-Submission-Data-and-Content-Generation---Reuse--AIDCG----Pharma-R-D_202607-119671",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-28T08:48:45.096070+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:roche:/job/Hyderabad/Data-Scientist-f-Submission-Data-and-Content-Generation---Reuse---AIDCG----Pharma-R-D_202607-119634",
-      "company": "Roche",
-      "title": "Data Scientist f Submission Data and Content Generation & Reuse  (AIDCG) - Pharma R&D",
-      "location": "Hyderabad",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Hyderabad/Data-Scientist-f-Submission-Data-and-Content-Generation---Reuse---AIDCG----Pharma-R-D_202607-119634",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-28T08:48:45.096070+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:roche:/job/Hyderabad/Fullstack-AI-Quality-Engineer---Applied---Agentic-AI-Systems_202607-119676",
-      "company": "Roche",
-      "title": "Fullstack AI Quality Engineer – Applied & Agentic AI Systems",
-      "location": "Hyderabad",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Hyderabad/Fullstack-AI-Quality-Engineer---Applied---Agentic-AI-Systems_202607-119676",
-      "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-28T08:48:45.096070+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "ashby:iceye:9dc49b37-2a22-4e94-9af3-d4312f366cd8",
       "company": "ICEYE",
       "title": "AI Solutions Engineer",
@@ -187538,23 +186270,6 @@
       "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/Information-Systems-Security-Officer_R0344230-1",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-28T08:48:45.096070+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Faridabad-Haryana-India/Automation-Engineer_JR00050590",
-      "company": "ABB",
-      "title": "Automation Engineer",
-      "location": "Faridabad, Haryana, India",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Faridabad-Haryana-India/Automation-Engineer_JR00050590",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe",
@@ -191802,7 +190517,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8283641?gh_jid=8283641",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:36:46-05:00",
+      "posted_at": "2026-11-29T14:38:03-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -196750,23 +195465,6 @@
       "active": true
     },
     {
-      "uid": "workday:ntrs:/job/Bangalore-India/Quantitative-Engineer---Associate_R162452",
-      "company": "Northern Trust",
-      "title": "Quantitative Engineer - Associate",
-      "location": "Bangalore, India",
-      "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Bangalore-India/Quantitative-Engineer---Associate_R162452",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-10-26T19:38:18.187802+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:truist:/job/Charlotte-NC/Wealth-Digital-Strategist_R0121181",
       "company": "Truist",
       "title": "Wealth Digital Strategist",
@@ -197199,6 +195897,23 @@
       ],
       "first_seen": "2026-10-26T19:38:18.187802+00:00",
       "last_seen": "2026-11-07T02:11:35.496830+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:asml:/job/Wilton-CT-USA/Electronics-Design-Engineer_J-00351919-1",
+      "company": "ASML",
+      "title": "Electronics Design Engineer",
+      "location": "Wilton, CT, USA",
+      "url": "https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/Wilton-CT-USA/Electronics-Design-Engineer_J-00351919-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-26T19:38:18.187802+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
       "active": true
     },
     {
@@ -198642,7 +197357,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8259453?gh_jid=8259453",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:37:02-05:00",
+      "posted_at": "2026-11-29T14:38:21-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -200460,22 +199175,6 @@
       "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/WuXi/Test-Engineer--VCP_R4048412-1",
       "ats": "workday",
       "posted_at": "Posted 4 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-26T13:42:35.464889+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:genpact:/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Engineer---Service-Desk-P-4A_JR10030780",
-      "company": "Genpact",
-      "title": "Engineer - Service Desk P 4A",
-      "location": "1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad",
-      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Engineer---Service-Desk-P-4A_JR10030780",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -204006,7 +202705,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8283707?gh_jid=8283707",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:35:50-05:00",
+      "posted_at": "2026-11-29T14:37:21-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -213102,23 +211801,6 @@
       "active": true
     },
     {
-      "uid": "workday:ag:/job/Manching/New-Connectivity-Design-Hub-Engineer--d-f-m-_JR10449636-1",
-      "company": "Airbus",
-      "title": "New Connectivity Design Hub Engineer (d/f/m)",
-      "location": "Manching",
-      "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Manching/New-Connectivity-Design-Hub-Engineer--d-f-m-_JR10449636-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-22T12:09:57.935290+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:ag:/job/Bangalore-Area/Avionics-Verification---Validation-Engineer_JR10451718-1",
       "company": "Airbus",
       "title": "Avionics Verification & Validation Engineer",
@@ -213440,22 +212122,6 @@
       "title": "Backend Engineer II (Hybrid)",
       "location": "India - Pune",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/India---Pune/Engineer-II---SIEM-Integrations_R28246",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-22T12:09:57.935290+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:ebay:/job/Bengaluru-India/AI-Engineer---AI---Automation_R0077155",
-      "company": "eBay",
-      "title": "AI Engineer - AI & Automation",
-      "location": "Bengaluru, India",
-      "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/AI-Engineer---AI---Automation_R0077155",
       "ats": "workday",
       "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
@@ -226019,57 +224685,6 @@
       "active": true
     },
     {
-      "uid": "workday:abb:/job/Mumbai-Maharashtra-India/Field-Service-Engineer_JR00027765",
-      "company": "ABB",
-      "title": "Field Service Engineer",
-      "location": "2 Locations",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Mumbai-Maharashtra-India/Field-Service-Engineer_JR00027765",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-20T10:35:01.326242+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Malmo-Skane-County-Sweden/Master-s-Thesis--Model-based-Orchestration-of-Automation-Logic-in-a-Network-Centric-Control-Architecture_JR00050890",
-      "company": "ABB",
-      "title": "Master's Thesis: Model-based Orchestration of Automation Logic in a Network-Centric Control Architecture",
-      "location": "Malmo, Skane County, Sweden",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Malmo-Skane-County-Sweden/Master-s-Thesis--Model-based-Orchestration-of-Automation-Logic-in-a-Network-Centric-Control-Architecture_JR00050890",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-20T10:35:01.326242+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Vaesteras-Vastmanland-County-Sweden/Master-s-Thesis--Secure-IT-OT-Convergence-in-Network-Centric-Control-Architectures_JR00050895",
-      "company": "ABB",
-      "title": "Master's Thesis: Secure IT/OT Convergence in Network-Centric Control Architectures",
-      "location": "Vaesteras, Vastmanland County, Sweden",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Vaesteras-Vastmanland-County-Sweden/Master-s-Thesis--Secure-IT-OT-Convergence-in-Network-Centric-Control-Architectures_JR00050895",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-20T10:35:01.326242+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:stripe:8185012",
       "company": "Stripe",
       "title": "Software Engineer, Payin",
@@ -226525,22 +225140,6 @@
       "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24690",
       "ats": "oraclecloud",
       "posted_at": "2026-10-20",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-20T10:35:01.326242+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:genpact:/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Engineer---Infrastructure-Services-P-4A_JR10007385",
-      "company": "Genpact",
-      "title": "Engineer - Infrastructure Services P 4A",
-      "location": "1401-G-India: DLF Commercial Building 3, Phase V, Gurugram",
-      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Engineer---Infrastructure-Services-P-4A_JR10007385",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -231918,22 +230517,6 @@
       "active": true
     },
     {
-      "uid": "workday:mastercard:/job/Gurgaon-India/Creative-Data-Strategist--Associate-Managing-Consultant--1_R-294084",
-      "company": "Mastercard",
-      "title": "Creative Data Strategist (Associate Managing Consultant(-1",
-      "location": "Gurgaon, India",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Gurgaon-India/Creative-Data-Strategist--Associate-Managing-Consultant--1_R-294084",
-      "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-10-19T10:28:55.543571+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:lseg:/job/IND-BLR-Divyasree-Technopolis/Product-Hub-SRE_R0121560-1",
       "company": "LSEG",
       "title": "Product Hub SRE",
@@ -232237,6 +230820,74 @@
       ],
       "first_seen": "2026-10-19T10:28:55.543571+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Beijing-Beijing-China/R-D-Engineer_JR00016116",
+      "company": "ABB",
+      "title": "R&D Engineer",
+      "location": "Beijing, Beijing, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Beijing-Beijing-China/R-D-Engineer_JR00016116",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-19T10:28:55.543571+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Beijing-Beijing-China/IE-Engineer---Assembly-line_95625431-2",
+      "company": "ABB",
+      "title": "IE Engineer - Assembly line",
+      "location": "Beijing, Beijing, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Beijing-Beijing-China/IE-Engineer---Assembly-line_95625431-2",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-19T10:28:55.543571+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Beijing-Beijing-China/IE-Engineer--Welding---Sheet-metal_95623302-3",
+      "company": "ABB",
+      "title": "IE Engineer_ Welding & Sheet metal",
+      "location": "Beijing, Beijing, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Beijing-Beijing-China/IE-Engineer--Welding---Sheet-metal_95623302-3",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-19T10:28:55.543571+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Beijing-Beijing-China/Production-Engineering-Specialist_JR00020805",
+      "company": "ABB",
+      "title": "Production Engineering Specialist",
+      "location": "Beijing, Beijing, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Beijing-Beijing-China/Production-Engineering-Specialist_JR00020805",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-19T10:28:55.543571+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
       "active": true
     },
     {
@@ -232963,6 +231614,40 @@
       "active": true
     },
     {
+      "uid": "workday:abb:/job/Beijing-Beijing-China/Supplier-development-engineer_JR00020209",
+      "company": "ABB",
+      "title": "Supplier development engineer",
+      "location": "Beijing, Beijing, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Beijing-Beijing-China/Supplier-development-engineer_JR00020209",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-19T04:57:58.112844+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Beijing-Beijing-China/Supplier-Quality-Engineer_JR00018762-1",
+      "company": "ABB",
+      "title": "Supplier Quality Engineer",
+      "location": "Beijing, Beijing, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Beijing-Beijing-China/Supplier-Quality-Engineer_JR00018762-1",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-19T04:57:58.112844+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
       "uid": "workday:nvidia:/job/Israel-Yokneam/Lab-Infrastructure-and-Integrated-Systems-Engineer_JR2028031",
       "company": "NVIDIA",
       "title": "Lab Infrastructure and Integrated Systems Engineer",
@@ -233332,6 +232017,91 @@
       "active": true
     },
     {
+      "uid": "workday:abb:/job/Shanghai-Shanghai-China/R-D-Software-Engineer-HMI-_JR00014898",
+      "company": "ABB",
+      "title": "R&D Software Engineer(HMI)",
+      "location": "Shanghai, Shanghai, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Shanghai-Shanghai-China/R-D-Software-Engineer-HMI-_JR00014898",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-18T22:00:42.203931+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Shanghai-Shanghai-China/Sales-Support-Specialist_JR00016309",
+      "company": "ABB",
+      "title": "Cobot Application Engineer",
+      "location": "Shanghai, Shanghai, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Shanghai-Shanghai-China/Sales-Support-Specialist_JR00016309",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-18T22:00:42.203931+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Rotterdam-South-Holland-Netherlands/Service-Engineer-Marine---Ports-Drives_94540161",
+      "company": "ABB",
+      "title": "Service Engineer Marine & Ports Drives",
+      "location": "Rotterdam, South Holland, Netherlands",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Rotterdam-South-Holland-Netherlands/Service-Engineer-Marine---Ports-Drives_94540161",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-18T22:00:42.203931+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Jamshedpur-Jharkhand-India/Field-Service-Engineer_JR00022363",
+      "company": "ABB",
+      "title": "Field Service Engineer",
+      "location": "Jamshedpur, Jharkhand, India",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Jamshedpur-Jharkhand-India/Field-Service-Engineer_JR00022363",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-18T22:00:42.203931+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Shanghai-Shanghai-China/Proposal-Engineer-Welding_JR00021852-1",
+      "company": "ABB",
+      "title": "Proposal Engineer-Welding",
+      "location": "Shanghai, Shanghai, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Shanghai-Shanghai-China/Proposal-Engineer-Welding_JR00021852-1",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-18T22:00:42.203931+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
       "uid": "workday:tencent:/job/United-Kingdom-London/Associate-Account-Representative--Intern_R107662",
       "company": "Tencent",
       "title": "Associate Account Representative, Intern",
@@ -233529,54 +232299,6 @@
       "title": "CAD Engineer",
       "location": "India, Bengaluru",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-18T14:42:55.654584+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/LCM-Prod-Engineer_R121404",
-      "company": "Samsung",
-      "title": "LCM Prod. Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/LCM-Prod-Engineer_R121404",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-18T14:42:55.654584+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Main-Prod-Engineer_R121406",
-      "company": "Samsung",
-      "title": "Main Prod. Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Main-Prod-Engineer_R121406",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-18T14:42:55.654584+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/EPS-Prod---Maint-Engineer_R121401",
-      "company": "Samsung",
-      "title": "EPS Prod. & Maint. Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/EPS-Prod---Maint-Engineer_R121401",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -238054,7 +236776,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T11:01:35-05:00",
+      "posted_at": "2026-11-29T17:16:24-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -238354,6 +237076,57 @@
       ],
       "first_seen": "2026-10-16T05:15:17.305577+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Bangalore-Karnataka-India/Talent-Pool--FP-A--Data-Scientist---Analytics-Specialist----Data---AI-Specialist_JR00031176",
+      "company": "ABB",
+      "title": "Talent Pool -FP&A- Data Scientist / Analytics Specialist /  Data & AI Specialist",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Bangalore-Karnataka-India/Talent-Pool--FP-A--Data-Scientist---Analytics-Specialist----Data---AI-Specialist_JR00031176",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-16T05:15:17.305577+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Shanghai-Shanghai-China/Supplier--Quality-Engineer_JR00024540-1",
+      "company": "ABB",
+      "title": "Supplier  Quality Engineer",
+      "location": "Shanghai, Shanghai, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Shanghai-Shanghai-China/Supplier--Quality-Engineer_JR00024540-1",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-16T05:15:17.305577+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Beijing-Beijing-China/Power-electronics-engineer--main-circuit_96524954",
+      "company": "ABB",
+      "title": "Power electronics engineer, main circuit",
+      "location": "Beijing, Beijing, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Beijing-Beijing-China/Power-electronics-engineer--main-circuit_96524954",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-16T05:15:17.305577+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
       "active": true
     },
     {
@@ -238902,6 +237675,23 @@
       ],
       "first_seen": "2026-10-16T00:52:57.086775+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:abb:/job/Talent-Pool---Quality-and-Testing-Engineer_JR00020418",
+      "company": "ABB",
+      "title": "Talent Pool - Quality and Testing Engineer",
+      "location": "",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Talent-Pool---Quality-and-Testing-Engineer_JR00020418",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-16T00:52:57.086775+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
       "active": true
     },
     {
@@ -243905,134 +242695,6 @@
       "active": true
     },
     {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Maintenance-Engineer_R121400",
-      "company": "Samsung",
-      "title": "Maintenance Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Maintenance-Engineer_R121400",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-15T11:47:24.357669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Inj-Mold-Engineer_R121402",
-      "company": "Samsung",
-      "title": "Inj. Mold Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Inj-Mold-Engineer_R121402",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-15T11:47:24.357669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Injection-Maint-Engineer_R121403",
-      "company": "Samsung",
-      "title": "Injection Maint. Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Injection-Maint-Engineer_R121403",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-15T11:47:24.357669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Main-Maint-Engineer_R121405",
-      "company": "Samsung",
-      "title": "Main Maint. Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Main-Maint-Engineer_R121405",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-15T11:47:24.357669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Press-Assy-Engineer_R121407",
-      "company": "Samsung",
-      "title": "Press Assy. Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Press-Assy-Engineer_R121407",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-15T11:47:24.357669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Press-Prod-Maint-Engineer_R121408",
-      "company": "Samsung",
-      "title": "Press Prod. Maint. Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Press-Prod-Maint-Engineer_R121408",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-15T11:47:24.357669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Press-Prod-Engineer_R121409",
-      "company": "Samsung",
-      "title": "Press Prod. Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Press-Prod-Engineer_R121409",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-15T11:47:24.357669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Press-EPS-Mold-Engineer_R121410",
-      "company": "Samsung",
-      "title": "Press/EPS Mold Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Press-EPS-Mold-Engineer_R121410",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-15T11:47:24.357669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:sec:/job/Azrieli-Building-GHerzliya-Israel/Researcher--Optical-Systems---Machine-Learning_R121399",
       "company": "Samsung",
       "title": "Researcher— Optical Systems & Machine Learning",
@@ -246619,23 +245281,6 @@
       "active": true
     },
     {
-      "uid": "workday:abb:/job/Eggelsberg-Oberosterreich-Austria/Talent-Pool--Thesis-Opportunities-at-ABB-in-Austria--f-m-d-_JR00047814-1",
-      "company": "ABB",
-      "title": "Talent Pool: Thesis Opportunities at ABB in Austria (f/m/d)",
-      "location": "Eggelsberg, Oberosterreich, Austria",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Eggelsberg-Oberosterreich-Austria/Talent-Pool--Thesis-Opportunities-at-ABB-in-Austria--f-m-d-_JR00047814-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-14T19:48:57.205316+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:stripe:8265151",
       "company": "Stripe",
       "title": " IT Support Engineer",
@@ -248756,22 +247401,6 @@
       "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Software-Engineer_R4047701-1",
       "ats": "workday",
       "posted_at": "Posted 18 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-14T15:36:19.819152+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:genpact:/job/1401-G-India-Stellar-STPI-Noida/Developer---Automation-P-4A_JR10021653",
-      "company": "Genpact",
-      "title": "Developer - Automation P 4A",
-      "location": "1401-G-India: Stellar, STPI, Noida",
-      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Developer---Automation-P-4A_JR10021653",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -252959,23 +251588,6 @@
       "active": true
     },
     {
-      "uid": "workday:statestreet:/job/Hyderabad-India/Application-Security-Engineer---Officer_R-797626",
-      "company": "State Street",
-      "title": "Supply Chain Security Engineering - Officer",
-      "location": "2 Locations",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Application-Security-Engineer---Officer_R-797626",
-      "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-10-13T16:33:42.291434+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:truist:/job/Charlotte-NC/AI---Data-Consultant--Metadata-Catalog-_R0120713",
       "company": "Truist",
       "title": "AI & Data Consultant (Metadata Catalog)",
@@ -254562,22 +253174,6 @@
       "title": "Field Service Engineer (medtech)",
       "location": "Johannesburg",
       "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Johannesburg/Field-Service-Engineer--medtech-_R4047186-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-13T16:33:42.291434+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:genpact:/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Data-Engineer---Data-Engineering-4A_JR10030919",
-      "company": "Genpact",
-      "title": "Data Engineer - Data Engineering 4A",
-      "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
-      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Data-Engineer---Data-Engineering-4A_JR10030919",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -256983,22 +255579,6 @@
       "tags": [
         "quant",
         "hedge-fund"
-      ],
-      "first_seen": "2026-10-12T19:33:20.038416+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:invesco:/job/Hyderabad-Telangana/Quantitative-Analyst_R-15490",
-      "company": "Invesco",
-      "title": "Quantitative Analyst",
-      "location": "Hyderabad, Telangana",
-      "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Hyderabad-Telangana/Quantitative-Analyst_R-15490",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "asset-mgmt"
       ],
       "first_seen": "2026-10-12T19:33:20.038416+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -261632,7 +260212,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8209006?gh_jid=8209006",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:38:27-05:00",
+      "posted_at": "2026-11-29T14:39:44-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -262234,7 +260814,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8262223?gh_jid=8262223",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:36:58-05:00",
+      "posted_at": "2026-11-29T14:38:18-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -267190,7 +265770,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8159857?gh_jid=8159857",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:39:41-05:00",
+      "posted_at": "2026-11-29T14:40:59-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -267728,23 +266308,6 @@
       "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/39204",
       "ats": "oraclecloud",
       "posted_at": "2026-10-08",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-08T20:44:11.702669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:roche:/job/Hyderabad/Data-Scientist---RDT-Pharma-R-D_202607-119687",
-      "company": "Roche",
-      "title": "Data Scientist - RDT Pharma R&D",
-      "location": "Hyderabad",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Hyderabad/Data-Scientist---RDT-Pharma-R-D_202607-119687",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "swe",
@@ -268825,7 +267388,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8242621?gh_jid=8242621",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:37:30-05:00",
+      "posted_at": "2026-11-29T14:38:50-05:00",
       "category": "internship",
       "tags": [
         "gaming"
@@ -268841,7 +267404,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:37:27-05:00",
+      "posted_at": "2026-11-29T14:38:47-05:00",
       "category": "internship",
       "tags": [
         "gaming"
@@ -268857,7 +267420,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8159854?gh_jid=8159854",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:39:39-05:00",
+      "posted_at": "2026-11-29T14:40:57-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -271657,22 +270220,6 @@
       "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24565",
       "ats": "oraclecloud",
       "posted_at": "2026-10-08",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-08T07:38:59.690824+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:genpact:/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Developer---Application-Development-Microsoft-P-4A_JR10028287",
-      "company": "Genpact",
-      "title": "Developer - Application Development Microsoft P 4A",
-      "location": "1401-G-India: 14-45, Uppal L&R, STPI, Hyderabad",
-      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Developer---Application-Development-Microsoft-P-4A_JR10028287",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -275985,38 +274532,6 @@
       "active": true
     },
     {
-      "uid": "workday:mastercard:/job/Dubai-United-Arab-Emirates/Intern--Technical-Program-Management_R-284922-2",
-      "company": "Mastercard",
-      "title": "Intern, Technical Program Management - Dubai, United Arab Emirates",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Intern--Technical-Program-Management_R-284922-2",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
-      "category": "internship",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-10-07T09:29:19.869746+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:mastercard:/job/Dubai-United-Arab-Emirates/Intern--Technical-Program-Management_R-284922-1",
-      "company": "Mastercard",
-      "title": "Intern, Technical Program Management - Dubai, United Arab Emirates",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Dubai-United-Arab-Emirates/Intern--Technical-Program-Management_R-284922-1",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
-      "category": "internship",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-10-07T09:29:19.869746+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:fiserv:/job/Dublin-Ireland/Senior-Automation-Engineer_R-10373237",
       "company": "Fiserv",
       "title": "Software Development Engineer in Test (SDET)",
@@ -278733,23 +277248,6 @@
       "active": true
     },
     {
-      "uid": "workday:statestreet:/job/Bangalore-India/AQE-Research-Analyst--Officer_R-794210",
-      "company": "State Street",
-      "title": "Systematic Equity Active, Research Analyst, Officer",
-      "location": "Bangalore, India",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Bangalore-India/AQE-Research-Analyst--Officer_R-794210",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-10-06T19:12:11.269095+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:shell:/job/Texas---Houston---One-Thousand-Main/Trader-Intelligence-Engineer_R212216",
       "company": "Shell",
       "title": "Trader Intelligence Engineer",
@@ -280322,60 +278820,6 @@
       "active": true
     },
     {
-      "uid": "workday:lombardodier:/job/Geneva/Quantitative-Analyst-Intern-Multi-Asset_R0007658",
-      "company": "Lombard Odier",
-      "title": "Quantitative Analyst Intern Multi-Asset",
-      "location": "Geneva",
-      "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Quantitative-Analyst-Intern-Multi-Asset_R0007658",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "asset-mgmt",
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:lombardodier:/job/Geneva/Generative-AI-Intern_R0007656",
-      "company": "Lombard Odier",
-      "title": "Generative AI Intern",
-      "location": "Geneva",
-      "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Generative-AI-Intern_R0007656",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "asset-mgmt",
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:lombardodier:/job/Geneva/Quantitative-Research-Intern---AI-for-Investment-Research_R0007657",
-      "company": "Lombard Odier",
-      "title": "Quantitative Research Intern – AI for Investment Research",
-      "location": "Geneva",
-      "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Quantitative-Research-Intern---AI-for-Investment-Research_R0007657",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "asset-mgmt",
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:centrica:/job/Dublin/Heating-Engineer_R0089052",
       "company": "Centrica Energy",
       "title": "Heating Engineer",
@@ -280548,38 +278992,6 @@
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:mastercard:/job/Riyadh-Saudi-Arabia/Associate-Consultant-Intern--Summer-2027---Saudi-Arabia_R-287594-2",
-      "company": "Mastercard",
-      "title": "Associate Consultant Intern, Summer 2027 – Saudi Arabia",
-      "location": "Riyadh, Saudi Arabia",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Consultant-Intern--Summer-2027---Saudi-Arabia_R-287594-2",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
-      "category": "internship",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:mastercard:/job/Riyadh-Saudi-Arabia/Associate-Consultant-Intern--Summer-2027---Saudi-Arabia_R-287594-1",
-      "company": "Mastercard",
-      "title": "Associate Consultant Intern, Summer 2027 – Saudi Arabia",
-      "location": "Riyadh, Saudi Arabia",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Riyadh-Saudi-Arabia/Associate-Consultant-Intern--Summer-2027---Saudi-Arabia_R-287594-1",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
-      "category": "internship",
       "tags": [
         "fintech"
       ],
@@ -281843,74 +280255,6 @@
       "active": true
     },
     {
-      "uid": "workday:abb:/job/Vittuone-Milano-Italy/Internship---R-D-Associate-Engineer_JR00032907",
-      "company": "ABB",
-      "title": "Internship - R&D Associate Engineer",
-      "location": "Vittuone, Milano, Italy",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Vittuone-Milano-Italy/Internship---R-D-Associate-Engineer_JR00032907",
-      "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:novartis:/job/Prague/Head-DDIT-ISC-Software-Development-Governance--Integrity---Secure-Software-Development-Life-Cycle--SDLC-_REQ-10087885",
-      "company": "Novartis",
-      "title": "Head DDIT ISC Software Development Governance, Integrity & Secure Software Development Life Cycle (SDLC)",
-      "location": "Prague",
-      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Prague/Head-DDIT-ISC-Software-Development-Governance--Integrity---Secure-Software-Development-Life-Cycle--SDLC-_REQ-10087885",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:novartis:/job/Barcelona-Gran-Va/Head-DDIT-ISC-Software-Development-Governance--Integrity---Secure-Software-Development-Life-Cycle--SDLC-_REQ-10086686",
-      "company": "Novartis",
-      "title": "Head DDIT ISC Software Development Governance, Integrity & Secure Software Development Life Cycle (SDLC)",
-      "location": "Barcelona Gran Vía",
-      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Barcelona-Gran-Va/Head-DDIT-ISC-Software-Development-Governance--Integrity---Secure-Software-Development-Life-Cycle--SDLC-_REQ-10086686",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:novartis:/job/Hyderabad-Office/Head-DDIT-ISC-Software-Development-Governance--Integrity---Secure-Software-Development-Life-Cycle--SDLC-_REQ-10087247",
-      "company": "Novartis",
-      "title": "Head DDIT ISC Software Development Governance, Integrity & Secure Software Development Life Cycle (SDLC)",
-      "location": "Hyderabad (Office)",
-      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Head-DDIT-ISC-Software-Development-Governance--Integrity---Secure-Software-Development-Life-Cycle--SDLC-_REQ-10087247",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:lego:/job/Singapore/Content-Creator-Intern_0000038778",
       "company": "LEGO Group",
       "title": "Content Creator Intern",
@@ -282157,22 +280501,6 @@
       "title": "Product Development Engineer (eBeam)",
       "location": "Singapore, Singapore",
       "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Singapore-Singapore/Product-Development-Engineer--eBeam-_2641506",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:sec:/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Safety-Engineer_R119402",
-      "company": "Samsung",
-      "title": "Safety Engineer",
-      "location": "Kom Abu Radi Industrial Zone, Al Wasta, Beni Suef, Egypt",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Kom-Abu-Radi-Industrial-Zone-Al-Wasta-Beni-Suef-Egypt/Safety-Engineer_R119402",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -283043,22 +281371,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10570029/data-scientist-iii-amazon-1p-credito-payments",
       "ats": "amazon",
       "posted_at": "2026-10-06",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-06T06:39:00.272558+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:cadence:/job/BANGALORE/Firmware-Engineer-II_R56564",
-      "company": "Cadence",
-      "title": "Firmware Engineer II",
-      "location": "BANGALORE",
-      "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/BANGALORE/Firmware-Engineer-II_R56564",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -286052,125 +284364,6 @@
       "active": true
     },
     {
-      "uid": "workday:unilever:/job/Rotterdam---Hofplein-19/Internship--27--Sustainable-Business-and-Communications_R-1189141",
-      "company": "Unilever",
-      "title": "Internship '27: Sustainable Business and Communications",
-      "location": "Rotterdam - Hofplein 19",
-      "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Rotterdam---Hofplein-19/Internship--27--Sustainable-Business-and-Communications_R-1189141",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:unilever:/job/Rotterdam---Hofplein-19/Internship--27--Supply-Chain-and-Operations_R-1189149",
-      "company": "Unilever",
-      "title": "Internship '27: Supply Chain and Operations",
-      "location": "Rotterdam - Hofplein 19",
-      "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Rotterdam---Hofplein-19/Internship--27--Supply-Chain-and-Operations_R-1189149",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:unilever:/job/Rotterdam---Hofplein-19/Internship--27-----Customer-Development---Category---Account-Management_R-1189150",
-      "company": "Unilever",
-      "title": "Internship '27:  - Customer Development - Category & Account Management",
-      "location": "Rotterdam - Hofplein 19",
-      "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Rotterdam---Hofplein-19/Internship--27-----Customer-Development---Category---Account-Management_R-1189150",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:unilever:/job/Rotterdam---Hofplein-19/Internship--27--Customer-Development_R-1189152",
-      "company": "Unilever",
-      "title": "Internship '27: Customer Development",
-      "location": "Rotterdam - Hofplein 19",
-      "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Rotterdam---Hofplein-19/Internship--27--Customer-Development_R-1189152",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:unilever:/job/Rotterdam---Hofplein-19/Internship--27--Finance_R-1189146",
-      "company": "Unilever",
-      "title": "Internship '27: Finance",
-      "location": "Rotterdam - Hofplein 19",
-      "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Rotterdam---Hofplein-19/Internship--27--Finance_R-1189146",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:unilever:/job/Rotterdam---Hofplein-19/Internship--27--Digital-Finance_R-1189144",
-      "company": "Unilever",
-      "title": "Internship '27: Digital Finance",
-      "location": "Rotterdam - Hofplein 19",
-      "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Rotterdam---Hofplein-19/Internship--27--Digital-Finance_R-1189144",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:unilever:/job/Rotterdam---Hofplein-19/Internship--27--Human-Resources_R-1189147",
-      "company": "Unilever",
-      "title": "Internship '27: Human Resources",
-      "location": "Rotterdam - Hofplein 19",
-      "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Rotterdam---Hofplein-19/Internship--27--Human-Resources_R-1189147",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "smartrecruiters:auto1:744000153543079",
       "company": "Auto1 Group",
       "title": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
@@ -286332,23 +284525,6 @@
       "ats": "smartrecruiters",
       "posted_at": "2026-10-05T10:40:43.626Z",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Bangalore-Karnataka-India/Project-engineer_JR00047762",
-      "company": "ABB",
-      "title": "Project engineer",
-      "location": "Bangalore, Karnataka, India",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Bangalore-Karnataka-India/Project-engineer_JR00047762",
-      "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -288191,38 +286367,6 @@
         "swe",
         "ai",
         "uk"
-      ],
-      "first_seen": "2026-10-05T09:17:11.218071+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:mastercard:/job/Dubai-United-Arab-Emirates/Global-Markets-Launch-Graduate-Rotational-Program-2027---Associate-Product-Specialist---Associate-Analyst--Account-Management--Dubai--UAE--UAE-Nationals-Preferred-_R-292816-2",
-      "company": "Mastercard",
-      "title": "Global Markets Launch Graduate Rotational Program 2027 - Associate Product Specialist & Associate Analyst, Account Management- Dubai, UAE (UAE Nationals Preferred)",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Global-Markets-Launch-Graduate-Rotational-Program-2027---Associate-Product-Specialist---Associate-Analyst--Account-Management--Dubai--UAE--UAE-Nationals-Preferred-_R-292816-2",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
-      "category": "new-grad",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-10-05T09:17:11.218071+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:mastercard:/job/Dubai-United-Arab-Emirates/Global-Markets-Launch-Graduate-Rotational-Program-2027---Associate-Product-Specialist---Associate-Analyst--Account-Management--Dubai--UAE--UAE-Nationals-Preferred-_R-292816-1",
-      "company": "Mastercard",
-      "title": "Global Markets Launch Graduate Rotational Program 2027 - Associate Product Specialist & Associate Analyst, Account Management- Dubai, UAE (UAE Nationals Preferred)",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Dubai-United-Arab-Emirates/Global-Markets-Launch-Graduate-Rotational-Program-2027---Associate-Product-Specialist---Associate-Analyst--Account-Management--Dubai--UAE--UAE-Nationals-Preferred-_R-292816-1",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
-      "category": "new-grad",
-      "tags": [
-        "fintech"
       ],
       "first_seen": "2026-10-05T09:17:11.218071+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -301476,23 +299620,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:vanguard:/job/Hyderabad-India/Application-Engineer---III_178296",
-      "company": "Vanguard",
-      "title": "Application Engineer - III",
-      "location": "Hyderabad, India",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Hyderabad-India/Application-Engineer---III_178296",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:vanguard:/job/Hyderabad-India/Application-Engineer---III-PI-Tech-Invest---Gifting_179088",
       "company": "Vanguard",
       "title": "Application Engineer - III (Java, React, AWS)",
@@ -309801,24 +307928,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:barclays:/job/Pune-Gera-Commerzone-SEZ/Full-Stack-Engineer_JR-0000127774",
-      "company": "Barclays",
-      "title": "Full Stack Engineer",
-      "location": "Pune, Gera Commerzone SEZ",
-      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Full-Stack-Engineer_JR-0000127774",
-      "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:barclays:/job/Glasgow-Campus/Developer-Platform-Engineer_JR-0000092605",
       "company": "Barclays",
       "title": "Developer Platform Engineer",
@@ -316721,40 +314830,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:citi:/job/Warsaw--Poland/Technology---Cyber-Security--Summer-Analyst--Warsaw-2027_26999062",
-      "company": "Citi",
-      "title": "Technology - Cyber Security, Summer Analyst, Warsaw 2027",
-      "location": "Warsaw  Poland",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Technology---Cyber-Security--Summer-Analyst--Warsaw-2027_26999062",
-      "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:citi:/job/Warsaw--Poland/Technology---Infrastructure--Summer-Analyst--Warsaw-2027_26999106",
-      "company": "Citi",
-      "title": "Technology - Infrastructure, Summer Analyst, Warsaw 2027",
-      "location": "Warsaw  Poland",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Technology---Infrastructure--Summer-Analyst--Warsaw-2027_26999106",
-      "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:citi:/job/Tampa-Florida-United-States/Functions---Finance--Summer-Associate--Tampa---USA--2027_26997272",
       "company": "Citi",
       "title": "Functions - Finance, Summer Associate, Tampa - USA, 2027",
@@ -318548,74 +316623,6 @@
       "ats": "oraclecloud",
       "posted_at": "2026-10-21",
       "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "oraclecloud:jpmc:210784369",
-      "company": "J.P. Morgan",
-      "title": "2027 Markets Quantitative Trading & Research Associate Program – Off-Cycle Internship - Hong Kong",
-      "location": "Hong Kong",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784369",
-      "ats": "oraclecloud",
-      "posted_at": "2026-09-14",
-      "category": "internship",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "oraclecloud:jpmc:210784371",
-      "company": "J.P. Morgan",
-      "title": "2027 Markets Quantitative Trading & Research Analyst Program – Off-Cycle Internship - Hong Kong",
-      "location": "Hong Kong",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784371",
-      "ats": "oraclecloud",
-      "posted_at": "2026-09-14",
-      "category": "internship",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "oraclecloud:jpmc:210784061",
-      "company": "J.P. Morgan",
-      "title": "2027 Markets Quantitative Trading & Research Associate Program – Off-Cycle Internship - Singapore",
-      "location": "Singapore",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784061",
-      "ats": "oraclecloud",
-      "posted_at": "2026-09-13",
-      "category": "internship",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "oraclecloud:jpmc:210784366",
-      "company": "J.P. Morgan",
-      "title": "2027 Markets Quantitative Trading & Research Analyst Program – Off-Cycle Internship - Singapore",
-      "location": "Singapore",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784366",
-      "ats": "oraclecloud",
-      "posted_at": "2026-09-13",
-      "category": "internship",
       "tags": [
         "bank"
       ],
@@ -326520,24 +324527,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:statestreet:/job/Hyderabad-India/Cloud-Platform-Engineering---Azure-Security--AVP_R-798939",
-      "company": "State Street",
-      "title": "Cloud Platform Engineering - Azure Security, AVP",
-      "location": "Hyderabad, India",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Cloud-Platform-Engineering---Azure-Security--AVP_R-798939",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:statestreet:/job/Quincy-Massachusetts/Data-Analytics---Snowflake-Technical-Engineering-Lead--AVP_R-796092",
       "company": "State Street",
       "title": "Data Analytics - Snowflake Technical Engineer, AVP",
@@ -326579,24 +324568,6 @@
       "title": "Primary Systems Analyst",
       "location": "Burlington Massachusetts",
       "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/Primary-Systems-Analyst_R-798872",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:statestreet:/job/Krakow-Poland/Software-Engineer--Officer_R-794899",
-      "company": "State Street",
-      "title": "Software Engineer, Officer",
-      "location": "Krakow, Poland",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Krakow-Poland/Software-Engineer--Officer_R-794899",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -328892,25 +326863,6 @@
       "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Rotterdam---Weena/Trading-Operator_R206799",
       "ats": "workday",
       "posted_at": "Posted 2 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:shell:/job/Bangalore-RMZ-ECO-WORLD/Software-Engineer---ENDUR_R211441-1",
-      "company": "Shell",
-      "title": "Software Engineer - ENDUR",
-      "location": "Bangalore RMZ-ECO WORLD",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Bangalore-RMZ-ECO-WORLD/Software-Engineer---ENDUR_R211441-1",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
@@ -360855,24 +358807,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:murex:/job/Beirut/Undergraduate-Internship-Program-2027_JR103127",
-      "company": "Murex",
-      "title": "Undergraduate Internship Program 2027",
-      "location": "Beirut",
-      "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Beirut/Undergraduate-Internship-Program-2027_JR103127",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:murex:/job/Santiago/Test-Engineer-Consultant_JR102976",
       "company": "Murex",
       "title": "Test Engineer Consultant",
@@ -377271,24 +375205,6 @@
       "backfill": true
     },
     {
-      "uid": "smartrecruiters:BoschGroup:744000114890898",
-      "company": "Bosch",
-      "title": "Engineer - Process (Fixing Value Stream)",
-      "location": "Bayan Lepas, Pulau Pinang, my",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000114890898",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-03-16T04:43:22.413Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "smartrecruiters:BoschGroup:744000113981536",
       "company": "Bosch",
       "title": "Internship 2026, Industrial Engineering, Power Solutions (HmjP/TEF61)",
@@ -381779,42 +379695,6 @@
       "ats": "workday",
       "posted_at": "Posted 26 Days Ago",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:roche:/job/Hyderabad/Developer-Advocate_202607-119653",
-      "company": "Roche",
-      "title": "Developer Advocate",
-      "location": "Hyderabad",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Hyderabad/Developer-Advocate_202607-119653",
-      "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:roche:/job/Madrid/Developer-Advocate_202609-124294-1",
-      "company": "Roche",
-      "title": "Developer Advocate - (Full-stack software development, DevOps, or Platform Engineering)",
-      "location": "Madrid",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Madrid/Developer-Advocate_202609-124294-1",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -390591,24 +388471,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:rollsroyce:/job/Arnstadt/Overhaul-Business-Engineer--f-m-d-_JR6142605-1",
-      "company": "Rolls-Royce",
-      "title": "Overhaul Business Engineer (f/m/d)",
-      "location": "Arnstadt",
-      "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/professional/job/Arnstadt/Overhaul-Business-Engineer--f-m-d-_JR6142605-1",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:rollsroyce:/job/Bangkok/Application-Engineer_JR6156219",
       "company": "Rolls-Royce",
       "title": "Application Engineer",
@@ -394155,24 +392017,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:abb:/job/Vaesteras-Sweden/Thesis-Work-for-Design-for-circularity---Reversible-adhesives_JR00049224",
-      "company": "ABB",
-      "title": "Thesis Work for Design for circularity – Reversible adhesives",
-      "location": "Vaesteras, Sweden",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Vaesteras-Sweden/Thesis-Work-for-Design-for-circularity---Reversible-adhesives_JR00049224",
-      "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:abb:/job/Cheonan-si-Chungcheongnam-do-Republic-of-Korea/Project-Engineer---Cement---Metal-Industry--Cheonan_JR00049062",
       "company": "ABB",
       "title": "Project Engineer - Cement & Metal Industry, Cheonan",
@@ -394198,24 +392042,6 @@
       "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Vega-Baja-Puerto-Rico/Molding-Engineer_JR00044959",
       "ats": "workday",
       "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:abb:/job/Quartino-Ticino-Switzerland/R-D-Engineer--f-m-d--80-100-_JR00046744-1",
-      "company": "ABB",
-      "title": "R&D Engineer (f/m/d) 80-100%",
-      "location": "Quartino, Ticino, Switzerland",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Quartino-Ticino-Switzerland/R-D-Engineer--f-m-d--80-100-_JR00046744-1",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "swe",
@@ -394713,60 +392539,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:abb:/job/Ahmedabad-Gujarat-India/Application-Development-Engineer_JR00047664",
-      "company": "ABB",
-      "title": "Application Development Engineer",
-      "location": "Ahmedabad, Gujarat, India",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Ahmedabad-Gujarat-India/Application-Development-Engineer_JR00047664",
-      "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:abb:/job/Cairo-Cairo-Egypt/Field-Service-Engineer_JR00025794",
-      "company": "ABB",
-      "title": "Field Service Engineer",
-      "location": "Cairo, Cairo, Egypt",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Cairo-Cairo-Egypt/Field-Service-Engineer_JR00025794",
-      "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:abb:/job/Brno-Jihomoravsk-kraj-Czechia/Functional-Safety-Engineer_JR00003597",
-      "company": "ABB",
-      "title": "Functional Safety Engineer",
-      "location": "2 Locations",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Brno-Jihomoravsk-kraj-Czechia/Functional-Safety-Engineer_JR00003597",
-      "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:abb:/job/Brno-Jihomoravsky-Czechia/Commissioning-Engineer_JR00040982",
       "company": "ABB",
       "title": "Commissioning Engineer",
@@ -394990,24 +392762,6 @@
       "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/Process-Engineer_JR00044376",
       "ats": "workday",
       "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:abb:/job/Baden-Daettwil-Aargau-Switzerland/Research-Scientist-in-Operational-Technology--OT--Cybersecurity--80-100--_JR00047028",
-      "company": "ABB",
-      "title": "Research Scientist in Operational Technology (OT) Cybersecurity (80-100%)",
-      "location": "Baden-Daettwil, Aargau, Switzerland",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/Research-Scientist-in-Operational-Technology--OT--Cybersecurity--80-100--_JR00047028",
-      "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "swe",
@@ -395747,24 +393501,6 @@
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:abb:/job/Minden-North-Rhine-Westphalia-Germany/Senior-FPGA-Engineer--m-f-d-_JR00025434-1",
-      "company": "ABB",
-      "title": "FPGA Engineer (m/f/d)",
-      "location": "Minden, North Rhine-Westphalia, Germany",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Minden-North-Rhine-Westphalia-Germany/Senior-FPGA-Engineer--m-f-d-_JR00025434-1",
-      "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -409339,7 +407075,7 @@
       "location": "Auckland, NZ",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7819101003",
       "ats": "greenhouse",
-      "posted_at": "2026-11-02T17:20:03-05:00",
+      "posted_at": "2026-11-29T15:59:04-05:00",
       "category": "internship",
       "tags": [
         "swe"
@@ -435110,23 +432846,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:chewy:/job/Plantation-FL/Functional-Developer-II---Oracle-ERP-Finance_R30723",
-      "company": "Chewy",
-      "title": "Functional Developer II – Oracle ERP Finance",
-      "location": "Plantation, FL",
-      "url": "https://chewy.wd5.myworkdayjobs.com/en-US/External/job/Plantation-FL/Functional-Developer-II---Oracle-ERP-Finance_R30723",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:chewy:/job/Boston-MA/Software-Engineer-II_R29125",
       "company": "Chewy",
       "title": "Software Engineer II - Python",
@@ -435610,23 +433329,6 @@
       "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/London-United-Kingdom/Solutions-Engineer_2025465",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:cisco:/job/Luxembourg-Luxembourg/Solutions-Engineer---Portfolio---Lux_2026534-1",
-      "company": "Cisco",
-      "title": "Solutions Engineer - Portfolio - Lux",
-      "location": "Luxembourg, Luxembourg",
-      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Luxembourg-Luxembourg/Solutions-Engineer---Portfolio---Lux_2026534-1",
-      "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -437019,23 +434721,6 @@
       "title": "Graduate Software Engineer",
       "location": "Galway, Ireland",
       "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Galway-Ireland/Graduate-Software-Engineer_2024624",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:cisco:/job/Bangalore-India/Embedded-Software-Engineering-Technical-Leader_2023658",
-      "company": "Cisco",
-      "title": "Embedded Software Engineering Technical Leader",
-      "location": "Bangalore, India",
-      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Embedded-Software-Engineering-Technical-Leader_2023658",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -438476,23 +436161,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:ebay:/job/Bengaluru-India/Data-Scientist_R0076348",
-      "company": "eBay",
-      "title": "Data Scientist",
-      "location": "Bengaluru, India",
-      "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Data-Scientist_R0076348",
-      "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:ebay:/job/Toronto/Applied-Researcher-2---Multimodal-AI_R0076706",
       "company": "eBay",
       "title": "Applied Researcher 2 - Multimodal AI",
@@ -438568,23 +436236,6 @@
       "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/San-Jose/GitHub-Enterprise-Platform-Engineer_R0075438",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:ebay:/job/Bengaluru-India/Agentic-Analytics-Products-Developer_R0076062",
-      "company": "eBay",
-      "title": "Agentic Analytics Products Developer",
-      "location": "Bengaluru, India",
-      "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Agentic-Analytics-Products-Developer_R0076062",
-      "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -451753,23 +449404,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:nike:/job/Karnataka-India/Software-Engineer-II--ITC_R-91634",
-      "company": "Nike",
-      "title": "Software Engineer II, ITC",
-      "location": "Karnataka, India",
-      "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Software-Engineer-II--ITC_R-91634",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:nike:/job/Beaverton-Oregon/NIKE--Inc-NXT-Apparel-Design-Graduate-Internship_R-94427",
       "company": "Nike",
       "title": "NIKE, Inc. Apparel Design, Innovation Graduate Internship",
@@ -454512,23 +452146,6 @@
       "title": "Experienced Implant Equipment Engineer",
       "location": "12100 Samsung Blvd, Austin, TX, USA",
       "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Experienced-Implant-Equipment-Engineer_R120814",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:sec:/job/Bavaria-Towers-Munich-Germany/Field-Application-Engineer---Memory_R117501",
-      "company": "Samsung",
-      "title": "Field Application Engineer - Memory",
-      "location": "Bavaria Towers, Munich, Germany",
-      "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Field-Application-Engineer---Memory_R117501",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -457592,23 +455209,6 @@
       "ats": "oraclecloud",
       "posted_at": "2026-09-23",
       "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "oraclecloud:edbz:25017848",
-      "company": "Texas Instruments",
-      "title": "Embedded Software Engineer - Security",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017848",
-      "ats": "oraclecloud",
-      "posted_at": "2026-09-23",
-      "category": "full-time",
       "tags": [
         "swe"
       ],
@@ -461552,6 +459152,23 @@
       "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-McLean-Virginia/Software-Engineer_JREQ193870",
       "ats": "workday",
       "posted_at": "Posted 19 Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "workday:thomsonreuters:/job/Hong-Kong-Hong-Kong/Awards-Researcher--Events_JREQ202493",
+      "company": "Thomson Reuters",
+      "title": "Awards Researcher, Events",
+      "location": "",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Hong-Kong-Hong-Kong/Awards-Researcher--Events_JREQ202493",
+      "ats": "workday",
+      "posted_at": "Posted Today",
       "category": "full-time",
       "tags": [
         "swe"
@@ -481248,6 +478865,23 @@
       "backfill": true
     },
     {
+      "uid": "workday:amat:/job/Santa-ClaraCA/Systems-Engineer---RF-Sensors_R2625694",
+      "company": "Applied Materials",
+      "title": "Systems Engineer - RF Sensors",
+      "location": "Santa Clara,CA",
+      "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Systems-Engineer---RF-Sensors_R2625694",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-11-29T23:13:12.948003+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
       "uid": "workday:amat:/job/KaohsiungTWN/XMLNAME--2026-New-College-Graduate--Process-Support-Engineer_R2625605-1",
       "company": "Applied Materials",
       "title": "【2026 New College Graduate 新鮮人專區】Process Support Engineer 製程工程師",
@@ -494456,23 +492090,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:genpact:/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Analyst---Data-Engineering-5A_JR10023901",
-      "company": "Genpact",
-      "title": "Analyst - Data Engineering 5A",
-      "location": "1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad",
-      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Analyst---Data-Engineering-5A_JR10023901",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:genpact:/job/1901-G-Php-16th-Flr-Skyrise-4B-Cebu-IT-Park-PH/Process-Developer_HMS068168",
       "company": "Genpact",
       "title": "Process Developer",
@@ -502870,7 +500487,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8226958?gh_jid=8226958",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:37:54-05:00",
+      "posted_at": "2026-11-29T14:39:14-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -505022,7 +502639,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8171283?gh_jid=8171283",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:39:07-05:00",
+      "posted_at": "2026-11-29T14:40:27-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -506074,7 +503691,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8168881?gh_jid=8168881",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:39:20-05:00",
+      "posted_at": "2026-11-29T14:40:38-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -513183,7 +510800,7 @@
       "location": "San Mateo, CA, United States",
       "url": "https://careers.roblox.com/jobs/8171506?gh_jid=8171506",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T02:39:37-05:00",
+      "posted_at": "2026-11-29T14:40:55-05:00",
       "category": "full-time",
       "tags": [
         "gaming"
@@ -516819,22 +514436,6 @@
       "ats": "greenhouse",
       "posted_at": "2026-11-04T11:38:51-05:00",
       "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-08-31T20:27:09.776957+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "lever:palantir:701a9307-0619-45d3-b077-cabe9897cd12",
-      "company": "Palantir Technologies",
-      "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-      "location": "Honolulu, HI",
-      "url": "https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12",
-      "ats": "lever",
-      "posted_at": "2026-08-31T16:27:36.814000+00:00",
-      "category": "new-grad",
       "tags": [
         "swe"
       ],
@@ -521600,22 +519201,6 @@
       "active": true
     },
     {
-      "uid": "workday:salesforce:/job/India---Hyderabad/Associate-Technical-Support-Engineer_JR356515",
-      "company": "Salesforce",
-      "title": "Associate Technical Support Engineer (French/German/ Italian/Portuguese Speaking)",
-      "location": "India - Hyderabad",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Associate-Technical-Support-Engineer_JR356515",
-      "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-08-18T06:23:15.960903+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "ashby:Mercor:40cc6334-3a6c-42f8-a4ec-d490486d00e8",
       "company": "Mercor",
       "title": "Research Engineer – Benchmarking",
@@ -521904,7 +519489,7 @@
       "location": "Munich, Germany",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
       "ats": "greenhouse",
-      "posted_at": "2026-08-28T16:45:54-04:00",
+      "posted_at": "2026-11-29T18:01:44-05:00",
       "category": "full-time",
       "tags": [
         "ai",
@@ -528363,54 +525948,6 @@
       "active": true
     },
     {
-      "uid": "lever:palantir:33243fb5-6907-40c7-930c-968b25d825d0",
-      "company": "Palantir Technologies",
-      "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-      "location": "Palo Alto, CA",
-      "url": "https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0",
-      "ats": "lever",
-      "posted_at": "2025-10-29T20:26:17.197000+00:00",
-      "category": "new-grad",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-07-24T22:20:59.892060+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "lever:palantir:5a28f3a5-8655-47f2-ab19-a79b8a319da8",
-      "company": "Palantir Technologies",
-      "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-      "location": "Washington, D.C.",
-      "url": "https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8",
-      "ats": "lever",
-      "posted_at": "2025-10-29T20:27:12.326000+00:00",
-      "category": "new-grad",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-07-24T22:20:59.892060+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "lever:palantir:91117724-9389-48dc-912f-98e48d4d45d8",
-      "company": "Palantir Technologies",
-      "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-      "location": "New York, NY",
-      "url": "https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8",
-      "ats": "lever",
-      "posted_at": "2025-10-29T18:27:22.352000+00:00",
-      "category": "new-grad",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-07-24T22:20:59.892060+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:pdtpartners:8077685",
       "company": "PDT Partners",
       "title": "Summer 2027 Software Engineering Intern",
@@ -529797,7 +527334,7 @@
       "location": "Abu Dhabi, United Arab Emirates",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5185352007?gh_jid=5185352007",
       "ats": "greenhouse",
-      "posted_at": "2026-11-16T21:23:01-05:00",
+      "posted_at": "2026-11-29T17:12:31-05:00",
       "category": "full-time",
       "tags": [
         "swe"
