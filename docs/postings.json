@@ -1,7 +1,329 @@
 {
-  "generated_at": "2026-11-29T08:05:16.320058+00:00",
-  "count": 33605,
+  "generated_at": "2026-11-29T17:00:31.989946+00:00",
+  "count": 33544,
   "postings": [
+    {
+      "uid": "workday:cmcmarkets:/job/Singapore/Finance-Intern_CMC5912",
+      "company": "CMC Markets",
+      "title": "Finance Intern",
+      "location": "Singapore",
+      "url": "https://cmcmarkets.wd3.myworkdayjobs.com/en-US/CMC_Markets_Careers/job/Singapore/Finance-Intern_CMC5912",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "internship",
+      "tags": [
+        "fintech",
+        "uk"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "greenhouse:payoneer:8419266",
+      "company": "Payoneer",
+      "title": "AI-Native Pod Leader — Payoneer R&D",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "url": "https://www.payoneer.com/careers/position/8419266/?gh_jid=8419266",
+      "ats": "greenhouse",
+      "posted_at": "2026-11-29T05:56:18-05:00",
+      "category": "full-time",
+      "tags": [
+        "fintech"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "greenhouse:payoneer:8416431",
+      "company": "Payoneer",
+      "title": "Backend Engineer, Commercial Foundations",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "url": "https://www.payoneer.com/careers/position/8416431/?gh_jid=8416431",
+      "ats": "greenhouse",
+      "posted_at": "2026-11-29T04:47:50-05:00",
+      "category": "full-time",
+      "tags": [
+        "fintech"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:unilever:/job/Dubai-United-Arab-Emirates/Process-Engineer-Intern_R-1192393",
+      "company": "Unilever",
+      "title": "Process Engineer Intern",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Dubai-United-Arab-Emirates/Process-Engineer-Intern_R-1192393",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "internship",
+      "tags": [
+        "swe",
+        "uk"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:cisco:/job/Bangalore-India/Leader--Software-Engineering_2031220-1",
+      "company": "Cisco",
+      "title": "Leader, Software Engineering",
+      "location": "Bangalore, India",
+      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Leader--Software-Engineering_2031220-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:cisco:/job/Bangalore-India/Leader--Software-Engineering_2031224-1",
+      "company": "Cisco",
+      "title": "Leader, Software Engineering",
+      "location": "Bangalore, India",
+      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Leader--Software-Engineering_2031224-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:cisco:/job/Bangalore-India/Software-Engineer_2031813-1",
+      "company": "Cisco",
+      "title": "Software Engineer",
+      "location": "Bangalore, India",
+      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031813-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:cisco:/job/Minato-Japan/Technical-Consulting-Engineer-Splunk_2029519",
+      "company": "Cisco",
+      "title": "Technical Consulting Engineer-Splunk",
+      "location": "Minato, Japan",
+      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Minato-Japan/Technical-Consulting-Engineer-Splunk_2029519",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:generalmotors:/job/Giza-Egypt/Production-Engineer_JR-202614424",
+      "company": "General Motors",
+      "title": "Production Engineer",
+      "location": "Giza, Egypt",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Giza-Egypt/Production-Engineer_JR-202614424",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:intel:/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554",
+      "company": "Intel",
+      "title": "Practical Engineering Student for Intel Kiryat Gat",
+      "location": "Israel, Kiryat-Gat",
+      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:intel:/job/Israel-Kiryat-Gat/System-Engineering-student-for-Intel-Kiryat-Gat_JR0289113",
+      "company": "Intel",
+      "title": "System Engineering student for Intel Kiryat Gat",
+      "location": "Israel, Kiryat-Gat",
+      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/System-Engineering-student-for-Intel-Kiryat-Gat_JR0289113",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:kla:/job/Shanghai-China/Product-development-engineer_2642147",
+      "company": "KLA",
+      "title": "Product development engineer",
+      "location": "Shanghai, China",
+      "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Shanghai-China/Product-development-engineer_2642147",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:kla:/job/Yokohama-Japan/Software-Engineer_2643673",
+      "company": "KLA",
+      "title": "Software Engineer",
+      "location": "Yokohama, Japan",
+      "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yokohama-Japan/Software-Engineer_2643673",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:kla:/job/Kiryat-Gat-Israel/Customer-Support-Engineer_2644139-1",
+      "company": "KLA",
+      "title": "Customer Support Engineer",
+      "location": "Kiryat Gat, Israel",
+      "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Kiryat-Gat-Israel/Customer-Support-Engineer_2644139-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:edbz:25020541",
+      "company": "Texas Instruments",
+      "title": "Validation/Characterization Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020541",
+      "ats": "oraclecloud",
+      "posted_at": "2026-11-29",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:gehc:/job/ShenZhen/Field-Service-Engineer_R4050163-1",
+      "company": "GE Healthcare",
+      "title": "Field Service Engineer",
+      "location": "ShenZhen",
+      "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/ShenZhen/Field-Service-Engineer_R4050163-1",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:ibqbjb:161703",
+      "company": "Honeywell",
+      "title": "Intern Bachelors Software Eng",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161703",
+      "ats": "oraclecloud",
+      "posted_at": "2026-11-29",
+      "category": "internship",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:ibqbjb:161705",
+      "company": "Honeywell",
+      "title": "Intern Bachelors Software Eng",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161705",
+      "ats": "oraclecloud",
+      "posted_at": "2026-11-29",
+      "category": "internship",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:ibqbjb:161711",
+      "company": "Honeywell",
+      "title": "Intern Bachelors Software Eng",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161711",
+      "ats": "oraclecloud",
+      "posted_at": "2026-11-29",
+      "category": "internship",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
+      "uid": "lever:mobileye:11c86fe6-fadd-4511-a7bd-3d71c5ef317a",
+      "company": "Mobileye",
+      "title": "Systems Engineer",
+      "location": "Jerusalem, Israel",
+      "url": "https://jobs.eu.lever.co/mobileye/11c86fe6-fadd-4511-a7bd-3d71c5ef317a",
+      "ats": "lever",
+      "posted_at": "2026-11-26T13:20:15.525000+00:00",
+      "category": "full-time",
+      "tags": [
+        "ai"
+      ],
+      "first_seen": "2026-11-29T17:00:31.989946+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
     {
       "uid": "workday:cisco:/job/Austin-Texas-US/Software-Engineer_2030712",
       "company": "Cisco",
@@ -5384,22 +5706,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:ibqbjb:161642",
-      "company": "Honeywell",
-      "title": "Intern Bachelors Embedded Eng",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161642",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-27",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-27T11:48:14.373605+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:ibqbjb:162711",
       "company": "Honeywell",
       "title": "Systems Engr II",
@@ -8438,22 +8744,6 @@
       "ats": "workday",
       "posted_at": "Posted 3 Days Ago",
       "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-26T20:19:17.112460+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:eeho:351691",
-      "company": "Oracle",
-      "title": "Junior Software Engineer, AI Services",
-      "location": "BRNO, Czech Republic",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351691",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-26",
-      "category": "full-time",
       "tags": [
         "swe"
       ],
@@ -12763,6 +13053,22 @@
       ],
       "first_seen": "2026-11-26T02:21:27.361382+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:nvidia:/job/Israel-Yokneam/Software-Networking-Engineer_JR2030228",
+      "company": "NVIDIA",
+      "title": "Software Networking Engineer",
+      "location": "3 Locations",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Networking-Engineer_JR2030228",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-26T02:21:27.361382+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
       "active": true
     },
     {
@@ -21060,22 +21366,6 @@
       "active": true
     },
     {
-      "uid": "workday:marvell:/job/Yokneam/Design-Verification---Intern_2604487",
-      "company": "Marvell",
-      "title": "Design Verification - Intern",
-      "location": "Yokneam",
-      "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Design-Verification---Intern_2604487",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-25T09:23:33.575773+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:amat:/job/RehovotISR/Devops-Engineer_R2631530",
       "company": "Applied Materials",
       "title": "Devops Engineer",
@@ -28912,7 +29202,7 @@
       "location": "Barcelona; Geneva; London; ",
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5047353101",
       "ats": "greenhouse",
-      "posted_at": "2026-11-26T09:45:53-05:00",
+      "posted_at": "2026-11-29T09:58:27-05:00",
       "category": "full-time",
       "tags": [
         "swe",
@@ -28929,7 +29219,7 @@
       "location": "Barcelona; Geneva; ",
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5047344101",
       "ats": "greenhouse",
-      "posted_at": "2026-11-26T09:45:30-05:00",
+      "posted_at": "2026-11-29T09:58:19-05:00",
       "category": "full-time",
       "tags": [
         "swe",
@@ -29262,22 +29552,6 @@
       "url": "https://orca.security/about/careers/6266294004?gh_jid=6266294004",
       "ats": "greenhouse",
       "posted_at": "2026-11-26T05:16:20-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-24T16:02:09.304104+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:nvidia:/job/Israel-Tel-Hai/Networking-SW-QA-Engineer_JR2029939",
-      "company": "NVIDIA",
-      "title": "Networking SW QA Engineer",
-      "location": "Israel, Tel Hai",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Tel-Hai/Networking-SW-QA-Engineer_JR2029939",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -37151,22 +37425,6 @@
       "title": "Network Development Engineer,  Amazon Leo Network Services - L3N Infra",
       "location": "Redmond, Washington, USA",
       "url": "https://www.amazon.jobs/en/jobs/10611679/network-development-engineer-amazon-leo-network-services-l3n-infra",
-      "ats": "amazon",
-      "posted_at": "2026-11-23",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-23T20:40:56.706695+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10611853",
-      "company": "Amazon",
-      "title": "Machine Learning Engineer",
-      "location": "Toronto, Ontario, CAN",
-      "url": "https://www.amazon.jobs/en/jobs/10611853/machine-learning-engineer",
       "ats": "amazon",
       "posted_at": "2026-11-23",
       "category": "full-time",
@@ -46415,24 +46673,6 @@
       "tags": [
         "asset-mgmt",
         "europe"
-      ],
-      "first_seen": "2026-11-20T17:03:23.635274+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "gsgraphql:189180_GS_MID_CAREER",
-      "company": "Goldman Sachs",
-      "title": "Asset & Wealth Management-Software Engineering-Associate-Dallas",
-      "location": "Dallas",
-      "url": "https://higher.gs.com/roles/189180_GS_MID_CAREER",
-      "ats": "gsgraphql",
-      "posted_at": "2026-11-20T15:46:32.857Z",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "quant",
-        "swe"
       ],
       "first_seen": "2026-11-20T17:03:23.635274+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -59127,7 +59367,7 @@
       "location": "2 Locations",
       "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Ireland-Cork/AI-ML-Software-Engineer--Enterprise-AI_R268461",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted Today",
       "category": "full-time",
       "tags": [
         "swe"
@@ -80294,22 +80534,6 @@
       "active": true
     },
     {
-      "uid": "workday:cisco:/job/Bangalore-India/Software-Engineer_2026815",
-      "company": "Cisco",
-      "title": "Software Engineer",
-      "location": "Bangalore, India",
-      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026815",
-      "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-17T13:56:56.585669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:cisco:/job/Caesarea-Israel/ASIC-Design-Engineer_2029218",
       "company": "Cisco",
       "title": "ASIC Design Engineer",
@@ -90766,22 +90990,6 @@
       "active": true
     },
     {
-      "uid": "workday:nvidia:/job/Israel-Raanana/Software-Engineer--Storage_JR2029278",
-      "company": "NVIDIA",
-      "title": "Software Engineer, Storage",
-      "location": "Israel, Raanana",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Raanana/Software-Engineer--Storage_JR2029278",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-16T03:39:44.181451+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:nvidia:/job/Taiwan-Hsinchu/Product-Engineer---Board--RDSS-Intern-_JR2024272",
       "company": "NVIDIA",
       "title": "Product Engineer - Board (RDSS Intern)",
@@ -91176,22 +91384,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10604856/software-development-engineer-agentic-ai-velocity-labs",
       "ats": "amazon",
       "posted_at": "2026-11-15",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-15T23:38:14.424798+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:paloaltonetworks:/job/Office---Israel---Tel-Aviv/AI-Engineer--Cortex-Agenitx-_JR-019817",
-      "company": "Palo Alto Networks",
-      "title": "AI Engineer (Cortex Agenitx)",
-      "location": "Office - Israel - Tel Aviv",
-      "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---Israel---Tel-Aviv/AI-Engineer--Cortex-Agenitx-_JR-019817",
-      "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -92111,23 +92303,6 @@
       "category": "internship",
       "tags": [
         "fintech"
-      ],
-      "first_seen": "2026-11-14T16:12:49.445688+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Petaling-Jaya-Selangor-Malaysia/Field-Service-Engineer--Energy-Industries_JR00037224",
-      "company": "ABB",
-      "title": "Field Service Engineer, Energy Industries",
-      "location": "Petaling Jaya, Selangor, Malaysia",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Petaling-Jaya-Selangor-Malaysia/Field-Service-Engineer--Energy-Industries_JR00037224",
-      "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
       ],
       "first_seen": "2026-11-14T16:12:49.445688+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -98087,23 +98262,6 @@
       "ats": "smartrecruiters",
       "posted_at": "2026-11-13T01:28:04.175Z",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-13T08:15:46.795811+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:roche:/job/Seoul/Field-Service-Engineer_202606-114483",
-      "company": "Roche",
-      "title": "Field Service Engineer",
-      "location": "Seoul",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Seoul/Field-Service-Engineer_202606-114483",
-      "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -106389,23 +106547,6 @@
       "active": true
     },
     {
-      "uid": "workday:abb:/job/Xiamen-Fujian-China/GC-R-D--Intern_JR00052726-1",
-      "company": "ABB",
-      "title": "GC R&D  Intern",
-      "location": "Xiamen, Fujian, China",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Xiamen-Fujian-China/GC-R-D--Intern_JR00052726-1",
-      "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-12T03:56:57.943972+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "smartrecruiters:ServiceNow:744000161210069",
       "company": "ServiceNow",
       "title": "Assoc Detection Engineering Intern ",
@@ -111752,23 +111893,6 @@
       "active": true
     },
     {
-      "uid": "workday:bbva:/job/Singapore/INFRASTRUCTURE---IT-OPS-ASSOCIATE-I_JR00119837",
-      "company": "BBVA",
-      "title": "INFRASTRUCTURE & IT OPS ASSOCIATE I",
-      "location": "Singapore",
-      "url": "https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/job/Singapore/INFRASTRUCTURE---IT-OPS-ASSOCIATE-I_JR00119837",
-      "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-11-11T08:35:35.380676+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:ing:/job/Bucharest---Dacia-One/Java-Engineer---SDD--ING-Hubs-Romania_REQ-10124210-1",
       "company": "ING",
       "title": "Java Engineer - SDD @ING Hubs Romania",
@@ -112000,24 +112124,6 @@
       "category": "full-time",
       "tags": [
         "bank"
-      ],
-      "first_seen": "2026-11-11T08:35:35.380676+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:shell:/job/Shell-Centre-Kuala-Lumpur/Tax-Associate-Intern_R214968",
-      "company": "Shell",
-      "title": "Tax Associate Intern",
-      "location": "Shell Centre Kuala Lumpur",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Shell-Centre-Kuala-Lumpur/Tax-Associate-Intern_R214968",
-      "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
-      "category": "internship",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
       ],
       "first_seen": "2026-11-11T08:35:35.380676+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -113029,7 +113135,7 @@
       "location": "Kiryat Gat,ISR",
       "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/Kiryat-GatISR/Installation-Engineer_R2633407",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted Today",
       "category": "full-time",
       "tags": [
         "swe"
@@ -113421,23 +113527,6 @@
       "title": "R&D Engineer - Electromechanical",
       "location": "2 Locations",
       "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Xinhui-Guangdong-China/R-D-Engineer---Electromechanical_JR00052099",
-      "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-11T01:34:27.264176+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Xiamen-Fujian-China/Assistant-R-D-engineer_JR00046235",
-      "company": "ABB",
-      "title": "Assistant R&D engineer",
-      "location": "Xiamen, Fujian, China",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Xiamen-Fujian-China/Assistant-R-D-engineer_JR00046235",
       "ats": "workday",
       "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
@@ -122612,22 +122701,6 @@
       "active": true
     },
     {
-      "uid": "amazon:10600458",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Amazon Customer Service ",
-      "location": "Seattle, Washington, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10600458/software-development-engineer-amazon-customer-service",
-      "ats": "amazon",
-      "posted_at": "2026-11-09",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-10T00:45:17.780343+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "amazon:10600530",
       "company": "Amazon",
       "title": "Software Development Engineer, AIO Visualization and Reporting",
@@ -126316,6 +126389,22 @@
       ],
       "first_seen": "2026-11-09T17:01:03.323661+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true
+    },
+    {
+      "uid": "greenhouse:jfrog:7275887",
+      "company": "JFrog",
+      "title": "Software Engineer - JFrog Security",
+      "location": "Tel Aviv/ Netanya, Israel",
+      "url": "https://join.jfrog.com/job/?job=7275887&gh_jid=7275887",
+      "ats": "greenhouse",
+      "posted_at": "2026-11-29T10:59:23-05:00",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-09T17:01:03.323661+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
       "active": true
     },
     {
@@ -135197,6 +135286,23 @@
       ],
       "first_seen": "2026-11-06T10:03:38.558837+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true
+    },
+    {
+      "uid": "lever:seb:ed536d38-8f00-4e3b-8863-e6e22a76eeca",
+      "company": "SEB",
+      "title": "Data Engineer in FCP DVR team – GCP migration project (temporary contract)",
+      "location": "Warsaw",
+      "url": "https://jobs.eu.lever.co/seb/ed536d38-8f00-4e3b-8863-e6e22a76eeca",
+      "ats": "lever",
+      "posted_at": "2026-11-06T06:56:38.822000+00:00",
+      "category": "full-time",
+      "tags": [
+        "bank",
+        "europe"
+      ],
+      "first_seen": "2026-11-06T10:03:38.558837+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
       "active": true
     },
     {
@@ -144091,22 +144197,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:edbz:25019131",
-      "company": "Texas Instruments",
-      "title": "Experienced Software Development Engineer",
-      "location": "Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019131",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-05",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-05T08:01:00.862050+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:edbz:25019556",
       "company": "Texas Instruments",
       "title": "Digital Design Engineer",
@@ -152091,22 +152181,6 @@
       "ats": "workday",
       "posted_at": "Posted 25 Days Ago",
       "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-04T06:45:16.888791+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:thomsonreuters:/job/Singapore-Singapore/Editorial-Intern_JREQ205107",
-      "company": "Thomson Reuters",
-      "title": "Editorial Intern",
-      "location": "",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore-Singapore/Editorial-Intern_JREQ205107",
-      "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
-      "category": "internship",
       "tags": [
         "swe"
       ],
@@ -166586,23 +166660,6 @@
       "active": true
     },
     {
-      "uid": "workday:statestreet:/job/Hangzhou-China/Global-Delivery-Intern---2027_R-799985",
-      "company": "State Street",
-      "title": "Global Delivery Intern - 2027",
-      "location": "Hangzhou, China",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hangzhou-China/Global-Delivery-Intern---2027_R-799985",
-      "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-11-02T06:30:31.482896+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:statestreet:/job/Hangzhou-China/Global-Technology-Services-Intern---2027_R-800186",
       "company": "State Street",
       "title": "Global Technology Services Intern - 2027",
@@ -166761,23 +166818,6 @@
       "title": "Golang Developer",
       "location": "Bangalore - Indraprastha",
       "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore---Indraprastha/Golang-Developer_R0338517-1",
-      "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-02T06:30:31.482896+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Banchang-Rayong-Thailand/Field-Service-Engineer_JR00047317-1",
-      "company": "ABB",
-      "title": "Field Service Engineer",
-      "location": "Banchang, Rayong, Thailand",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Banchang-Rayong-Thailand/Field-Service-Engineer_JR00047317-1",
       "ats": "workday",
       "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
@@ -181070,23 +181110,6 @@
       "active": true
     },
     {
-      "uid": "workday:abb:/job/Petaling-Jaya-Selangor-Malaysia/Field-Service-Engineer--Energy-Industries_JR00050867",
-      "company": "ABB",
-      "title": "Field Service Engineer, Energy Industries",
-      "location": "Petaling Jaya, Selangor, Malaysia",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Petaling-Jaya-Selangor-Malaysia/Field-Service-Engineer--Energy-Industries_JR00050867",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-29T06:36:10.397332+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:andurilindustries:5278381007",
       "company": "Anduril",
       "title": "HPC Systems Engineer",
@@ -188056,70 +188079,6 @@
       "active": true
     },
     {
-      "uid": "workday:bpinternational:/job/Indonesia---Jakarta/Graduate---Subsea-Construction-Engineering---Indonesia_RQ117652-1",
-      "company": "BP",
-      "title": "Graduate - Subsea Construction Engineering - Indonesia",
-      "location": "Indonesia - Jakarta",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpCareers/job/Indonesia---Jakarta/Graduate---Subsea-Construction-Engineering---Indonesia_RQ117652-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-28T08:48:45.096070+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Indonesia---Jakarta/Graduate---Procurement---Indonesia_RQ117653-1",
-      "company": "BP",
-      "title": "Graduate - Procurement - Indonesia",
-      "location": "Indonesia - Jakarta",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpCareers/job/Indonesia---Jakarta/Graduate---Procurement---Indonesia_RQ117653-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-28T08:48:45.096070+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Indonesia---Jakarta/Graduate---Subsea-Construction-Engineering---Indonesia_RQ117652",
-      "company": "BP",
-      "title": "Graduate - Subsea Construction Engineering - Indonesia",
-      "location": "Indonesia - Jakarta",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Indonesia---Jakarta/Graduate---Subsea-Construction-Engineering---Indonesia_RQ117652",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-28T08:48:45.096070+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Indonesia---Jakarta/Graduate---Procurement---Indonesia_RQ117653",
-      "company": "BP",
-      "title": "Graduate - Procurement - Indonesia",
-      "location": "Indonesia - Jakarta",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Indonesia---Jakarta/Graduate---Procurement---Indonesia_RQ117653",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-28T08:48:45.096070+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:dxctechnology:/job/AUS---VIC---MELBOURNE/Security-Engineer_51592719",
       "company": "DXC Technology",
       "title": "Security Engineer",
@@ -189283,23 +189242,6 @@
       "ats": "smartrecruiters",
       "posted_at": "2026-10-26T15:26:30.189Z",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-27T23:18:33.785892+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:BoschGroup:744000157829938",
-      "company": "Bosch",
-      "title": "2026-MS_EMT2-VM_DevOps_Engineer",
-      "location": "bangalore, in",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157829938",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-10-26T14:24:34.385Z",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -194083,23 +194025,6 @@
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-27T08:05:08.815542+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:ing:/job/Singapore/Intern--Finance-Data---Analytics_REQ-10123860",
-      "company": "ING",
-      "title": "Intern, Finance Data & Analytics",
-      "location": "Singapore",
-      "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Finance-Data---Analytics_REQ-10123860",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
       "tags": [
         "bank",
         "europe"
@@ -199587,23 +199512,6 @@
       "active": true
     },
     {
-      "uid": "workday:dyson:/job/Engineering-Internship_JR39384",
-      "company": "Dyson",
-      "title": "2027 Internship Intake",
-      "location": "",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Engineering-Internship_JR39384",
-      "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-26T13:42:35.464889+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:thales:/job/Elancourt/Ingnieur-SysOps-DevOps--H-F-_R0342018-1",
       "company": "Thales",
       "title": "Ingénieur SysOps/DevOps (H/F)",
@@ -201746,22 +201654,6 @@
         "ai"
       ],
       "first_seen": "2026-10-25T15:12:11.524742+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "eightfold:mlp:755959324202",
-      "company": "Millennium",
-      "title": "Software Engineer - Java",
-      "location": "London, United Kingdom",
-      "url": "https://mlp.eightfold.ai/careers/job/755959324202",
-      "ats": "eightfold",
-      "posted_at": 1792627200,
-      "category": "full-time",
-      "tags": [
-        "quant"
-      ],
-      "first_seen": "2026-10-25T11:51:03.093118+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
       "active": true
     },
@@ -207370,23 +207262,6 @@
       "active": true
     },
     {
-      "uid": "workday:statestreet:/job/Hangzhou-China/Alternative-Ops-Clearance--Settlement----Trading-Ops--Associate-1_R-800172",
-      "company": "State Street",
-      "title": "Alternative Ops Clearance, Settlement, & Trading Ops, Associate 1",
-      "location": "Hangzhou, China",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hangzhou-China/Alternative-Ops-Clearance--Settlement----Trading-Ops--Associate-1_R-800172",
-      "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-10-23T07:46:06.639789+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:statestreet:/job/Hangzhou-China/Alternative-Ops-Clearance--Settlement----Trading-Ops--Associate2_R-800169",
       "company": "State Street",
       "title": "Alternative Ops Clearance, Settlement, & Trading Ops, Associate2",
@@ -207478,23 +207353,6 @@
       "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Valence/STAGE---Ingnieur---Implmentation-d-un-filtre-de-navigation-et-intgration-de-machine-learning---F-H_R0344889-1",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-23T07:46:06.639789+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Toyota-shi-Aichi-Japan/-Field-Service-Engineer_JR00036771",
-      "company": "ABB",
-      "title": "フィールドサービスエンジニア/Field Service Engineer",
-      "location": "Toyota-shi, Aichi, Japan",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Toyota-shi-Aichi-Japan/-Field-Service-Engineer_JR00036771",
-      "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "swe",
@@ -213993,22 +213851,6 @@
       "active": true
     },
     {
-      "uid": "lever:mobileye:cfd0e9f7-d62e-408b-90e5-91d3046d130e",
-      "company": "Mobileye",
-      "title": "Reinforcement Learning Researcher | Learned-Policy Group",
-      "location": "Haifa, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/cfd0e9f7-d62e-408b-90e5-91d3046d130e",
-      "ats": "lever",
-      "posted_at": "2026-10-22T07:47:09.718000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-10-22T12:09:57.935290+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "lever:mobileye:98234741-a2d2-406a-ac14-7010e3ba3f0f",
       "company": "Mobileye",
       "title": "Embedded Software Engineer",
@@ -215107,22 +214949,6 @@
       "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/347608",
       "ats": "oraclecloud",
       "posted_at": "2026-11-13",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-22T06:14:18.603679+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:thomsonreuters:/job/Australia-Pyrmont-New-South-Wales/Software-Engineer--Legislation--1-Year-Contrct-_JREQ204282",
-      "company": "Thomson Reuters",
-      "title": "Software Engineer, Legislation (1 Year Contrct)",
-      "location": "",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Australia-Pyrmont-New-South-Wales/Software-Engineer--Legislation--1-Year-Contrct-_JREQ204282",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -216345,22 +216171,6 @@
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-21T22:52:26.470311+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:globalfoundries:/job/MYS---Penang/Intern_JR-2604474",
-      "company": "GlobalFoundries",
-      "title": "Intern",
-      "location": "MYS - Penang",
-      "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/MYS---Penang/Intern_JR-2604474",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
       "tags": [
         "swe"
       ],
@@ -221175,22 +220985,6 @@
       "ats": "oraclecloud",
       "posted_at": "2026-10-21",
       "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-21T05:30:39.202767+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:edbz:25018809",
-      "company": "Texas Instruments",
-      "title": "DI Water & Wastewater Engineer",
-      "location": "Melaka, Malaysia",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018809",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-11",
-      "category": "full-time",
       "tags": [
         "swe"
       ],
@@ -232242,23 +232036,6 @@
       "active": true
     },
     {
-      "uid": "workday:roche:/job/Petaling-Jaya/Business---Systems-Analyst_202610-125901",
-      "company": "Roche",
-      "title": "Business & Systems Analyst",
-      "location": "Petaling Jaya",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Petaling-Jaya/Business---Systems-Analyst_202610-125901",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-19T10:28:55.543571+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:philips:/job/Bangalore/Strategist---Sleep---Respiratory-Care--S-RC-_593016-1",
       "company": "Philips",
       "title": "Strategist - Sleep & Respiratory Care (S&RC)",
@@ -238277,7 +238054,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-11-29T01:46:32-05:00",
+      "posted_at": "2026-11-29T11:01:35-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -243430,23 +243207,6 @@
       "active": true
     },
     {
-      "uid": "workday:ing:/job/Hong-Kong/Intern--Financial-Markets-Hong-Kong_REQ-10123324-1",
-      "company": "ING",
-      "title": "Intern, Financial Markets Hong Kong",
-      "location": "Hong Kong",
-      "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Hong-Kong/Intern--Financial-Markets-Hong-Kong_REQ-10123324-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-15T11:47:24.357669+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "ashby:mistral.ai:e3fef906-5874-4ff0-b9a6-faa053e2c961",
       "company": "Mistral AI",
       "title": "IP & Licensing - Intern",
@@ -244695,89 +244455,6 @@
       "active": true
     },
     {
-      "uid": "workday:rbc:/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Product-Control-Intern_R-0000190145",
-      "company": "RBC",
-      "title": "Product Control Intern",
-      "location": "PERSIARAN IRC 2, IOI RESORT CITY IOI CITY TOWER ONE:PUTRAJAYA",
-      "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Product-Control-Intern_R-0000190145",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-15T06:01:07.758351+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:rbc:/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Product-Control-Intern_R-0000190145-1",
-      "company": "RBC",
-      "title": "Product Control Intern",
-      "location": "PERSIARAN IRC 2, IOI RESORT CITY IOI CITY TOWER ONE:PUTRAJAYA",
-      "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Product-Control-Intern_R-0000190145-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-15T06:01:07.758351+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:ing:/job/Singapore/Intern--Global-Research_REQ-10123253",
-      "company": "ING",
-      "title": "Intern, Global Research",
-      "location": "Singapore",
-      "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Global-Research_REQ-10123253",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-15T06:01:07.758351+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:ing:/job/Singapore/Intern--Compliance-Singapore_REQ-10123032",
-      "company": "ING",
-      "title": "Intern, Compliance Singapore",
-      "location": "Singapore",
-      "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Compliance-Singapore_REQ-10123032",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-15T06:01:07.758351+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:ing:/job/Singapore/Intern--Compliance--Regional-_REQ-10123033",
-      "company": "ING",
-      "title": "Intern, Compliance (Regional)",
-      "location": "Singapore",
-      "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Compliance--Regional-_REQ-10123033",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-15T06:01:07.758351+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:usbank:/job/Hopkins-MN/Software-Engineer-1---Full-stack--Generative-AI--Cloud_2026-0032031",
       "company": "U.S. Bank",
       "title": "Software Engineer 1 – Full-stack, Generative AI, Cloud",
@@ -244904,23 +244581,6 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155660519",
       "ats": "smartrecruiters",
       "posted_at": "2026-10-15T03:45:28.124Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-15T06:01:07.758351+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:abb:/job/Hanoi-Ha-Noi-Vietnam/Field-Service-Engineer_JR00039262-1",
-      "company": "ABB",
-      "title": "Field Service Engineer",
-      "location": "Hanoi, Ha Noi, Vietnam",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Hanoi-Ha-Noi-Vietnam/Field-Service-Engineer_JR00039262-1",
-      "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
       "category": "full-time",
       "tags": [
         "swe",
@@ -245198,22 +244858,6 @@
       "category": "full-time",
       "tags": [
         "fintech"
-      ],
-      "first_seen": "2026-10-15T06:01:07.758351+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Indonesia---Jakarta/Kerja-Praktek-Internship---Tangguh-Future---Indonesia_RQ117045",
-      "company": "BP",
-      "title": "Kerja Praktek Internship - Tangguh Future - Indonesia",
-      "location": "Indonesia - Jakarta",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Indonesia---Jakarta/Kerja-Praktek-Internship---Tangguh-Future---Indonesia_RQ117045",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
       ],
       "first_seen": "2026-10-15T06:01:07.758351+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -245555,22 +245199,6 @@
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-15T01:03:47.312133+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Indonesia---Jakarta/Kerja-Praktek-Internship---Tangguh-Future---Indonesia_RQ117045-1",
-      "company": "BP",
-      "title": "Kerja Praktek Internship - Tangguh Future - Indonesia",
-      "location": "Indonesia - Jakarta",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpCareers/job/Indonesia---Jakarta/Kerja-Praktek-Internship---Tangguh-Future---Indonesia_RQ117045-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
       "tags": [
         "swe"
       ],
@@ -250134,22 +249762,6 @@
       "active": true
     },
     {
-      "uid": "workday:globalfoundries:/job/MYS---Penang/Engineer--Design-Enablement-PDK_JR-2604414",
-      "company": "GlobalFoundries",
-      "title": "Engineer, Design Enablement PDK",
-      "location": "MYS - Penang",
-      "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/MYS---Penang/Engineer--Design-Enablement-PDK_JR-2604414",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-14T10:48:06.127687+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:globalfoundries:/job/MYS---Penang/Engineer--Ecosystem-IP-PM-and-Quality_JR-2604330",
       "company": "GlobalFoundries",
       "title": "Engineer, Ecosystem IP PM and Quality",
@@ -250290,23 +249902,6 @@
       "tags": [
         "quant",
         "europe"
-      ],
-      "first_seen": "2026-10-14T05:35:50.372452+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:statestreet:/job/Sydney-Australia/Windows-File-Systems-Security-Engineer--Officer_R-778327-1",
-      "company": "State Street",
-      "title": "Active Directory Operations Engineer, Off",
-      "location": "Sydney, Australia",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Sydney-Australia/Windows-File-Systems-Security-Engineer--Officer_R-778327-1",
-      "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
       ],
       "first_seen": "2026-10-14T05:35:50.372452+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -258123,6 +257718,23 @@
       "active": true
     },
     {
+      "uid": "greenhouse:trivago:8878851002",
+      "company": "Trivago",
+      "title": "Software Engineer - AI & Productivity Solutions",
+      "location": "Düsseldorf",
+      "url": "https://careers.trivago.com/apply/8878851002.?gh_jid=8878851002",
+      "ats": "greenhouse",
+      "posted_at": "2026-11-29T09:27:28-05:00",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-12T19:33:20.038416+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true
+    },
+    {
       "uid": "workday:abb:/job/Ormond-Beach-Florida-United-States-of-America/Finance--Intern-Ormond-Beach---Summer-2027_JR00048202",
       "company": "ABB",
       "title": "Finance  Intern Ormond Beach – Summer 2027",
@@ -260957,59 +260569,11 @@
       "active": true
     },
     {
-      "uid": "workday:bpinternational:/job/Indonesia---Jakarta/Kerja-Praktek-Internship---Wells-and-HSE-C---Indonesia_RQ116673-1",
-      "company": "BP",
-      "title": "Kerja Praktek Internship - Wells and HSE&C - Indonesia",
-      "location": "Indonesia - Jakarta",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpCareers/job/Indonesia---Jakarta/Kerja-Praktek-Internship---Wells-and-HSE-C---Indonesia_RQ116673-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-12T02:31:05.065736+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:bpinternational:/job/Indonesia---Jakarta/Summer-Internship---Wells---Indonesia_RQ116665-1",
       "company": "BP",
       "title": "Graduate - Wells - Indonesia",
       "location": "Indonesia - Jakarta",
       "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpCareers/job/Indonesia---Jakarta/Summer-Internship---Wells---Indonesia_RQ116665-1",
-      "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-12T02:31:05.065736+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Indonesia---Jakarta/Kerja-Praktek-Internship---Wells-and-HSE-C---Indonesia_RQ116673",
-      "company": "BP",
-      "title": "Kerja Praktek Internship - Wells and HSE&C - Indonesia",
-      "location": "Indonesia - Jakarta",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Indonesia---Jakarta/Kerja-Praktek-Internship---Wells-and-HSE-C---Indonesia_RQ116673",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-12T02:31:05.065736+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:bpinternational:/job/Indonesia---Jakarta/Summer-Internship---Wells---Indonesia_RQ116665",
-      "company": "BP",
-      "title": "Graduate - Wells - Indonesia",
-      "location": "Indonesia - Jakarta",
-      "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpEarlyCareers/job/Indonesia---Jakarta/Summer-Internship---Wells---Indonesia_RQ116665",
       "ats": "workday",
       "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
@@ -266677,22 +266241,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:edbz:25010334",
-      "company": "Texas Instruments",
-      "title": "11 kV, 33 kV or 132 kV Resident Engineer",
-      "location": "Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25010334",
-      "ats": "oraclecloud",
-      "posted_at": "2026-10-09",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-09T06:55:33.300523+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:edbz:25011536",
       "company": "Texas Instruments",
       "title": "System Engineer",
@@ -266749,22 +266297,6 @@
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-09T06:55:33.300523+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:analogdevices:/job/Philippines-Cavite-jp/Finance-Intern_R265632",
-      "company": "Analog Devices",
-      "title": "Finance Intern",
-      "location": "Philippines, Cavite (jp)",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Finance-Intern_R265632",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
       "tags": [
         "swe"
       ],
@@ -272380,23 +271912,6 @@
       "active": true
     },
     {
-      "uid": "workday:dyson:/job/Philippines---Technology-Campus/Engineer--Automation-Technology_JR38076-1",
-      "company": "Dyson",
-      "title": "Engineer, Automation Technology",
-      "location": "Philippines - Technology Campus",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Philippines---Technology-Campus/Engineer--Automation-Technology_JR38076-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-08T01:25:27.218543+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:rollsroyce:/job/Friedrichshafen/Testbench-Engineer--m-w-d-_JR6160214-2",
       "company": "Rolls-Royce",
       "title": "Testbench Engineer (m/w/d)",
@@ -276502,40 +276017,6 @@
       "active": true
     },
     {
-      "uid": "workday:lseg:/job/THA-Bangkok-One-Bangkok/Engineering--Technology-Graduate-Associate_R0123960",
-      "company": "LSEG",
-      "title": "Engineering/ Technology Graduate Associate",
-      "location": "THA-Bangkok-One Bangkok",
-      "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Graduate_Careers/job/THA-Bangkok-One-Bangkok/Engineering--Technology-Graduate-Associate_R0123960",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech",
-        "uk"
-      ],
-      "first_seen": "2026-10-07T09:29:19.869746+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:lseg:/job/THA-Bangkok-One-Bangkok/Engineering-Intern-Programme--Software---Data-or-UI-Engineer-_R0123961-2",
-      "company": "LSEG",
-      "title": "Engineering Intern Programme (Software,  Data or UI Engineer)",
-      "location": "THA-Bangkok-One Bangkok",
-      "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Graduate_Careers/job/THA-Bangkok-One-Bangkok/Engineering-Intern-Programme--Software---Data-or-UI-Engineer-_R0123961-2",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "uk"
-      ],
-      "first_seen": "2026-10-07T09:29:19.869746+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:fiserv:/job/Dublin-Ireland/Senior-Automation-Engineer_R-10373237",
       "company": "Fiserv",
       "title": "Software Development Engineer in Test (SDET)",
@@ -277051,22 +276532,6 @@
       "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/E-Core-CPU-Design-Automation-Engineer_JR0287791",
       "ats": "workday",
       "posted_at": "Posted 11 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-07T09:29:19.869746+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:intel:/job/Malaysia-Kulim/Packaging-Module-Development-Engineer_JR0287867",
-      "company": "Intel",
-      "title": "Packaging Module Development Engineer",
-      "location": "Malaysia, Kulim",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Packaging-Module-Development-Engineer_JR0287867",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -283071,22 +282536,6 @@
       "active": true
     },
     {
-      "uid": "lever:mobileye:5b373ab2-fb86-4ce5-a393-5d838e28b2c4",
-      "company": "Mobileye",
-      "title": "Algo Software Engineer",
-      "location": "Jerusalem, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/5b373ab2-fb86-4ce5-a393-5d838e28b2c4",
-      "ats": "lever",
-      "posted_at": "2026-10-06T06:34:44.077000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "lever:mobileye:78d2b642-98cd-4eeb-893f-3662c46ae13c",
       "company": "Mobileye",
       "title": "Experienced Software Engineer - Data Systems & Tools",
@@ -288599,24 +288048,6 @@
       "active": true
     },
     {
-      "uid": "workday:shell:/job/Dela-Rosa---Street-office/DTA---Software-Engineer_R208798-1",
-      "company": "Shell",
-      "title": "DTA - Software Engineer",
-      "location": "Dela Rosa - Street office",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Dela-Rosa---Street-office/DTA---Software-Engineer_R208798-1",
-      "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-05T09:17:11.218071+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
       "uid": "ashby:wayve:2ecced98-f873-4228-ac11-f751dfbde267",
       "company": "Wayve",
       "title": "Machine Learning Engineer, Application Software ",
@@ -289166,22 +288597,6 @@
       "tags": [
         "swe",
         "europe"
-      ],
-      "first_seen": "2026-10-05T09:17:11.218071+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true
-    },
-    {
-      "uid": "greenhouse:lucidmotors:5240648007",
-      "company": "Lucid Motors",
-      "title": "PWT Launch Engineer",
-      "location": "King Abdullah Economic City, 02",
-      "url": "https://lucidmotors.com/careers/search/5240648007?gh_jid=5240648007",
-      "ats": "greenhouse",
-      "posted_at": "2026-11-04T03:38:37-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
       ],
       "first_seen": "2026-10-05T09:17:11.218071+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
@@ -324936,42 +324351,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:ing:/job/Singapore/Intern--Trade-Finance-Product-Management_REQ-10122211",
-      "company": "ING",
-      "title": "Intern, Trade Finance Product Management",
-      "location": "Singapore",
-      "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Trade-Finance-Product-Management_REQ-10122211",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:ing:/job/Manila-Arthaland-Century-Pacific-Tower/Finance-Intern--Wholesale-Banking--Manila-Branch-_REQ-10119098-1",
-      "company": "ING",
-      "title": "Finance Intern (Wholesale Banking, Manila Branch)",
-      "location": "Manila (Arthaland Century Pacific Tower)",
-      "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Manila-Arthaland-Century-Pacific-Tower/Finance-Intern--Wholesale-Banking--Manila-Branch-_REQ-10119098-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:ing:/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Engineer-with-Security-knowhow_REQ-10121530",
       "company": "ING",
       "title": "Blockchain Security Engineer",
@@ -325080,47 +324459,11 @@
       "backfill": true
     },
     {
-      "uid": "workday:ing:/job/Singapore/Intern--FM-Front-Office-Support_REQ-10121657-1",
-      "company": "ING",
-      "title": "Intern, FM Front Office Support",
-      "location": "Singapore",
-      "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--FM-Front-Office-Support_REQ-10121657-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:ing:/job/Mnchen/Praktikant-Relationship-Management---Wholesale-Banking--w-m-d-_REQ-10097584",
       "company": "ING",
       "title": "Praktikant Relationship Management – Wholesale Banking (w/m/d)",
       "location": "München",
       "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Mnchen/Praktikant-Relationship-Management---Wholesale-Banking--w-m-d-_REQ-10097584",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:ing:/job/Singapore/Intern--Finance---Product-Control_REQ-10121730-1",
-      "company": "ING",
-      "title": "Intern, Finance - Product Control",
-      "location": "Singapore",
-      "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Finance---Product-Control_REQ-10121730-1",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
@@ -327724,24 +327067,6 @@
       "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/Application--Infrastructure---Service-Management--AVP_R-794569",
       "ats": "workday",
       "posted_at": "Posted 27 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:statestreet:/job/Singapore-Singapore/Cryptographic-Key-Management-Operations-Engineer_R-795011-1",
-      "company": "State Street",
-      "title": "Cryptographic Key Management Operations Engineer",
-      "location": "Singapore, Singapore",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Singapore-Singapore/Cryptographic-Key-Management-Operations-Engineer_R-795011-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -382446,24 +381771,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:roche:/job/Shanghai/Applied-AI-Head---Roche-Information-Solutions-China_202609-124729-1",
-      "company": "Roche",
-      "title": "Applied AI Head - Roche Information Solutions China",
-      "location": "Shanghai",
-      "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Shanghai/Applied-AI-Head---Roche-Information-Solutions-China_202609-124729-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:roche:/job/Petaling-Jaya/T-E-Compliance-Intern_202607-118952",
       "company": "Roche",
       "title": "T&E Compliance Intern",
@@ -390852,150 +390159,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:dyson:/job/Malaysia---Global-Development-Campus-Johor-Bahru/Design-Engineering--Engineer_JR38389",
-      "company": "Dyson",
-      "title": "Design Engineering, Engineer",
-      "location": "Malaysia - Global Development Campus, Johor Bahru",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Malaysia---Global-Development-Campus-Johor-Bahru/Design-Engineering--Engineer_JR38389",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/Malaysia---Global-Development-Campus-Johor-Bahru/Junior-Design-Engineer_JR38386",
-      "company": "Dyson",
-      "title": "Junior Design Engineer",
-      "location": "Malaysia - Global Development Campus, Johor Bahru",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Malaysia---Global-Development-Campus-Johor-Bahru/Junior-Design-Engineer_JR38386",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/Malaysia---Global-Development-Campus-Johor-Bahru/Design-Engineering--Engineer_JR38390",
-      "company": "Dyson",
-      "title": "Design Engineering, Engineer",
-      "location": "Malaysia - Global Development Campus, Johor Bahru",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Malaysia---Global-Development-Campus-Johor-Bahru/Design-Engineering--Engineer_JR38390",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/Malaysia---Global-Development-Campus-Johor-Bahru/Engineer--Technology-Systems_JR38005",
-      "company": "Dyson",
-      "title": "Engineer, Technology Systems",
-      "location": "Malaysia - Global Development Campus, Johor Bahru",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Malaysia---Global-Development-Campus-Johor-Bahru/Engineer--Technology-Systems_JR38005",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/Malaysia---Global-Development-Campus-Johor-Bahru/Electronics-Engineer_JR38302",
-      "company": "Dyson",
-      "title": "Electronics Engineer",
-      "location": "Malaysia - Global Development Campus, Johor Bahru",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Malaysia---Global-Development-Campus-Johor-Bahru/Electronics-Engineer_JR38302",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/Malaysia---Global-Development-Campus-Johor-Bahru/Junior-Design-Engineer_JR38388",
-      "company": "Dyson",
-      "title": "Junior Design Engineer",
-      "location": "Malaysia - Global Development Campus, Johor Bahru",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Malaysia---Global-Development-Campus-Johor-Bahru/Junior-Design-Engineer_JR38388",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/Malaysia---Global-Development-Campus-Johor-Bahru/Design-Engineering--Engineer_JR38324",
-      "company": "Dyson",
-      "title": "Design Engineering, Engineer",
-      "location": "Malaysia - Global Development Campus, Johor Bahru",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Malaysia---Global-Development-Campus-Johor-Bahru/Design-Engineering--Engineer_JR38324",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/Malaysia---Global-Development-Campus-Johor-Bahru/Design-Engineering--Engineer_JR38391",
-      "company": "Dyson",
-      "title": "Design Engineering, Engineer",
-      "location": "Malaysia - Global Development Campus, Johor Bahru",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Malaysia---Global-Development-Campus-Johor-Bahru/Design-Engineering--Engineer_JR38391",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:dyson:/job/China---Shenzhen-Office/Product-Test-Engineer_JR38548",
       "company": "Dyson",
       "title": "Product Test Engineer",
@@ -391019,78 +390182,6 @@
       "title": "Product Test Engineer",
       "location": "China - Shenzhen Office",
       "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/China---Shenzhen-Office/Product-Test-Engineer_JR38546",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/China---Shenzhen-Office/Engineer--Acoustics---Vibration_JR37525",
-      "company": "Dyson",
-      "title": "Engineer, Acoustics & Vibration",
-      "location": "China - Shenzhen Office",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/China---Shenzhen-Office/Engineer--Acoustics---Vibration_JR37525",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/Singapore---St-James-Power-Station-Headquarters/Data-Analytics---Insights-Engineer_JR37872",
-      "company": "Dyson",
-      "title": "Data Analytics & Insights Engineer",
-      "location": "Singapore - St James Power Station Headquarters",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Singapore---St-James-Power-Station-Headquarters/Data-Analytics---Insights-Engineer_JR37872",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/Malaysia---Global-Development-Campus-Johor-Bahru/Project-Engineer_JR37253",
-      "company": "Dyson",
-      "title": "Project Engineer",
-      "location": "Malaysia - Global Development Campus, Johor Bahru",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Malaysia---Global-Development-Campus-Johor-Bahru/Project-Engineer_JR37253",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:dyson:/job/Malaysia---Global-Development-Campus-Johor-Bahru/Engineer--Product-Performance_JR38007",
-      "company": "Dyson",
-      "title": "Engineer, Product Performance",
-      "location": "Malaysia - Global Development Campus, Johor Bahru",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Malaysia---Global-Development-Campus-Johor-Bahru/Engineer--Product-Performance_JR38007",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -395442,24 +394533,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:abb:/job/Shanghai-Shanghai-China/Maintenance-Engineer_JR00048220",
-      "company": "ABB",
-      "title": "Maintenance Engineer",
-      "location": "Shanghai, Shanghai, China",
-      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Shanghai-Shanghai-China/Maintenance-Engineer_JR00048220",
-      "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:abb:/job/USA-OR-Clackamas/Computer-Applications-Engineer_JR00043436",
       "company": "ABB",
       "title": "Robotics Applications Engineer",
@@ -396752,6 +395825,78 @@
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
       "last_seen": "2026-11-29T08:05:16.320058+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "workday:abb:/job/Shanghai-Shanghai-China/Project-Management-Engineer_JR00041817",
+      "company": "ABB",
+      "title": "Project Management Engineer",
+      "location": "Shanghai, Shanghai, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Shanghai-Shanghai-China/Project-Management-Engineer_JR00041817",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "workday:abb:/job/Shanghai-Shanghai-China/Production-Engineering-Specialist_JR00041279",
+      "company": "ABB",
+      "title": "Production Engineering Specialist",
+      "location": "Shanghai, Shanghai, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Shanghai-Shanghai-China/Production-Engineering-Specialist_JR00041279",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "workday:abb:/job/Beijing-Beijing-China/R-D-Engineer-Power-electronics_JR00040293-5",
+      "company": "ABB",
+      "title": "R&D Engineer_Power electronics",
+      "location": "Beijing, Beijing, China",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Beijing-Beijing-China/R-D-Engineer-Power-electronics_JR00040293-5",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "workday:abb:/job/Bangalore-Karnataka-India/ABB-Talent-Pool-Unpause---Returnee-program----Finance---Human-Resources---Sales---Marketing---Supply-Chain---Engineering-Automation_JR00021264",
+      "company": "ABB",
+      "title": "ABB Talent Pool(Unpause - Returnee program) - Finance / Human Resources / Information Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/Bangalore-Karnataka-India/ABB-Talent-Pool-Unpause---Returnee-program----Finance---Human-Resources---Sales---Marketing---Supply-Chain---Engineering-Automation_JR00021264",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
       "active": true,
       "backfill": true
     },
@@ -450347,23 +449492,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:kla:/job/Kiryat-Gat-Israel/Customer-Support-Engineer_2639763-1",
-      "company": "KLA",
-      "title": "Customer Support Engineer",
-      "location": "Kiryat Gat, Israel",
-      "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Kiryat-Gat-Israel/Customer-Support-Engineer_2639763-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:kla:/job/Milpitas-CA/Algorithm-Engineer_2638218",
       "company": "KLA",
       "title": "Algorithm Engineer",
@@ -458150,23 +457278,6 @@
       "backfill": true
     },
     {
-      "uid": "oraclecloud:edbz:25018265",
-      "company": "Texas Instruments",
-      "title": "Process Engineer",
-      "location": "Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018265",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-03",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "oraclecloud:edbz:25015877",
       "company": "Texas Instruments",
       "title": "Career Accelerator Program - Reliability Engineer",
@@ -458634,23 +457745,6 @@
       "ats": "oraclecloud",
       "posted_at": "2026-09-22",
       "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "oraclecloud:edbz:25016885",
-      "company": "Texas Instruments",
-      "title": "TIM Wastewater & DIW Engineer",
-      "location": "Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016885",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-11",
-      "category": "full-time",
       "tags": [
         "swe"
       ],
@@ -459279,23 +458373,6 @@
       "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017858",
       "ats": "oraclecloud",
       "posted_at": "2026-09-10",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "oraclecloud:edbz:25010942",
-      "company": "Texas Instruments",
-      "title": "11 kV, 33 kV or 132 kV Resident Engineer",
-      "location": "Melaka, Malaysia",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25010942",
-      "ats": "oraclecloud",
-      "posted_at": "2026-10-09",
       "category": "full-time",
       "tags": [
         "swe"
@@ -462475,40 +461552,6 @@
       "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-McLean-Virginia/Software-Engineer_JREQ193870",
       "ats": "workday",
       "posted_at": "Posted 19 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:thomsonreuters:/job/Hong-Kong-Hong-Kong/Awards-Researcher--Events_JREQ202493",
-      "company": "Thomson Reuters",
-      "title": "Awards Researcher, Events",
-      "location": "",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Hong-Kong-Hong-Kong/Awards-Researcher--Events_JREQ202493",
-      "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:thomsonreuters:/job/Japan-Tokyo/Software-Engineer---Westlaw-Japan_JREQ202402",
-      "company": "Thomson Reuters",
-      "title": "Software Engineer - Westlaw Japan",
-      "location": "",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Japan-Tokyo/Software-Engineer---Westlaw-Japan_JREQ202402",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -466017,6 +465060,23 @@
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "workday:blueorigin:/job/Greater-Seattle-Area/Structures-Design-Engineer-II---Lunar-Permanence_R71675",
+      "company": "Blue Origin",
+      "title": "Structures Design Engineer II - Lunar Permanence",
+      "location": "2 Locations",
+      "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Structures-Design-Engineer-II---Lunar-Permanence_R71675",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
       "active": true,
       "backfill": true
     },
@@ -472158,23 +471218,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:micron:/job/MSB-Singapore/Intern---Test-Equipment-Engineer_JR111161",
-      "company": "Micron",
-      "title": "Intern - Test Equipment Engineer",
-      "location": "MSB, Singapore",
-      "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/MSB-Singapore/Intern---Test-Equipment-Engineer_JR111161",
-      "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:micron:/job/MSB-Singapore/Intern---MSB-Process---Equipment-Engineer_JR110012",
       "company": "Micron",
       "title": "Intern - MSB Process & Equipment Engineer",
@@ -478142,57 +477185,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:analogdevices:/job/Malaysia-Penang/Resident-Engineer_R264368",
-      "company": "Analog Devices",
-      "title": "Resident Engineer",
-      "location": "Malaysia, Penang",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Resident-Engineer_R264368",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:analogdevices:/job/Malaysia-Penang/Engineer-II--Test-Engineering---Product-Development_R264729",
-      "company": "Analog Devices",
-      "title": "Engineer II, Test Engineering - Product Development",
-      "location": "Malaysia, Penang",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Engineer-II--Test-Engineering---Product-Development_R264729",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:analogdevices:/job/Malaysia-Penang/Engineer-II--Test-Engineering---Product-Development_R264389",
-      "company": "Analog Devices",
-      "title": "Engineer II, Test Engineering - Product Development",
-      "location": "Malaysia, Penang",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Engineer-II--Test-Engineering---Product-Development_R264389",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:analogdevices:/job/Philippines-Cavite-jp/Associate-Engineer--Product-Engineering--Mfg-_R264819",
       "company": "Analog Devices",
       "title": "Associate Engineer, Product Engineering (Mfg)",
@@ -479388,23 +478380,6 @@
       "title": "Global Product Support Engineer",
       "location": "Singapore,SGP",
       "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/SingaporeSGP/Global-Product-Support-Engineer_R2629014",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:amat:/job/SingaporeSGP/Process-Engineer--MDP-_R2629016",
-      "company": "Applied Materials",
-      "title": "Process Engineer (MDP)",
-      "location": "Singapore,SGP",
-      "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/SingaporeSGP/Process-Engineer--MDP-_R2629016",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -480964,23 +479939,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:amat:/job/BerninFRA/AIx-Field-Service-Engineer_R2622838-1",
-      "company": "Applied Materials",
-      "title": "AIx Field Service Engineer",
-      "location": "Bernin,FRA",
-      "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/BerninFRA/AIx-Field-Service-Engineer_R2622838-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:amat:/job/AlbanyNY/Process-Integration-Engineer-III---Early-in-Career--Doctorate--Albany--NY-_R2618084",
       "company": "Applied Materials",
       "title": "Process Integration Engineer III - Early in Career, Doctorate (Albany, NY)",
@@ -482235,6 +481193,57 @@
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "workday:amat:/job/DalianCHN/Customer-Engineer--Trilingual--Chinese--English---Korean-_R2625799",
+      "company": "Applied Materials",
+      "title": "Customer Engineer (Trilingual: Chinese, English & Korean)",
+      "location": "2 Locations",
+      "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/DalianCHN/Customer-Engineer--Trilingual--Chinese--English---Korean-_R2625799",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "workday:amat:/job/ChongqingCHN/Customer-Engineer_R2624276",
+      "company": "Applied Materials",
+      "title": "Customer Engineer",
+      "location": "2 Locations",
+      "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/ChongqingCHN/Customer-Engineer_R2624276",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "workday:amat:/job/Santa-ClaraCA/Systems-Engineer_R2625768",
+      "company": "Applied Materials",
+      "title": "Systems Engineer",
+      "location": "Santa Clara,CA",
+      "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Systems-Engineer_R2625768",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
       "active": true,
       "backfill": true
     },
@@ -497300,23 +496309,6 @@
       "backfill": true
     },
     {
-      "uid": "lever:mobileye:2da0a061-36d1-4c97-b45e-17aee11fb49b",
-      "company": "Mobileye",
-      "title": "Experienced Deep Learning Optimization Engineer- Compilers Team",
-      "location": "Haifa, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/2da0a061-36d1-4c97-b45e-17aee11fb49b",
-      "ats": "lever",
-      "posted_at": "2026-08-10T10:52:33.902000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "lever:mobileye:25b51d8d-b2aa-49b9-9864-3b78e8a2a591",
       "company": "Mobileye",
       "title": "Experienced DFT Engineer",
@@ -497436,23 +496428,6 @@
       "backfill": true
     },
     {
-      "uid": "lever:mobileye:86638ec0-b5f8-4cd5-b3f9-19b1b8932368",
-      "company": "Mobileye",
-      "title": "Experienced Software Linux Integration Engineer - OS team",
-      "location": "Haifa, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/86638ec0-b5f8-4cd5-b3f9-19b1b8932368",
-      "ats": "lever",
-      "posted_at": "2025-10-09T10:59:50.785000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "lever:mobileye:15ecbd22-fd82-431c-93ff-2ece2caf808e",
       "company": "Mobileye",
       "title": "Experienced Verification Engineer",
@@ -497460,23 +496435,6 @@
       "url": "https://jobs.eu.lever.co/mobileye/15ecbd22-fd82-431c-93ff-2ece2caf808e",
       "ats": "lever",
       "posted_at": "2026-08-23T07:23:47.257000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "lever:mobileye:c964c792-eff5-4427-a847-38144b9cd7cd",
-      "company": "Mobileye",
-      "title": "Information Security Engineer",
-      "location": "Jerusalem, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/c964c792-eff5-4427-a847-38144b9cd7cd",
-      "ats": "lever",
-      "posted_at": "2026-09-28T12:18:16.381000+00:00",
       "category": "full-time",
       "tags": [
         "ai"
@@ -497528,23 +496486,6 @@
       "url": "https://jobs.eu.lever.co/mobileye/83eaec09-649e-4ea6-b6c8-ace482eb2f59",
       "ats": "lever",
       "posted_at": "2026-07-30T05:54:33.178000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-11-29T00:42:46.798118+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "lever:mobileye:ba1193d8-8c0f-4103-a04c-be61e67c6b5e",
-      "company": "Mobileye",
-      "title": "Physical Design  Backend Engineer",
-      "location": "Haifa, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/ba1193d8-8c0f-4103-a04c-be61e67c6b5e",
-      "ats": "lever",
-      "posted_at": "2026-06-21T06:51:55.178000+00:00",
       "category": "full-time",
       "tags": [
         "ai"
@@ -512527,6 +511468,22 @@
       ],
       "first_seen": "2026-09-14T13:28:07.342301+00:00",
       "last_seen": "2026-11-29T00:42:46.798118+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:nvidia:/job/Israel-Yokneam/Software-Developer---Networking_JR2024804",
+      "company": "NVIDIA",
+      "title": "Software Developer - Networking",
+      "location": "2 Locations",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Developer---Networking_JR2024804",
+      "ats": "workday",
+      "posted_at": "Posted Today",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-09-14T13:28:07.342301+00:00",
+      "last_seen": "2026-11-29T17:00:31.989946+00:00",
       "active": true
     },
     {
