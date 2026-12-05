@@ -1,7 +1,71 @@
 {
-  "generated_at": "2026-12-05T12:19:18.453294+00:00",
-  "count": 33057,
+  "generated_at": "2026-12-05T20:44:23.701459+00:00",
+  "count": 33055,
   "postings": [
+    {
+      "uid": "greenhouse:spacex:8958788002",
+      "company": "SpaceX",
+      "title": "Automation & Controls Engineer, Starship Launch Pad",
+      "location": "Cape Canaveral, FL",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8958788002?gh_jid=8958788002",
+      "ats": "greenhouse",
+      "posted_at": "2026-12-05T11:29:55-05:00",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-05T20:44:23.701459+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:19802",
+      "company": "Synopsys",
+      "title": "Synopsys Internship",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering/19802?businessTitle=Synopsys+Internship",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "internship",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-05T20:44:23.701459+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:zendesk:/job/Remote-Portugal/Software-Engineer-II--Backend---AI-Copilot_R36075-1",
+      "company": "Zendesk",
+      "title": "Software Engineer II (Backend), AI Copilot",
+      "location": "2 Locations",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Remote-Portugal/Software-Engineer-II--Backend---AI-Copilot_R36075-1",
+      "ats": "workday",
+      "posted_at": "Posted Yesterday",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-05T20:44:23.701459+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:zendesk:/job/Remote-Sweden/Forward-Deployed-Engineer---AI---Solutions_R35169",
+      "company": "Zendesk",
+      "title": "Forward Deployed Engineer - AI & Solutions",
+      "location": "6 Locations",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Remote-Sweden/Forward-Deployed-Engineer---AI---Solutions_R35169",
+      "ats": "workday",
+      "posted_at": "Posted Yesterday",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-05T20:44:23.701459+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
+      "active": true
+    },
     {
       "uid": "workday:wellington:/job/Boston-MA-United-States/Quantitative-Research-Analyst_R95162-1",
       "company": "Wellington Management",
@@ -21465,7 +21529,7 @@
         "swe"
       ],
       "first_seen": "2026-12-01T06:15:36.787660+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -33620,22 +33684,6 @@
       "active": true
     },
     {
-      "uid": "avature:jobs.ea.com:216301",
-      "company": "Electronic Arts",
-      "title": "Technical Animation Intern",
-      "location": "Stockholm, Sweden",
-      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Animation-Intern/216301",
-      "ats": "avature",
-      "posted_at": null,
-      "category": "internship",
-      "tags": [
-        "gaming"
-      ],
-      "first_seen": "2026-11-29T23:13:12.948003+00:00",
-      "last_seen": "2026-12-05T03:12:10.226483+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:micron:/job/Sanand---303A---ATSSDMOD-India/SNR-ENGINEER--PKG-RELIABILITY--Data-Science-and-AI-Focused-_JR115158",
       "company": "Micron",
       "title": "SNR ENGINEER, PKG RELIABILITY (Data Science and AI Focused)",
@@ -34193,13 +34241,13 @@
       "location": "7 Locations",
       "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Remote-United-Kingdom/Forward-Deployed-Engineer_R36030",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 7 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-28T11:03:11.153913+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -52062,13 +52110,13 @@
       "location": "Tel Aviv, ISR",
       "url": "https://autodesk.wd1.myworkdayjobs.com/en-US/Ext/job/Tel-Aviv-ISR/Subject-Matter-Expert--SME---Architecture---AI-Workflows_26WD102478-2",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-25T09:23:33.575773+00:00",
-      "last_seen": "2026-12-04T13:49:22.716455+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -56157,13 +56205,13 @@
       "location": "Remote, São Paulo, Brazil",
       "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Remote-So-Paulo-Brazil/Forward-Deployed-Engineer_R35988",
       "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-25T00:55:44.411609+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -75957,7 +76005,7 @@
       "location": "Tampere",
       "url": "https://www.scandit.com/careers/job-description/?gh_jid=8405367",
       "ats": "greenhouse",
-      "posted_at": "2026-12-01T04:58:19-05:00",
+      "posted_at": "2026-12-05T12:48:02-05:00",
       "category": "internship",
       "tags": [
         "swe",
@@ -98846,7 +98894,7 @@
         "swe"
       ],
       "first_seen": "2026-11-18T03:18:40.521319+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -99634,13 +99682,13 @@
       "location": "Mexico City, Mexico",
       "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Mexico-City-Mexico/Site-Reliability-Engineer_R35510-1",
       "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-18T03:18:40.521319+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -107522,7 +107570,7 @@
         "swe"
       ],
       "first_seen": "2026-11-17T04:39:18.172531+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -123871,14 +123919,14 @@
       "location": "Singapore, Singapore",
       "url": "https://jainglobal.wd5.myworkdayjobs.com/en-US/ExternalSite/job/Singapore-Singapore/Execution-Trader_JR100646-1",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "hedge-fund",
         "quant"
       ],
       "first_seen": "2026-11-12T20:11:27.039892+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -130549,7 +130597,7 @@
       "location": "Tampere",
       "url": "https://www.scandit.com/careers/job-description/?gh_jid=8379482",
       "ats": "greenhouse",
-      "posted_at": "2026-12-01T04:58:38-05:00",
+      "posted_at": "2026-12-05T12:51:12-05:00",
       "category": "internship",
       "tags": [
         "swe",
@@ -132169,23 +132217,6 @@
       ],
       "first_seen": "2026-11-11T16:44:23.995023+00:00",
       "last_seen": "2026-12-05T03:12:10.226483+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:egug:26016405",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016405",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-03",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-11-11T16:44:23.995023+00:00",
-      "last_seen": "2026-12-05T12:19:18.453294+00:00",
       "active": true
     },
     {
@@ -154241,22 +154272,6 @@
       "active": true
     },
     {
-      "uid": "greenhouse:samsara:8355097",
-      "company": "Samsara",
-      "title": "Security Operations Engineer ",
-      "location": "London, England, United Kingdom; Remote - London; Remote - UK",
-      "url": "https://www.samsara.com/company/careers/roles/8355097?gh_jid=8355097",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-02T10:47:46-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-12-05T03:12:10.226483+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:lucidmotors:5274892007",
       "company": "Lucid Motors",
       "title": "CMM Programmer",
@@ -164214,7 +164229,7 @@
         "swe"
       ],
       "first_seen": "2026-11-05T01:20:29.751230+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -166293,13 +166308,13 @@
       "location": "Manila",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/apexfintechsolutions/job/Manila/Application-Support-Engineer_JR105214",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-11-04T20:59:58.645968+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -168662,7 +168677,7 @@
       "location": "Tampere",
       "url": "https://www.scandit.com/careers/job-description/?gh_jid=8349582",
       "ats": "greenhouse",
-      "posted_at": "2026-12-01T04:58:19-05:00",
+      "posted_at": "2026-12-05T12:51:46-05:00",
       "category": "full-time",
       "tags": [
         "swe",
@@ -172025,13 +172040,13 @@
       "location": "Austin",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/apexfintechsolutions/job/Austin/Data-engineer_JR105266",
       "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-11-04T00:15:30.217337+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -172893,14 +172908,14 @@
       "location": "Boston",
       "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/en-US/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561",
       "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "hedge-fund",
         "quant"
       ],
       "first_seen": "2026-11-03T19:39:54.922208+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -185070,13 +185085,13 @@
       "location": "Pune, India",
       "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Pune-India/AI-Services-Consultant_R34126",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-02T06:30:31.482896+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -186920,7 +186935,7 @@
         "quant"
       ],
       "first_seen": "2026-10-30T20:55:49.523469+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -192425,13 +192440,13 @@
       "location": "2 Locations",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/apexfintechsolutions/job/Dallas/GRC-Engineer_JR105158",
       "ats": "workday",
-      "posted_at": "Posted 7 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-10-29T23:26:00.947476+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -195156,7 +195171,7 @@
         "swe"
       ],
       "first_seen": "2026-10-29T19:19:43.811500+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -201662,7 +201677,7 @@
         "swe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -204753,7 +204768,7 @@
         "quant"
       ],
       "first_seen": "2026-10-27T23:18:33.785892+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -237233,7 +237248,7 @@
         "quant"
       ],
       "first_seen": "2026-10-20T15:26:13.639964+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -242094,7 +242109,7 @@
         "quant"
       ],
       "first_seen": "2026-10-19T17:04:10.375074+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -242104,14 +242119,14 @@
       "location": "2 Locations",
       "url": "https://jainglobal.wd5.myworkdayjobs.com/en-US/ExternalSite/job/New-York-New-York/Junior-Developer--Compliance_JR100626-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "hedge-fund",
         "quant"
       ],
       "first_seen": "2026-10-19T17:04:10.375074+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -250204,7 +250219,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-12-05T05:46:23-05:00",
+      "posted_at": "2026-12-05T10:16:24-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -250452,7 +250467,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-16T05:15:17.305577+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -262039,7 +262054,7 @@
         "quant"
       ],
       "first_seen": "2026-10-13T21:37:57.046601+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -262056,7 +262071,7 @@
         "quant"
       ],
       "first_seen": "2026-10-13T21:37:57.046601+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -264253,13 +264268,13 @@
       "location": "Austin, TX",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/apexfintechsolutions/job/Austin-TX/Enterprise-Apps-Engineer-II_JR105329",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-10-13T16:33:42.291434+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -277344,7 +277359,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-08T20:44:11.702669+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -278203,7 +278218,7 @@
         "swe"
       ],
       "first_seen": "2026-10-08T20:44:11.702669+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -281758,7 +281773,7 @@
         "quant"
       ],
       "first_seen": "2026-10-07T21:41:16.789453+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -292015,7 +292030,7 @@
         "quant"
       ],
       "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -292032,7 +292047,7 @@
         "quant"
       ],
       "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true
     },
     {
@@ -308429,7 +308444,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -308447,7 +308462,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -308458,14 +308473,14 @@
       "location": "Hong Kong Office",
       "url": "https://jainglobal.wd5.myworkdayjobs.com/en-US/ExternalSite/job/Hong-Kong-Office/APAC-Quant-Research-Intern_JR100553",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "hedge-fund",
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -308483,7 +308498,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -308501,7 +308516,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -308519,7 +308534,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -308530,14 +308545,14 @@
       "location": "Hong Kong Office",
       "url": "https://jainglobal.wd5.myworkdayjobs.com/en-US/ExternalSite/job/Hong-Kong-Office/Risk-Quant-Modeller---Intern_JR100472-1",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "hedge-fund",
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -308555,7 +308570,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -308573,7 +308588,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -308584,14 +308599,14 @@
       "location": "Hong Kong Office",
       "url": "https://jainglobal.wd5.myworkdayjobs.com/en-US/ExternalSite/job/Hong-Kong-Office/Systematic-Trader_JR100174-1",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "hedge-fund",
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -309002,7 +309017,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -309020,7 +309035,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -309031,14 +309046,14 @@
       "location": "Boston",
       "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/en-US/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "internship",
       "tags": [
         "hedge-fund",
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -309056,7 +309071,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -309074,7 +309089,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -309092,7 +309107,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -355850,7 +355865,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -355868,7 +355883,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -363285,7 +363300,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -363302,7 +363317,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -363313,13 +363328,13 @@
       "location": "Austin, TX",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/apexfintechsolutions/job/Austin-TX/Systems-Engineer---Endpoint---Cloud-Integration_JR105097",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -363336,7 +363351,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -421321,23 +421336,6 @@
       "backfill": true
     },
     {
-      "uid": "amazon:10488930",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Ads Core Services",
-      "location": "New York, New York, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10488930/software-development-engineer-ads-core-services",
-      "ats": "amazon",
-      "posted_at": "2026-07-31",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-05T03:12:10.226483+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "amazon:10496215",
       "company": "Amazon",
       "title": "Software Development Engineer II, S3 API Experience",
@@ -430190,7 +430188,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-04T13:49:22.716455+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -458330,23 +458328,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:zendesk:/job/Madison-Wisconsin-United-States-of-America/Revenue-Operations-Business-Operations-Intern_R35533",
-      "company": "Zendesk",
-      "title": "Revenue Operations Business Operations Intern",
-      "location": "Madison, Wisconsin, United States of America",
-      "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Madison-Wisconsin-United-States-of-America/Revenue-Operations-Business-Operations-Intern_R35533",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:zendesk:/job/Singapore-Singapore/Forward-Deployed-Engineer_R35121",
       "company": "Zendesk",
       "title": "Forward Deployed Engineer",
@@ -458359,7 +458340,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -458370,13 +458351,13 @@
       "location": "Singapore, Singapore",
       "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Singapore-Singapore/RVP--Solutions-Engineering-APAC_R35320",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-05T20:44:23.701459+00:00",
       "active": true,
       "backfill": true
     },
@@ -496821,26 +496802,6 @@
       "active": true
     },
     {
-      "uid": "beesite:api-deutschebank.beesite.de:75937",
-      "company": "Deutsche Bank",
-      "title": "Business Analysis Intern - YTP program",
-      "location": "Singapore",
-      "url": "https://careers.db.com/index.php?ac=jobad&id=75937",
-      "ats": "beesite",
-      "posted_at": "2026-09-30",
-      "expires_at": "2099-12-31",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "quant",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-09-30T15:59:54.327016+00:00",
-      "last_seen": "2026-12-05T03:12:10.226483+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:stripe:8241260",
       "company": "Stripe",
       "title": "High School Internship, Software Engineering (Summer 2027)",
@@ -523484,7 +523445,7 @@
       "location": "Singapore",
       "url": "https://job-boards.greenhouse.io/drweng/jobs/8014915",
       "ats": "greenhouse",
-      "posted_at": "2026-12-03T10:31:26-05:00",
+      "posted_at": "2026-12-05T07:34:20-05:00",
       "category": "internship",
       "tags": [
         "quant"
