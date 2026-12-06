@@ -1,7 +1,72 @@
 {
-  "generated_at": "2026-12-06T01:57:26.818810+00:00",
-  "count": 33057,
+  "generated_at": "2026-12-06T09:48:51.460056+00:00",
+  "count": 33059,
   "postings": [
+    {
+      "uid": "smartrecruiters:BoschGroup:744000165535449",
+      "company": "Bosch",
+      "title": "Embedded SW Developer",
+      "location": "bangalore, in",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165535449",
+      "ats": "smartrecruiters",
+      "posted_at": "2026-12-06T08:41:10.723Z",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-12-06T09:48:51.460056+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10621651",
+      "company": "Amazon",
+      "title": "Applied Scientist - GenAI, Trust and Store Integrity Science",
+      "location": "Seattle, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10621651/applied-scientist-genai-trust-and-store-integrity-science",
+      "ats": "amazon",
+      "posted_at": "2026-12-06",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-06T09:48:51.460056+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:eeho:352615",
+      "company": "Oracle",
+      "title": "Site Reliability Engineer 1",
+      "location": "Nashville, TN, United States",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352615",
+      "ats": "oraclecloud",
+      "posted_at": "2026-12-03",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-06T09:48:51.460056+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:fa-extu-saasfaprod1:4752",
+      "company": "Akamai",
+      "title": "Cloud Support Engineer ( Day Shift - Sunday to Wednesday, Remote)",
+      "location": "India",
+      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4752",
+      "ats": "oraclecloud",
+      "posted_at": "2026-12-06",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-06T09:48:51.460056+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true
+    },
     {
       "uid": "ashby:keyrock:c29f8615-0846-4a81-83eb-56dc46522dd1",
       "company": "Keyrock",
@@ -27,7 +92,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted Yesterday",
       "category": "full-time",
       "tags": [
         "bank",
@@ -57,7 +122,7 @@
       "uid": "rippling:opendoor:d9e0a5b4-9768-4938-89d0-e9472547b23a",
       "company": "Opendoor",
       "title": "Applied Scientist, Growth",
-      "location": "Seattle, WA",
+      "location": "Miami, FL",
       "url": "https://ats.rippling.com/opendoor/jobs/d9e0a5b4-9768-4938-89d0-e9472547b23a",
       "ats": "rippling",
       "posted_at": null,
@@ -222,7 +287,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-inference-_R1007022-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -239,7 +304,7 @@
       "location": "Richmond, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -256,7 +321,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Go--AWS-_R1006548",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -273,7 +338,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006840-2",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -290,7 +355,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-5--Debit--Global-Payment-Network-_R1006881-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -307,7 +372,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1006933-2",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -324,7 +389,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--AWS--Java--Python--Go-_R1006765-2",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -341,7 +406,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1006844-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -358,7 +423,7 @@
       "location": "Toronto, ON",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Financial-Analyst---Summer-2027--4-Month-_R1006509",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "internship",
       "tags": [
         "bank",
@@ -375,7 +440,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--AWS-_R1005728-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -392,7 +457,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Security-Engineer-4---Akamai_R1006879-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -409,7 +474,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006450-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -426,7 +491,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1005840-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -443,7 +508,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Network-Engineer-5_R1006132-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -460,7 +525,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -477,7 +542,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006732-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -494,7 +559,7 @@
       "location": "Mexico City, Mexico",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Mexico-City-Mexico/Software-Engineer---Full-Stack_R1006804",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -511,7 +576,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006754-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -528,7 +593,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006772",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -545,7 +610,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Network-Engineer-4---CORE-Technologies----AWS--Azure--Terraform--Ansible-_R1006556-2",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -562,7 +627,7 @@
       "location": "Wilmington, DE",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Wilmington-DE/Full-stack-Engineer-4_R1006743-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -579,7 +644,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006490-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -596,7 +661,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/Applied-Researcher-5--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006783-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -613,7 +678,7 @@
       "location": "6 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Cloud-Operations-Resilience-Engineering-_R1006547-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -630,7 +695,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006653-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -647,7 +712,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006657-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -664,7 +729,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-5_R1006442-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -681,7 +746,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Mobile-Engineer-4---Enterprise-Technology----Android--Kotlin-_R1006485-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -698,7 +763,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006652-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -715,7 +780,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Java--Python--SRE--AWS--AI---Cloud-Operations-Resilience-Engineering-_R1006551-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -732,7 +797,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006641-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -914,7 +979,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR370010",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -930,7 +995,7 @@
       "location": "California - San Francisco",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS_JR370331",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -946,7 +1011,7 @@
       "location": "4 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -962,7 +1027,7 @@
       "location": "United Kingdom - London",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Specialist-Solution-Engineer-8_JR370444",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -978,7 +1043,7 @@
       "location": "United Kingdom - London",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Client-Solution-Engineer--Data-Foundation_JR370103",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -994,7 +1059,7 @@
       "location": "Singapore - Singapore",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/Deployment-Strategist_JR369574",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1010,7 +1075,7 @@
       "location": "5 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Account-Solution-Engineer---Higher-Education_JR369757",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1026,7 +1091,7 @@
       "location": "7 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Colorado---Denver/Account-Solution-Engineer---Higher-Education_JR369851",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1042,7 +1107,7 @@
       "location": "California - San Francisco",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR369978",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1058,7 +1123,7 @@
       "location": "Virginia - Mclean",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Network-Engineer_JR366826",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1074,7 +1139,7 @@
       "location": "Washington - Bellevue",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1090,7 +1155,7 @@
       "location": "Finland - Espoo",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Finland---Espoo/Deployment-Strategist----Finland_JR369942",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1106,7 +1171,7 @@
       "location": "Denmark - Copenhagen",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Denmark---Copenhagen/Deployment-Strategist----Denmark_JR369945",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1170,7 +1235,7 @@
       "location": "Washington - Seattle Campus",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111493",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1186,7 +1251,7 @@
       "location": "India - Gurgaon",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted Yesterday",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1202,7 +1267,7 @@
       "location": "2 Locations",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Technical---AI-Solutions-Engineer-II_R-111739",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1218,7 +1283,7 @@
       "location": "Washington - Seattle Campus",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Machine-Learning-Engineer-III_R-111567",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1234,7 +1299,7 @@
       "location": "India - Gurgaon",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Data-Engineer-II_R-109820",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1250,7 +1315,7 @@
       "location": "India - Bangalore",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Bangalore/Data-Scientist-III---Loyalty-Analytics_R-111579-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1266,7 +1331,7 @@
       "location": "2 Locations",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Oracle-Cloud-EPM-TRCS-Engineer_R-111464-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1282,7 +1347,7 @@
       "location": "UK - London",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Data-Scientist-II--Analytics_R-111258",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1298,7 +1363,7 @@
       "location": "1401-G-India: Stellar, STPI, Noida",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Data-Engineer-4A_JR10038143",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1314,7 +1379,7 @@
       "location": "3409-G-LLC: Milwaukee County Research,Wauwatosa,WI (Virtual)",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/3409-G-LLC-Milwaukee-County-ResearchWauwatosaWI-Virtual/Engineer--Testing---QA-4A_JR10039056",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1330,7 +1395,7 @@
       "location": "1401-G-India: Imagine Tech Park, Plot no 6,Kolkata",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Data-Engineer--Product-4A_JR10035856",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1346,7 +1411,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Data-Engineer-4A_JR10035857",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1362,7 +1427,7 @@
       "location": "3409-Genpact LLC: Washington WFH - Virtual, US",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/3409-Genpact-LLC-Washington-WFH---Virtual-US/Global-Leader--Cloud---Platform-Engineering_JR10038401",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1378,7 +1443,7 @@
       "location": "1401-G-India: DLF Commercial Building 3, Phase V, Gurugram",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Data-Scientist-4A_JR10037807",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1529,7 +1594,7 @@
       "location": "Philippines, Manila, One Le Grand Tower (Manila - One Le Grand)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst--Irwin-Assistant-_R33078",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -1865,7 +1930,7 @@
       "location": "CA - Ontario",
       "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/CA---Ontario/Customer-Success-Engineer-I--SMB--Remote-Canada-_R0019226-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -1881,7 +1946,7 @@
       "location": "US - California",
       "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -3945,7 +4010,7 @@
       "location": "San Francisco, CA, US",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/San-Francisco-CA-US/Customer-Success-Engineer_JR1000156",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -7035,7 +7100,7 @@
       "location": "Philippines, Manila, One Le Grand Tower (Manila - One Le Grand)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst_R33707-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -7051,7 +7116,7 @@
       "location": "Philippines, Manila, One Le Grand Tower (Manila - One Le Grand)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst--Document-Acquisition-and-Enrichment_R33801",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -7067,7 +7132,7 @@
       "location": "Philippines, Manila, One Le Grand Tower (Manila - One Le Grand)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst_R33678",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -12136,7 +12201,7 @@
       "location": "Philippines, Manila, One Le Grand Tower (Manila - One Le Grand)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst_R33706",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -12152,7 +12217,7 @@
       "location": "Philippines, Manila, One Le Grand Tower (Manila - One Le Grand)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst_R33742",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -12168,7 +12233,7 @@
       "location": "Philippines, Manila, One Le Grand Tower (Manila - One Le Grand)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst_R33784",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -12184,7 +12249,7 @@
       "location": "Philippines, Manila, One Le Grand Tower (Manila - One Le Grand)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst---Estimates_R33964",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -14912,22 +14977,6 @@
       "category": "internship",
       "tags": [
         "swe"
-      ],
-      "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
-      "uid": "lever:mobileye:06289ebe-d521-4dcd-81a8-a1b388367ecd",
-      "company": "Mobileye",
-      "title": "Control Algorithms Engineer",
-      "location": "Ramat Gan, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd",
-      "ats": "lever",
-      "posted_at": "2026-12-02T12:58:38.682000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
       "last_seen": "2026-12-06T01:57:26.818810+00:00",
@@ -20445,7 +20494,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--TypeScript-_R1006651-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -20462,7 +20511,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Shopping-Tech--Remote---Eligible-_R1006647-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -20479,7 +20528,7 @@
       "location": "Richmond, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Node--AWS-_R1006411-2",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -20496,7 +20545,7 @@
       "location": "Riverwoods, IL",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1006518-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -24967,7 +25016,7 @@
       "location": "California - San Francisco",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -24983,7 +25032,7 @@
       "location": "3 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Washington-DC-Metro---Remote/Principal--Specialist-SE_JR367731",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -24999,7 +25048,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Software-Engineering-PMTS_JR369665",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -25015,7 +25064,7 @@
       "location": "14 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Slack-Solution-Engineer---Consumer-Business-Services_JR369384",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -25313,22 +25362,6 @@
       "active": true
     },
     {
-      "uid": "amazon:10617490",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Cornerstone Bidder",
-      "location": "Palo Alto, California, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10617490/software-development-engineer-cornerstone-bidder",
-      "ats": "amazon",
-      "posted_at": "2026-12-01",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-01T06:15:36.787660+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
       "uid": "amazon:10608836",
       "company": "Amazon",
       "title": "Software Development Engineer, Leo Commerce",
@@ -25414,22 +25447,6 @@
       "title": "Software Development Engineer, S&A Fintech, Amazon Fintech Standards and Automation, WW Ops Finance - S&A, Amazon Stores Finance Tech",
       "location": "Seattle, Washington, USA",
       "url": "https://www.amazon.jobs/en/jobs/10617031/software-development-engineer-s-a-fintech-amazon-fintech-standards-and-automation-ww-ops-finance-s-a-amazon-stores-finance-tech",
-      "ats": "amazon",
-      "posted_at": "2026-11-30",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-01T06:15:36.787660+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10617044",
-      "company": "Amazon",
-      "title": "Software Engineer, Database Migration Service",
-      "location": "Boston, Massachusetts, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10617044/software-engineer-database-migration-service",
       "ats": "amazon",
       "posted_at": "2026-11-30",
       "category": "full-time",
@@ -27735,7 +27752,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Data-Engineer-4A_JR10037558",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -27751,7 +27768,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/AI-Engineer-4A_JR10036212",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -27767,7 +27784,7 @@
       "location": "1419-ENQUERO GLOBAL LLP: Hitech City Rd,Hyderabad, Telangana",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/campussite/job/1419-ENQUERO-GLOBAL-LLP-Hitech-City-RdHyderabad-Telangana/Data-Engineer-5B_JR10037897",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -27783,7 +27800,7 @@
       "location": "1401-G-India: 2-3 FL, 22A, STPI, Gurgaon",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/campussite/job/1401-G-India-2-3-FL-22A-STPI-Gurgaon/Data-Engineer-4A_JR10037893",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -27799,7 +27816,7 @@
       "location": "1401-G-India: 2-3 FL, 22A, STPI, Gurgaon",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/campussite/job/1401-G-India-2-3-FL-22A-STPI-Gurgaon/Data-Engineer-5B_JR10037894",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -28509,7 +28526,7 @@
       "location": "8 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "internship",
       "tags": [
         "bank",
@@ -28526,7 +28543,7 @@
       "location": "8 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "internship",
       "tags": [
         "bank",
@@ -28543,7 +28560,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Integration-Engineer-4_R1006503-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -29453,7 +29470,7 @@
       "location": "India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/System-Engineer----Windows_R33876",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -32102,7 +32119,7 @@
       "location": "Bangalore, India",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Bangalore-India/Software-Engineer_JR1000159",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -32422,7 +32439,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Engineer--Test-Automation-4A_JR10037329",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -34629,7 +34646,7 @@
       "location": "Mexico - Mexico City",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Mexico---Mexico-City/Creative-Operations-Specialist--Web--for-Slack_JR369522",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -41008,7 +41025,7 @@
       "location": "Austria - Vienna",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Austria---Vienna/Forward-Deployed-Engineer_JR369314",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -41024,7 +41041,7 @@
       "location": "Argentina - Remote",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Argentina---Remote/Solution-Engineer---Data-Foundation--AI-Specialist-_JR369676-1",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -41168,7 +41185,7 @@
       "location": "India - Bangalore",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Bangalore/Machine-Learning-Engineer-III_R-111412",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -41712,7 +41729,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/campussite/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Data-Scientist-4A_JR10027957",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -41728,7 +41745,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/campussite/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/AI-Engineer-4A_JR10027952",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -41744,7 +41761,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/campussite/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/AI-Engineer-4A_JR10027951",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -41760,7 +41777,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/campussite/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/AI-Engineer-4A_JR10027950",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -41776,7 +41793,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/campussite/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/AI-Engineer-4A_JR10027949",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -43104,7 +43121,7 @@
       "location": "Korea, Republic of - Seoul",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Korea-Republic-of---Seoul/Lead-Forward-Deployed-Engineer_JR365544-1",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -46313,7 +46330,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Staff-Full-Stack-Engineer--AI---Emerging-Tech_R1005376-1",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -46330,7 +46347,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--IC-_R1006516-1",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -46347,7 +46364,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006542-1",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -46364,7 +46381,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Bank-Tech-_R1005707-1",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -47282,7 +47299,7 @@
       "location": "India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Disaster-Recovery-Engineer_R33576",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -48668,7 +48685,7 @@
       "location": "United Kingdom - London",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Specialist-Solution-Engineer---Field-Service---Service-Cloud_JR369122",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -48684,7 +48701,7 @@
       "location": "Germany - Berlin",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Germany---Berlin/Specialist-Solution-Engineer_JR360423-1",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -53366,7 +53383,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Mobile-Engineer-4---Android-Applications_R1006504-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -53383,7 +53400,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Integration-Engineer-5_R1006247-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -53400,7 +53417,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1006250-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -53417,7 +53434,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1006251-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -53434,7 +53451,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Integration-Engineer-4_R1006239-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -53451,7 +53468,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Machine-Learning-Engineer-4_R1006322-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -53468,7 +53485,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/AI-Engineer-5--GenAI-Platform-Services-_R1006497-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -53485,7 +53502,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4---CORE-Technology--Python--DynamoDB-_R1006397-1",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted Yesterday",
       "category": "full-time",
       "tags": [
         "bank",
@@ -53502,7 +53519,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006438-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -54992,7 +55009,7 @@
       "location": "Virginia - Mclean",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Digital-Strategist---Content-Marketer---Missionforce_JR369567",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -55008,7 +55025,7 @@
       "location": "Virginia - Herndon",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Herndon/SRE-Systems-Engineer--TS-SCI-with-Polygraph-Clearance-_JR369375-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -57324,7 +57341,7 @@
       "location": "Richmond, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1006441-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -57341,7 +57358,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1006436-2",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -57358,7 +57375,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-Stack-Engineer-4_R1006402-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -60011,7 +60028,7 @@
       "location": "Ireland - Dublin",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Software-Engineering-Apprentice_JR369230-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -60027,7 +60044,7 @@
       "location": "Switzerland - Zurich",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Switzerland---Zurich/Forward-Deployed-Engineer_JR349216-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -60043,7 +60060,7 @@
       "location": "Spain - Madrid",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Spain---Madrid/Forward-Deployed-Engineer---Voice_JR358253",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -61291,7 +61308,7 @@
       "location": "1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Developer--Enterprise-Applications-5B_JR10035469",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -61520,7 +61537,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006440-1",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -64112,7 +64129,7 @@
       "location": "New York, NY",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4_R1006354-1",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -64129,7 +64146,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006357-1",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -64146,7 +64163,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4---Enterprise-Risk-Management_R1006022-1",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -64163,7 +64180,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Cloud-Engineer-4_R1006338-1",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -64180,7 +64197,7 @@
       "location": "New York, NY",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Python--Vue--AWS-_R1006271-1",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -64197,7 +64214,7 @@
       "location": "Richmond, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006130",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -66930,7 +66947,7 @@
       "location": "Switzerland - Lausanne - Remote",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Switzerland---Lausanne---Remote/Forward-Deployed-Engineer_JR349219-1",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -66946,7 +66963,7 @@
       "location": "Netherlands - Amsterdam",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Deployment-Strategist_JR369304",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -66969,6 +66986,22 @@
       ],
       "first_seen": "2026-11-23T20:40:56.706695+00:00",
       "last_seen": "2026-12-06T01:57:26.818810+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10612079",
+      "company": "Amazon",
+      "title": "Software Development Engineer III, Ads Reporting, Programmatic Reporting Interfaces",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10612079/software-development-engineer-iii-ads-reporting-programmatic-reporting-interfaces",
+      "ats": "amazon",
+      "posted_at": "2026-11-23",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-23T20:40:56.706695+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
       "active": true
     },
     {
@@ -67121,22 +67154,6 @@
       "title": "Software Dev Engineer II, AWS Transform",
       "location": "Bordeaux, Nouvelle-Aquitaine, FRA",
       "url": "https://www.amazon.jobs/en/jobs/10611921/software-dev-engineer-ii-aws-transform",
-      "ats": "amazon",
-      "posted_at": "2026-11-23",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-23T20:40:56.706695+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10611632",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, FAE",
-      "location": "Seattle, Washington, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10611632/software-development-engineer-ii-fae",
       "ats": "amazon",
       "posted_at": "2026-11-23",
       "category": "full-time",
@@ -68450,7 +68467,7 @@
       "location": "2 Locations",
       "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/UK---United-Kingdom---London/Customer-Success-Engineer--Enterprise_R0019145",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -68754,7 +68771,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/AI-Engineer-4A_JR10022660",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -70139,7 +70156,7 @@
       "location": "India - Gurgaon",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Security-Engineer-II_R-110931",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -72567,7 +72584,7 @@
       "location": "Sao Paulo",
       "url": "https://cppib.wd10.myworkdayjobs.com/en-US/cppinvestments/job/Sao-Paulo/Associate--Infrastructure---Sustainable-Energies_JR00932",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt"
@@ -72615,7 +72632,7 @@
       "location": "6 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Workday-Integration-Engineer-3--Finance-_R1006346-1",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -72970,7 +72987,7 @@
       "location": "Arlington, VA",
       "url": "https://dataminr.wd12.myworkdayjobs.com/en-US/Dataminr/job/Arlington-VA/IT-Systems-Engineer-II_JR2149-1",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "ai"
@@ -73020,7 +73037,7 @@
       "location": "Philippines, Manila, One Le Grand Tower (Manila - One Le Grand)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst--Open-to-Fresh-Graduates-of-Business-Courses-_R33975",
       "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -73823,7 +73840,7 @@
       "location": "Texas - Dallas",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Texas---Dallas/Software-Engineering-SMTS_JR365811",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -74319,7 +74336,7 @@
       "location": "2 Locations",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/USA---Illinois---Chicago/Cloud-Infrastructure-Development-Engineer-III---Kubernetes_R-107548-2",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -74694,6 +74711,22 @@
       ],
       "first_seen": "2026-11-20T23:12:23.491718+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:19819",
+      "company": "Synopsys",
+      "title": "ASIC Digital Design Engineer",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Sr-Engineer-19819/19819?businessTitle=ASIC+Digital+Design+Engineer",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-20T23:12:23.491718+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
       "active": true
     },
     {
@@ -75476,7 +75509,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Workday-Integration-Engineer-4--HCM-_R1006176",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -75493,7 +75526,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Wilmington-DE/Site-Reliability-Engineer-4_R1006179-1",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -77682,7 +77715,7 @@
       "location": "Ireland - Dublin",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Software-Engineer---AI-Agent-Platform_JR368957",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -78690,7 +78723,7 @@
       "location": "Hyderabad, India",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Hyderabad-India/Software-Engineer_JR1000067",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -81872,7 +81905,7 @@
       "location": "California - San Francisco",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -83506,7 +83539,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/Full-stack-Engineer-4--Enterprise-Data-Tech_R1006149-1",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -83523,7 +83556,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Python-Java-AWS-_R1005832-1",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -85915,7 +85948,7 @@
       "location": "Italy - Milan",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Italy---Milan/FDE-Voice---Italy_JR366178",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -85931,7 +85964,7 @@
       "location": "Spain - Madrid",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Spain---Madrid/Solution-Engineer---Agentforce-Operations_JR363122",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -85947,7 +85980,7 @@
       "location": "Netherlands - Amsterdam",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Forward-Deployed-Engineer_JR346752",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -85963,7 +85996,7 @@
       "location": "Belgium - Brussels",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Belgium---Brussels/Forward-Deployed-Engineer_JR368808",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -85979,7 +86012,7 @@
       "location": "Netherlands - Amsterdam",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Solution-Engineer-EMEA-NGO-Core_JR368433-1",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -85995,7 +86028,7 @@
       "location": "Saudi Arabia - Riyadh",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Saudi-Arabia---Riyadh/Account-Solution-Engineer_JR321493-1",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -86011,7 +86044,7 @@
       "location": "Saudi Arabia - Riyadh",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Saudi-Arabia---Riyadh/Principal-Solution-Engineer_JR364784",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -86027,7 +86060,7 @@
       "location": "Sweden - Stockholm",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Sweden---Stockholm/Deployment-Strategist----Sweden_JR368893",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -88347,7 +88380,7 @@
       "location": "Finland - Espoo",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Finland---Espoo/Forward-Deployed-Engineer---Finland_JR368806",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -88363,7 +88396,7 @@
       "location": "Denmark - Copenhagen",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Denmark---Copenhagen/Forward-Deployed-Engineer---Denmark_JR368805",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -88379,7 +88412,7 @@
       "location": "Sweden - Stockholm",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Sweden---Stockholm/Forward-Deployed-Engineer---Sweden_JR368804",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -88395,7 +88428,7 @@
       "location": "Singapore - Singapore",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -89147,7 +89180,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Data-Engineer-4A_JR10035880",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -89163,7 +89196,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Data-Engineer-4A_JR10035887",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -89179,7 +89212,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Data-Engineer-4A_JR10035949",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -89195,7 +89228,7 @@
       "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Data-Engineer-4A_JR10035961",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -89439,7 +89472,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Typescript--Vue--AWS-_R1006117-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -91646,7 +91679,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -91663,7 +91696,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005930-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -91680,7 +91713,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Integration-Engineer-3_R1006057-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -91697,7 +91730,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Wilmington-DE/Full-stack-Engineer-5_R1005206-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -92163,7 +92196,7 @@
       "location": "3 Locations",
       "url": "https://dataminr.wd12.myworkdayjobs.com/en-US/Dataminr/job/US-Remote/Software-Engineer-III--Backend_JR2145-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "ai"
@@ -93889,7 +93922,7 @@
       "location": "6 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/M-A-Security-Integration-Engineer---LMTS_JR368712",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -97110,7 +97143,7 @@
       "location": "United Kingdom - London",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Specialist-CCaaS-Solution-Engineer_JR367378",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -99431,7 +99464,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR368536-1",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -100316,7 +100349,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-5--Java-AWS-_R1005718-1",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -100333,7 +100366,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -100350,7 +100383,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005999-2",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -100367,7 +100400,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Wilmington-DE/Full-stack-Engineer-4_R1005208-1",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -100384,7 +100417,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005203",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -100401,7 +100434,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1004427-1",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -100418,7 +100451,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1005951-1",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -100435,7 +100468,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1005890-1",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -102435,7 +102468,7 @@
       "location": "Mexico - Mexico City",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Mexico---Mexico-City/Web-Designer-for-Slack_JR367942",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -102451,7 +102484,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/MuleSoft-Compliance-Engineer_JR368538-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -102467,7 +102500,7 @@
       "location": "4 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering--AI-Systems-PMTS_JR368561",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -102483,7 +102516,7 @@
       "location": "Germany - Munich",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Germany---Munich/Software-Engineer--Database-Systems---Databasecom---Hyper_JR368623",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -106244,7 +106277,7 @@
       "location": "India - Hyderabad",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -109494,7 +109527,7 @@
       "location": "Richmond, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Software-Engineer-4--Bank-Technology-_R1005814-1",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 20 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -109511,7 +109544,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1002548-1",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 20 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -109528,7 +109561,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004534-3",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 20 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -109545,7 +109578,7 @@
       "location": "Nottingham,  Eng",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Nottingham--Eng/Data-Scientist_R1004631",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 20 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -109562,7 +109595,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-5_R1004701-1",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 20 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -116014,7 +116047,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Mobile-Engineer-4--Android-_R1005736-1",
       "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -117926,7 +117959,7 @@
       "location": "San Francisco, CA, US",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/San-Francisco-CA-US/AI-Engineer--Intern_JR1000055",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -118071,7 +118104,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Data-Engineer-4_R1005335-1",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -119706,7 +119739,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Network-Engineer-4---Cloud-Operations-Resilience-Engineering-_R1005049-1",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -121102,7 +121135,7 @@
       "location": "UK - London",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Software-Development-Engineer-II_R-111232",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -121269,6 +121302,102 @@
       ],
       "first_seen": "2026-11-13T16:35:30.877713+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:19425",
+      "company": "Synopsys",
+      "title": "ASIC Digital Verification Engineer: Ethernet / UFS / UniPro / USB (IP Verification)",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Sr-Engineer-19425/19425?businessTitle=ASIC+Digital+Verification+Engineer%3A++Ethernet+%2F+UFS+%2F+UniPro+%2F+USB+%28IP+Verification%29",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-13T16:35:30.877713+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:18956",
+      "company": "Synopsys",
+      "title": "ASIC Digital Verification Engineer: Ethernet / UFS / UniPro / USB (IP Verification)",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Sr-Engineer-18956/18956?businessTitle=ASIC+Digital+Verification+Engineer%3A++Ethernet+%2F+UFS+%2F+UniPro+%2F+USB+%28IP+Verification%29",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-13T16:35:30.877713+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:18955",
+      "company": "Synopsys",
+      "title": "ASIC Digital Verification Engineer: Ethernet / UFS / UniPro / USB (IP Verification)",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Sr-Engineer-18955/18955?businessTitle=ASIC+Digital+Verification+Engineer%3A++Ethernet+%2F+UFS+%2F+UniPro+%2F+USB+%28IP+Verification%29",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-13T16:35:30.877713+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:18849",
+      "company": "Synopsys",
+      "title": "ASIC Digital Verification Engineer: Ethernet / UFS / UniPro / USB (IP Verification)",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Sr-Engineer-18849/18849?businessTitle=ASIC+Digital+Verification+Engineer%3A++Ethernet+%2F+UFS+%2F+UniPro+%2F+USB+%28IP+Verification%29",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-13T16:35:30.877713+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:18786",
+      "company": "Synopsys",
+      "title": "ASIC Digital Verification Engineer: Ethernet / UFS / UniPro / USB (IP Verification)",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Sr-Engineer-18786/18786?businessTitle=ASIC+Digital+Verification+Engineer%3A++Ethernet+%2F+UFS+%2F+UniPro+%2F+USB+%28IP+Verification%29",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-13T16:35:30.877713+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:18746",
+      "company": "Synopsys",
+      "title": "ASIC Digital Verification Engineer: Ethernet / UFS / UniPro / USB (IP Verification)",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Sr-Engineer-18746/18746?businessTitle=ASIC+Digital+Verification+Engineer%3A++Ethernet+%2F+UFS+%2F+UniPro+%2F+USB+%28IP+Verification%29",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-13T16:35:30.877713+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
       "active": true
     },
     {
@@ -121566,7 +121695,7 @@
       "location": "AU - NSW - Sydney",
       "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/AU---NSW---Sydney/Senior-Customer-Success-Engineer_R0019067-1",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -121694,7 +121823,7 @@
       "location": "1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Developer---Application-Development-N-4A_JR10030808-1",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -121710,7 +121839,7 @@
       "location": "3409-G-LLC: Milwaukee County Research,Wauwatosa,WI (Virtual)",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/3409-G-LLC-Milwaukee-County-ResearchWauwatosaWI-Virtual/Engineer--Testing---QA-4A_JR10035732",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -121840,7 +121969,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Java--Spring-Boot--AWS---Enterprise-Platforms-Technology-_R1005416-2",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -121857,7 +121986,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--Cloud---Enterprise-Platforms-Technology-_R1005693-1",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -122143,7 +122272,7 @@
       "location": "Canada - Toronto",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Canada---Toronto/Talent-Advisor--AI-Labs_JR368090",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -122159,7 +122288,7 @@
       "location": "California - San Francisco",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Talent-Advisor--AI-Labs_JR368057",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -122690,7 +122819,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1005509",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -124057,7 +124186,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer---4--Bank-Tech-_R1005704-1",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -124074,7 +124203,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4_R1005697-1",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -124091,7 +124220,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Risk-Tech-_R1005507-1",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -124108,7 +124237,7 @@
       "location": "Chicago, IL",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-stack-Engineer-5_R1005670",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -126434,7 +126563,7 @@
       "location": "UK - London",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Solution-Engineer_R-111263",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -128325,7 +128454,7 @@
       "location": "Australia - Canberra",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Australia---Canberra/Account-Solution-Engineer_JR367861",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -131354,22 +131483,6 @@
       "active": true
     },
     {
-      "uid": "workday:expedia:/job/Washington---Seattle-Campus/Applied-Scientist-III_R-111292-1",
-      "company": "Expedia",
-      "title": "Applied Scientist III",
-      "location": "Washington - Seattle Campus",
-      "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Applied-Scientist-III_R-111292-1",
-      "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-11T23:12:12.419872+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:generalmotors:/job/Mountain-View-California-United-States-of-America/Applied-Robot-Learning-Engineer---RL-Specialist_JR-202624036",
       "company": "General Motors",
       "title": "Applied Robot Learning Engineer / RL Specialist",
@@ -132582,7 +132695,7 @@
       "location": "Hyderabad, IND",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Hyderabad-IND/Software-Engineer-II---Buyside-Services-Engineering_R33236",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -133366,7 +133479,7 @@
       "location": "7 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1",
       "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -134038,7 +134151,7 @@
       "location": "Bangalore, India",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Bangalore-India/Customer-Success-Engineer_JR1000152-1",
       "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -134931,7 +135044,7 @@
       "location": "California - San Francisco",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Talent-Advisor--AI-Labs_JR367295-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -136079,7 +136192,7 @@
       "location": "4 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR366707",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -136954,7 +137067,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/Full-stack-Engineer-4_R1005466-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -136971,7 +137084,7 @@
       "location": "Chicago, IL",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-stack-Engineer-4_R1005555-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -136988,7 +137101,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Swift--AWS--Java--Python--NodeJS--Claude-Code-_R1005236-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -137005,7 +137118,7 @@
       "location": "Riverwoods, IL",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1005594-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -137022,7 +137135,7 @@
       "location": "Riverwoods, IL",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1005589-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -137039,7 +137152,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--CaCe-_R1005588-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -137056,7 +137169,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Mobile-Engineer-4--Android-_R1005494-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -137073,7 +137186,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Applied-Researcher-5_R1005521-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -137090,7 +137203,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-Stack-Engineer-4_R1002523-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -138079,7 +138192,7 @@
       "location": "6 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/M-A-Security-Integration-Engineer---PMTS_JR366855",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -138095,7 +138208,7 @@
       "location": "3 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "new-grad",
       "tags": [
         "swe"
@@ -138111,7 +138224,7 @@
       "location": "4 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Senior-Software-Engineer_JR360316",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -139443,7 +139556,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Cambridge-MA/Machine-Learning-Engineer-4---Finance-Tech_R1005512-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -140906,7 +141019,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -140922,7 +141035,7 @@
       "location": "Israel - Tel Aviv",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Israel---Tel-Aviv/Deployment-Strategist--Hebrew-Speaking_JR367847-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -142959,7 +143072,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-5_R1005455-2",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -142976,7 +143089,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4_R1005452-1",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -142993,7 +143106,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005254-1",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -143010,7 +143123,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005266",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -144420,7 +144533,7 @@
       "location": "3 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Texas---Dallas/Systems-Engineer_JR359344",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -144740,7 +144853,7 @@
       "location": "Brazil - Sao Paulo",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Brazil---Sao-Paulo/Business-Development-Intern_R-105869-1",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -144756,7 +144869,7 @@
       "location": "Brazil - Sao Paulo",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Brazil---Sao-Paulo/Business-Development-Intern_R-106236",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -145460,7 +145573,7 @@
       "location": "San Francisco, CA, US",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/San-Francisco-CA-US/Applied-AI-Scientist--Small-Language-Model-and-AI-Training_JR1000004-1",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -145925,7 +146038,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java---Go-_R1005413-1",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -147859,7 +147972,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS-PMTS_JR367127",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -149007,7 +149120,7 @@
       "location": "Japan - Tokyo",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Japan---Tokyo/Technical-Support-Engineer-Service-Cloud-_JR366412",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -151235,7 +151348,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/AI-Engineer-5--AI-Foundations--Evaluations-and-Agentic-Workflows-_R1005407",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -151252,7 +151365,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Applied-Researcher-5--AI-Foundations--Evaluation-and-Agentic-Workflows-_R1005410-1",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -151269,7 +151382,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/AI-Engineer-4--AI-Foundations--World-Model--RL--Causal-Inference--Sequential-Data-_R1005404-1",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -151286,7 +151399,7 @@
       "location": "Richmond, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1003642-1",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -151303,7 +151416,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/AI-Engineer-4--Gen-AI-Platform-Services-_R1005389-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -151693,7 +151806,7 @@
       "location": "Chicago, IL, USA",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Chicago-IL-USA/Client-Solutions-Internship---Chicago--Summer-2027_R33518",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "internship",
       "tags": [
         "fintech"
@@ -151709,7 +151822,7 @@
       "location": "United States, Boston, One Beacon Street",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/United-States-Boston-One-Beacon-Street/Client-Solutions-Internship---Boston--Summer-2027_R33519",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "internship",
       "tags": [
         "fintech"
@@ -152082,7 +152195,7 @@
       "location": "4 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Slack-AI-Solution-Strategist_JR367656-1",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -152105,22 +152218,6 @@
       ],
       "first_seen": "2026-11-06T22:29:28.561181+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10598905",
-      "company": "Amazon",
-      "title": "Software Dev Engineer, Amazon Leo Customer Terminal Software",
-      "location": "Austin, Texas, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10598905/software-dev-engineer-amazon-leo-customer-terminal-software",
-      "ats": "amazon",
-      "posted_at": "2026-11-06",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T22:29:28.561181+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
       "active": true
     },
     {
@@ -153176,7 +153273,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-5_R1005338-1",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -153193,7 +153290,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1005333-1",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -153210,7 +153307,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4--Global-Payment-Network-_R1005207-2",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -156118,7 +156215,7 @@
       "location": "Singapore - Singapore",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/Credit---Collections-Intern_JR366260",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -156918,7 +157015,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1005300-2",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -158242,7 +158339,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-5_R1005323-2",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -158259,7 +158356,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004091-1",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -159983,7 +160080,7 @@
       "location": "NYC, NY, US",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -159999,7 +160096,7 @@
       "location": "Remote, WA, US",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Remote-WA-US/Frontier-AI-Engineer_JR1000135",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -160411,7 +160508,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Python--AWS-_R1005246-1",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -163517,7 +163614,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Australia---Sydney/Specialist-Solution-Engineer--Data---Analytics_JR366399",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -165635,7 +165732,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1005004-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -170329,38 +170426,6 @@
       "active": true
     },
     {
-      "uid": "lever:mobileye:b1abd9a9-39f4-466b-b14b-f16013202861",
-      "company": "Mobileye",
-      "title": "AI Implementer",
-      "location": "Jerusalem, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/b1abd9a9-39f4-466b-b14b-f16013202861",
-      "ats": "lever",
-      "posted_at": "2026-11-04T07:27:49.892000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-11-04T14:56:15.690358+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
-      "uid": "lever:mobileye:e190d4bb-4ef0-4aaa-ab44-b55858a29d14",
-      "company": "Mobileye",
-      "title": "AI Implementer",
-      "location": "Ramat Gan, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/e190d4bb-4ef0-4aaa-ab44-b55858a29d14",
-      "ats": "lever",
-      "posted_at": "2026-11-04T07:46:45.404000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-11-04T14:56:15.690358+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:rakuten:/job/Tokyo-Japan/------GSD-_1039097-163",
       "company": "Rakuten",
       "title": "Store Development , Construction, and Operations , Rakuten Mobile Shop Business - Shop Operation Department , Area Business Supervisory Department (GSD)",
@@ -172831,7 +172896,7 @@
       "location": "San Francisco, CA, US",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/San-Francisco-CA-US/IT-Support-Engineer---San-Francisco_JR1000108",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 20 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -173095,7 +173160,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Software-Engineer-5--Data-Insights-Platform--Global-Payment-Network-_R1005041-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "internship",
       "tags": [
         "bank",
@@ -181670,7 +181735,7 @@
       "location": "New York, NY",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -181704,7 +181769,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Integration-Engineer-4--Email---Proofpoint-_R1004847-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -184573,7 +184638,7 @@
       "location": "Hyderabad, IND",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Hyderabad-IND/Software-Engineer-III---Buyside-Services-Engineering_R33566",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -185644,7 +185709,7 @@
         "europe"
       ],
       "first_seen": "2026-11-01T10:40:11.717431+00:00",
-      "last_seen": "2026-12-05T03:12:10.226483+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
       "active": true
     },
     {
@@ -185751,7 +185816,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Assurance-Engineering-Platform-Developer-SMTS---LMTS_JR366292",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -187029,7 +187094,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1003297-2",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -188523,6 +188588,22 @@
       ],
       "first_seen": "2026-10-30T20:55:49.523469+00:00",
       "last_seen": "2026-12-06T01:57:26.818810+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:19291",
+      "company": "Synopsys",
+      "title": "ASIC Digital Verification Engineer",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Staff-Engineer-19291/19291?businessTitle=ASIC+Digital+Verification+Engineer",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-30T20:55:49.523469+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
       "active": true
     },
     {
@@ -191991,7 +192072,7 @@
       "location": "3 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Texas---Dallas/Systems-Engineer--Level-6-or-7-_JR366398",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -192007,7 +192088,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Texas---Dallas/Systems-Engineer--lLevel-6---7-_JR366389",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -195935,7 +196016,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Bank-Tech-_R1004741-2",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -195952,7 +196033,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1004665-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -197549,7 +197630,7 @@
       "location": "New York, NY",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1004419-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -200198,7 +200279,7 @@
       "location": "Ireland - Dublin",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Technical-Support-Engineer---German---English_JR365542",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -200966,7 +201047,7 @@
       "location": "2 Locations",
       "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/FR---France---Paris/Solution-Engineer---French-Market_R0018980",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -201318,7 +201399,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/AI-Engineer-4--Gen-AI-Platform-Services--Agentic-Systems-_R1004590-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -212399,7 +212480,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-4--Gen-AI-Platform-Services--Agentic-AI-_R1004477-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -212719,7 +212800,7 @@
       "location": "São Paulo, BRA",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/So-Paulo-BRA/Google-Workspace---Gemini-Enterprise-Engineer---Hybrid_R32893",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -216201,7 +216282,7 @@
       "location": "India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/AI-Foundry-BU-Deployed-Engineer_R33492",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -216217,7 +216298,7 @@
       "location": "India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Dev-Ops-Engineer--Web--Python--CI-CD--cloud-environments----Hybrid_R33425",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -223703,7 +223784,7 @@
       "location": "Washington - Seattle Campus",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-110595-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -224393,7 +224474,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Software-Engineering-SMTS_JR363437",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -227243,7 +227324,7 @@
         "europe"
       ],
       "first_seen": "2026-10-22T12:09:57.935290+00:00",
-      "last_seen": "2026-12-05T03:12:10.226483+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
       "active": true
     },
     {
@@ -229622,7 +229703,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1001783-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -230082,7 +230163,7 @@
       "location": "UK - London",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -230505,7 +230586,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Integration-Engineer-4_R1004224-1",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -232749,7 +232830,7 @@
       "location": "Ireland - Dublin",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Access---AI-Enablement-Engineer--MTS-_JR363681",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -232829,7 +232910,7 @@
       "location": "UK - London",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Mobile-Engineering-Intern---2027---London_R-110545-1",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -236136,7 +236217,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-Stack-Engineer-5_R1004161-2",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -236170,7 +236251,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004166-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -239352,7 +239433,7 @@
       "location": "Dalian JP",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/Dalian-JP/Intern---Japanese_JR10032276",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -239566,7 +239647,7 @@
       "location": "Belgium - Brussels",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Belgium---Brussels/Account-Solution-Engineer---Local-Government---Education_JR363206",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -242391,7 +242472,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-5---Global-Workforce-Services---AI-Automation_R1003984-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -243607,6 +243688,22 @@
       ],
       "first_seen": "2026-10-19T17:04:10.375074+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:19216",
+      "company": "Synopsys",
+      "title": "CFD Applications Engineer (m/f/d)",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Applications-Engineering-Sr-Engineer-19216/19216?businessTitle=CFD+Applications+Engineer+%28m%2Ff%2Fd%29",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-19T17:04:10.375074+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
       "active": true
     },
     {
@@ -245074,7 +245171,7 @@
       "location": "UK - London",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Data-Scientist-I--Competitive-Intelligence_R-110175-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -250286,7 +250383,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-12-05T17:16:30-05:00",
+      "posted_at": "2026-12-06T02:01:31-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -254772,6 +254869,22 @@
       "active": true
     },
     {
+      "uid": "avature:synopsys.avature.net:18744",
+      "company": "Synopsys",
+      "title": "ASIC DFT Engineer",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-DFT-Engineer-18744/18744?businessTitle=ASIC+DFT+Engineer",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-15T15:55:06.528520+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true
+    },
+    {
       "uid": "oraclecloud:edbz:25014491",
       "company": "Texas Instruments",
       "title": "Software Engineering Intern - Embedded Software",
@@ -255642,7 +255755,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Systems-Engineer---Workday-HCM_JR364388",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -256327,22 +256440,6 @@
       "title": "Software Development Engineer",
       "location": "Seattle, Washington, USA",
       "url": "https://www.amazon.jobs/en/jobs/10579435/software-development-engineer",
-      "ats": "amazon",
-      "posted_at": "2026-10-15",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-15T06:01:07.758351+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10579452",
-      "company": "Amazon",
-      "title": "Software Development Engineer II",
-      "location": "Toronto, Ontario, CAN",
-      "url": "https://www.amazon.jobs/en/jobs/10579452/software-development-engineer-ii",
       "ats": "amazon",
       "posted_at": "2026-10-15",
       "category": "full-time",
@@ -257687,7 +257784,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Bank-Tech-_R1003643",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -257890,7 +257987,7 @@
       "location": "UK - Remote",
       "url": "https://dataminr.wd12.myworkdayjobs.com/en-US/Dataminr/job/UK---Remote/Technical-Support-Engineer_JR2112",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "ai"
@@ -258336,7 +258433,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Offensive-Security-Engineer---Red-Team_JR332456",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -259737,7 +259834,7 @@
       "location": "Norway - Oslo",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Norway---Oslo/Forward-Deployed-Engineer---Norway_JR364074",
       "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
+      "posted_at": "Posted 7 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -263799,7 +263896,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/AI-Engineer-4--Gen-AI-Platform-Services-_R1003498-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -267060,7 +267157,7 @@
       "location": "3 Locations",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Austin-Domain-11---HomeAway/Applied-Science-Intern---PhD---2027---Austin--San-Jose--Seattle_R-110382-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -268372,7 +268469,7 @@
       "location": "Ireland - Dublin",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Forward-Deployed-Engineer-Dutch-German-speakers_JR363569",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -268404,7 +268501,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Systems-Engineer---Workday---Finance-ERP_JR363887",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -268712,22 +268809,6 @@
       "category": "internship",
       "tags": [
         "gaming"
-      ],
-      "first_seen": "2026-10-12T19:33:20.038416+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:expedia:/job/Austin-Domain-11---HomeAway/Machine-Learning-Scientist-III---VRBO-Pricing_R-105582-1",
-      "company": "Expedia",
-      "title": "Applied Scientist III - Vrbo Pricing",
-      "location": "Austin Domain 11 - HomeAway",
-      "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Austin-Domain-11---HomeAway/Machine-Learning-Scientist-III---VRBO-Pricing_R-105582-1",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
       ],
       "first_seen": "2026-10-12T19:33:20.038416+00:00",
       "last_seen": "2026-12-06T01:57:26.818810+00:00",
@@ -271828,7 +271909,7 @@
       "location": "Richmond, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -272881,7 +272962,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1003192-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -277064,7 +277145,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python-AWS-_R1003312",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -278898,7 +278979,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--GoLang--AWS-_R1003153",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -279788,7 +279869,7 @@
       "location": "Ireland - Dublin",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Commercial-Graduate-Rotation-Program---Commercial-Path---German-Speaking-Market_JR363355-2",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -279804,7 +279885,7 @@
       "location": "Ireland - Dublin",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Commercial-Graduate-Rotation-Program---Solution-Engineer-Path---German-Speaking-Markets_JR363351-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -279948,7 +280029,7 @@
       "location": "UK - London",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Software-Development-Engineer-III_R-104524-1",
       "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -280358,7 +280439,7 @@
       "location": "Hyderabad, IND",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/Hyderabad-IND/Software-Engineer-II--FullStack-NodeJS--VueJS-ReactJS----AI-Platform-Engineering_R33092",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -285598,7 +285679,7 @@
       "location": "1401-G-India: DLF Commercial Building 3, Phase V, Gurugram",
       "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Engineer---Application-Support-N-4A_JR10029431",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -286148,7 +286229,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001258-1",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 14 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -286165,7 +286246,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001257-2",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 14 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -286182,7 +286263,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001256-1",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 14 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -286199,7 +286280,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Sr-Manager-IC-_R1001484-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -286216,7 +286297,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001254",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 14 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -286301,7 +286382,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/AI-Engineer-5--Gen-AI-Platform-Services--Agentic-AI--Guardrails--Evaluation-_R1003168-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -286318,7 +286399,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-5--Gen-AI-Platform-Services--Agentic-Systems-_R1003178-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -286335,7 +286416,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/AI-Engineer-5--Gen-AI-Platform-Services--Agentic-AI-_R1003179-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -287213,7 +287294,7 @@
       "location": "Riverwoods, IL",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Security-Engineer-4_R1002814-1",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -290252,38 +290333,6 @@
       "active": true
     },
     {
-      "uid": "workday:expedia:/job/Austin-Domain-11---HomeAway/Machine-Learning-Scientist-III---Customer-Lifetime-Value_R-109542-1",
-      "company": "Expedia",
-      "title": "Applied Scientist III - Customer Lifetime Value",
-      "location": "Austin Domain 11 - HomeAway",
-      "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Austin-Domain-11---HomeAway/Machine-Learning-Scientist-III---Customer-Lifetime-Value_R-109542-1",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-06T06:39:00.272558+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:expedia:/job/Washington---Seattle-Campus/Machine-Learning-Scientist-II---Agentic-Experiences_R-109446",
-      "company": "Expedia",
-      "title": "Applied Scientist II - Agentic Experiences",
-      "location": "3 Locations",
-      "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Machine-Learning-Scientist-II---Agentic-Experiences_R-109446",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-06T06:39:00.272558+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:hpe:/job/Pune-Maharashtra-India/Data-Fabric-Cloud-Engineer_1215505-2",
       "company": "HPE",
       "title": "Data Fabric Cloud Engineer",
@@ -290802,7 +290851,7 @@
       "location": "New York, NY",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4_R1003027-2",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 14 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -292243,7 +292292,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-4_R1002798-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -292277,7 +292326,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1002960-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -293198,7 +293247,7 @@
       "location": "India - Hyderabad",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS_JR359744",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -316787,7 +316836,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Integration-Engineer-4_R1001082-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -316895,7 +316944,7 @@
       "location": "Richmond, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Java--AWS-_R1002590-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -316931,7 +316980,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--PySpark-_R1002589-2",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317003,7 +317052,7 @@
       "location": "New York, NY",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Data-Engineer-4---Payment-Networks_R1001573-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317039,7 +317088,7 @@
       "location": "New York, NY",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Data-Engineer-4---Nexus-Products_R1001571-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317057,7 +317106,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Agentic-Orchestration_R1002667",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317201,7 +317250,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Node--TypeScript--AWS-_R1002012-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317399,7 +317448,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1002484-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317417,7 +317466,7 @@
       "location": "3 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Agentic-Technology_R1002186-2",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317525,7 +317574,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4_R1002442-1",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317633,7 +317682,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-5_R1002405-1",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317651,7 +317700,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4_R1002403-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317669,7 +317718,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1002398-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317687,7 +317736,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1001959-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -317705,7 +317754,7 @@
       "location": "5 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1002391-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -318029,7 +318078,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001578-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -318101,7 +318150,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer---4_R1002202-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -318191,7 +318240,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1002193-1",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -318443,7 +318492,7 @@
       "location": "6 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--GO--API--AWS---Cloud-Operations-Resilience-Engineering-_R1002031",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -318551,7 +318600,7 @@
       "location": "6 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--GO--API--AWS---Cloud-Operations-Resilience-Engineering-_R1001893",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -318587,7 +318636,7 @@
       "location": "6 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-5--Java--Python--SRE--AWS--AI---Cloud-Operations-Resilience-Engineering-_R1001881-1",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319145,7 +319194,7 @@
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1001687-1",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319163,7 +319212,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full---Stack-Engineer-5--Remote---Eligible-_R1001763-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319181,7 +319230,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4---RiskTech_R1001603-1",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319199,7 +319248,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4---HR-Tech_R1001595-1",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319235,7 +319284,7 @@
       "location": "Chicago, IL",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-stack-Engineer-5--Go--TypeScript-and-Angular-_R1001271-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319253,7 +319302,7 @@
       "location": "Richmond, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319271,7 +319320,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001453-1",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319397,7 +319446,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--React--TypeScript--AWS-_R1001273-1",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 3 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319703,7 +319752,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Machine-Learning-Engineer-4_R1001564-1",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319721,7 +319770,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Data-Engineer-4_R1001533-2",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319847,7 +319896,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001444-1",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319865,7 +319914,7 @@
       "location": "Plano, TX",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy_R1001437",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -319973,7 +320022,7 @@
       "location": "McLean, VA",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Machine-Learning-Engineer-4_R1001312",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -320009,7 +320058,7 @@
       "location": "2 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Front-end-Engineer-4_R1001262-2",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -320135,7 +320184,7 @@
       "location": "Chicago, IL",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-Stack-Engineer-5_R1001167-1",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
@@ -357744,7 +357793,7 @@
       "location": "São Paulo, BRA",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/So-Paulo-BRA/Cloud-Engineer-III---Databricks--Snowflake--GCP-AWS--Hybrid-_R32248-1",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -357761,7 +357810,7 @@
       "location": "India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Software-Engineer-III---Python-with-AI-ML_R33066",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -357795,7 +357844,7 @@
       "location": "2 Locations",
       "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Compute-Platform-Ops-Engineer_R32233",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
@@ -361160,7 +361209,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
       "active": true,
       "backfill": true
     },
@@ -398611,7 +398660,7 @@
       "uid": "rippling:opendoor:39324638-e89a-4747-821c-935aa2baba26",
       "company": "Opendoor",
       "title": "Machine Learning Engineer",
-      "location": "Seattle, WA",
+      "location": "Miami, FL",
       "url": "https://ats.rippling.com/opendoor/jobs/39324638-e89a-4747-821c-935aa2baba26",
       "ats": "rippling",
       "posted_at": null,
@@ -417426,23 +417475,6 @@
       "backfill": true
     },
     {
-      "uid": "amazon:10541335",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Tax Services",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10541335/software-development-engineer-ii-tax-services",
-      "ats": "amazon",
-      "posted_at": "2026-09-15",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "amazon:10534007",
       "company": "Amazon",
       "title": "Software Engineer - Linux kernel, EFA",
@@ -423763,6 +423795,23 @@
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
       "last_seen": "2026-12-06T01:57:26.818810+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "amazon:10438694",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AWS IAM Identity Center",
+      "location": "Vancouver, British Columbia, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10438694/software-development-engineer-aws-iam-identity-center",
+      "ats": "amazon",
+      "posted_at": "2026-06-03",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
       "active": true,
       "backfill": true
     },
@@ -435537,7 +435586,7 @@
       "location": "UK - London",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Data-Scientist-II--HEP-Analytics_R-109496-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -435554,7 +435603,7 @@
       "location": "Czech Republic - Prague",
       "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Czech-Republic---Prague/Network-Engineer-II_R-105183",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -452123,6 +452172,40 @@
       "backfill": true
     },
     {
+      "uid": "avature:synopsys.avature.net:18384",
+      "company": "Synopsys",
+      "title": "ASIC Digital Design Engineer HPC IP - 18384",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Sr-Staff-Engineer-18384/18384?businessTitle=ASIC+Digital+Design+Engineer+HPC+IP++-+18384",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:18382",
+      "company": "Synopsys",
+      "title": "ASIC Digital Design Engineer (HPC IP) - 18382",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Staff-Engineer-18382/18382?businessTitle=ASIC+Digital+Design+Engineer+%28HPC+IP%29+-+18382",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-12-06T09:48:51.460056+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
       "uid": "avature:synopsys.avature.net:18798",
       "company": "Synopsys",
       "title": "Mission Systems Engineer",
@@ -453201,23 +453284,6 @@
       "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017998",
       "ats": "oraclecloud",
       "posted_at": "2026-09-16",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "oraclecloud:edbz:25011266",
-      "company": "Texas Instruments",
-      "title": "Applications Engineer | Audio",
-      "location": "Dallas, TX, United States",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25011266",
-      "ats": "oraclecloud",
-      "posted_at": "2026-09-15",
       "category": "full-time",
       "tags": [
         "swe"
@@ -479108,7 +479174,7 @@
       "location": "NYC, NY, US",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/NYC-NY-US/Software-Engineer---Fern_JR1000037",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -479125,7 +479191,7 @@
       "location": "San Francisco, CA, US",
       "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/San-Francisco-CA-US/Software-Engineer_JR1000035",
       "ats": "workday",
-      "posted_at": "Posted 26 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -490202,23 +490268,6 @@
       "backfill": true
     },
     {
-      "uid": "lever:mobileye:422fa926-abc4-4da0-ba57-57ad102f2754",
-      "company": "Mobileye",
-      "title": "Experienced Formal Verification  Engineer",
-      "location": "Haifa, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/422fa926-abc4-4da0-ba57-57ad102f2754",
-      "ats": "lever",
-      "posted_at": "2024-03-25T09:47:24.078000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "lever:mobileye:49084f32-4a0d-4641-a034-c22310218bb1",
       "company": "Mobileye",
       "title": "Experienced Physical Design Engineer",
@@ -495127,7 +495176,7 @@
       "location": "California - San Francisco",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Business-Development-Associate--Early-Career-_JR340479-1",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "new-grad",
       "tags": [
         "swe"
@@ -495324,7 +495373,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Argentina---Buenos-Aires/Deployment-Strategist--Strategic-Builder----Colombia_JR350190-1",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -495580,7 +495629,7 @@
       "location": "France - Paris",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Director-of-Product-Strategy---Office-of-the-CEO_JR360050-1",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -495596,7 +495645,7 @@
       "location": "United Kingdom - London",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Product-Strategy---Office-of-the-CEO_JR360049",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -496404,7 +496453,7 @@
       "location": "Japan - Tokyo",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Japan---Tokyo/Associate-Market-Researcher--_JR360172",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -496906,7 +496955,7 @@
       "location": "Colombia - Bogota",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Colombia---Bogota/LATAM-Internship-Program---Scale-Program-LATAM-Intern--Colombia-_JR361231-1",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
@@ -499077,7 +499126,7 @@
       "location": "3 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Value-Acceleration-Engineer-LMTS_JR360491",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 20 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -510515,7 +510564,7 @@
       "location": "United Kingdom - London",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Distinguished-Technical-Architect--Data---AI_JR350331",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -516388,7 +516437,7 @@
       "location": "Finland - Espoo",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Finland---Espoo/Forward-Deployed-Engineer_JR349189",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -517076,7 +517125,7 @@
       "location": "Denmark - Copenhagen",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Denmark---Copenhagen/Forward-Deployed-Engineer---Denmark_JR349984",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -519164,7 +519213,7 @@
       "location": "Netherlands - Amsterdam",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Deployment-Strategist---Public-Sector--Nonprofit---Education_JR354494",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -519180,7 +519229,7 @@
       "location": "Netherlands - Amsterdam",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR354488",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -520641,7 +520690,7 @@
       "location": "Illinois - Chicago",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Business-Development-Associate_JR347430-1",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "new-grad",
       "tags": [
         "swe"
@@ -520657,7 +520706,7 @@
       "location": "France - Paris",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Deployment-Strategist_JR353446",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -521617,7 +521666,7 @@
       "location": "United Kingdom - London",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Deployment-Strategist---Public-Sector--Nonprofit---Education_JR348859",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -522005,7 +522054,7 @@
       "location": "Switzerland - Zurich",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Switzerland---Zurich/Forward-Deployed-Engineer_JR350790",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -525139,7 +525188,7 @@
       "location": "Mexico - Mexico City",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Mexico---Mexico-City/Deployment-Strategist--Strategic-Builder-_JR350183",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -525354,7 +525403,7 @@
       "location": "2 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Spain---Barcelona/Forward-Deployed-Engineer_JR350067",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -526577,7 +526626,7 @@
       "location": "5 Locations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Germany---Munich/Forward-Deployed-Engineer--Technical-Builder-_JR349383",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -528471,22 +528520,6 @@
         "swe"
       ],
       "first_seen": "2026-06-16T07:16:30.476754+00:00",
-      "last_seen": "2026-12-06T01:57:26.818810+00:00",
-      "active": true
-    },
-    {
-      "uid": "greenhouse:agoda:7552542",
-      "company": "Agoda",
-      "title": "Security Engineer (Bangkok Based, Relocation Support)",
-      "location": "Bangkok, Thailand ",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/7552542",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-03T04:14:18-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-06-16T00:52:30.972227+00:00",
       "last_seen": "2026-12-06T01:57:26.818810+00:00",
       "active": true
     },
@@ -552894,7 +552927,7 @@
       "location": "Korea, Republic of - Seoul",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Korea-Republic-of---Seoul/Solution-Engineer---EBU--Korea-_JR314531",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
