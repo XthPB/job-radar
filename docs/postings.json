@@ -1,7 +1,126 @@
 {
-  "generated_at": "2026-12-19T11:12:07.797842+00:00",
-  "count": 32522,
+  "generated_at": "2026-12-19T15:57:46.167824+00:00",
+  "count": 32521,
   "postings": [
+    {
+      "uid": "eightfold:mlp:755959686227",
+      "company": "Millennium",
+      "title": "Quant Developer - Non-Linear Equity",
+      "location": "New York, New York, United States of America",
+      "url": "https://mlp.eightfold.ai/careers/job/755959686227",
+      "ats": "eightfold",
+      "posted_at": 1794182400,
+      "category": "full-time",
+      "tags": [
+        "quant"
+      ],
+      "first_seen": "2026-12-19T15:57:46.167824+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:gunvor:/job/Shanghai/Trade-Support-Intern_JR102906-1",
+      "company": "Gunvor",
+      "title": "Trade Support Intern",
+      "location": "Shanghai",
+      "url": "https://gunvor.wd3.myworkdayjobs.com/en-US/Gunvor_Careers/job/Shanghai/Trade-Support-Intern_JR102906-1",
+      "ats": "workday",
+      "posted_at": "Posted Yesterday",
+      "category": "internship",
+      "tags": [
+        "commodities",
+        "europe"
+      ],
+      "first_seen": "2026-12-19T15:57:46.167824+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:equinor:/job/Stavanger-Norway/Opportunities-within-SURF--Subsea-Production-Systems--Subsea-Control-Systems--Umbilicals--Risers--Pipelines-and-Pipeline-Commissioning_JR108458",
+      "company": "Equinor",
+      "title": "Opportunities within SURF: Subsea Production Systems, Subsea Control Systems, Umbilicals, Risers, Pipelines and Pipeline Commissioning",
+      "location": "6 Locations",
+      "url": "https://equinor.wd3.myworkdayjobs.com/en-US/EQNR/job/Stavanger-Norway/Opportunities-within-SURF--Subsea-Production-Systems--Subsea-Control-Systems--Umbilicals--Risers--Pipelines-and-Pipeline-Commissioning_JR108458",
+      "ats": "workday",
+      "posted_at": "Posted Yesterday",
+      "category": "full-time",
+      "tags": [
+        "commodities",
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-12-19T15:57:46.167824+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:fnz:/job/Pune-Job-Posting-Location---India/AI-Security---Data-Specialist_REQ-17658",
+      "company": "FNZ",
+      "title": "AI Security & Data Specialist",
+      "location": "Pune Job Posting Location - India",
+      "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Pune-Job-Posting-Location---India/AI-Security---Data-Specialist_REQ-17658",
+      "ats": "workday",
+      "posted_at": "Posted 9 Days Ago",
+      "category": "full-time",
+      "tags": [
+        "fintech",
+        "uk"
+      ],
+      "first_seen": "2026-12-19T15:57:46.167824+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:fnz:/job/Johannesburg---South-Africa/Specialist-Cloud-Engineer_REQ-17682",
+      "company": "FNZ",
+      "title": "Specialist Cloud Engineer",
+      "location": "Johannesburg - South Africa",
+      "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Johannesburg---South-Africa/Specialist-Cloud-Engineer_REQ-17682",
+      "ats": "workday",
+      "posted_at": "Posted 11 Days Ago",
+      "category": "full-time",
+      "tags": [
+        "fintech",
+        "uk"
+      ],
+      "first_seen": "2026-12-19T15:57:46.167824+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:fnz:/job/Tunis---Tunisia/Software-Developer_REQ-17815",
+      "company": "FNZ",
+      "title": "Software Developer",
+      "location": "Tunis - Tunisia",
+      "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Tunis---Tunisia/Software-Developer_REQ-17815",
+      "ats": "workday",
+      "posted_at": "Posted 16 Days Ago",
+      "category": "full-time",
+      "tags": [
+        "fintech",
+        "uk"
+      ],
+      "first_seen": "2026-12-19T15:57:46.167824+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:fnz:/job/Pune-Job-Posting-Location---India/Workplace-Technology-Infrastructure-Engineer_REQ-17694",
+      "company": "FNZ",
+      "title": "Workplace Technology Infrastructure Engineer",
+      "location": "2 Locations",
+      "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Pune-Job-Posting-Location---India/Workplace-Technology-Infrastructure-Engineer_REQ-17694",
+      "ats": "workday",
+      "posted_at": "Posted 17 Days Ago",
+      "category": "full-time",
+      "tags": [
+        "fintech",
+        "uk"
+      ],
+      "first_seen": "2026-12-19T15:57:46.167824+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
+      "active": true
+    },
     {
       "uid": "greenhouse:quberesearchandtechnologies:8990584002",
       "company": "Qube Research & Technologies",
@@ -17976,54 +18095,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:eeho:354142",
-      "company": "Oracle",
-      "title": "Software Developer 3",
-      "location": "Austin, TX, United States",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354142",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-16",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-16T17:39:49.964435+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:eeho:354146",
-      "company": "Oracle",
-      "title": "Software Developer 3",
-      "location": "Austin, TX, United States",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354146",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-16",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-16T17:39:49.964435+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:eeho:354147",
-      "company": "Oracle",
-      "title": "Software Developer 3",
-      "location": "Austin, TX, United States",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354147",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-16",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-16T17:39:49.964435+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:edbz:25020662",
       "company": "Texas Instruments",
       "title": "Experienced Mold Process Engineer",
@@ -22817,14 +22888,14 @@
       "location": "Tallinn",
       "url": "https://gunvor.wd3.myworkdayjobs.com/en-US/Gunvor_Careers/job/Tallinn/AI-Engineer_JR102901-1",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-15T13:32:41.891197+00:00",
-      "last_seen": "2026-12-15T13:32:41.891197+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -29627,14 +29698,14 @@
       "location": "Houston, Texas",
       "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Houston-Texas/Real-Time-Trader--West_JR1001568",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "uk"
       ],
       "first_seen": "2026-12-13T10:41:24.788821+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -29974,40 +30045,6 @@
         "bank",
         "quant",
         "swe"
-      ],
-      "first_seen": "2026-12-12T07:56:28.524614+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:egug:26017602",
-      "company": "American Express",
-      "title": "Site Reliability Engineer III",
-      "location": "Phoenix, AZ, United States",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017602",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-11",
-      "category": "full-time",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-12-12T07:56:28.524614+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:egug:26017603",
-      "company": "American Express",
-      "title": "Site Reliability Engineer III",
-      "location": "Phoenix, AZ, United States",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017603",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-11",
-      "category": "full-time",
-      "tags": [
-        "fintech",
-        "bank"
       ],
       "first_seen": "2026-12-12T07:56:28.524614+00:00",
       "last_seen": "2026-12-19T00:44:55.958309+00:00",
@@ -37414,14 +37451,14 @@
       "location": "London",
       "url": "https://gunvor.wd3.myworkdayjobs.com/en-US/Gunvor_Careers/job/London/Quantitative-Analyst---Portfolio-Optimization_JR102886-1",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-10T07:44:30.647390+00:00",
-      "last_seen": "2026-12-15T13:32:41.891197+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -39485,22 +39522,6 @@
       "active": true
     },
     {
-      "uid": "workday:athene:/job/New-York-New-York/Full-Stack-Software-Engineer--Private-Credit-Allocations_R255384",
-      "company": "Apollo Global Management",
-      "title": "Full Stack Engineer, Private Credit Allocations",
-      "location": "New York, New York",
-      "url": "https://athene.wd5.myworkdayjobs.com/en-US/Apollo_Careers/job/New-York-New-York/Full-Stack-Software-Engineer--Private-Credit-Allocations_R255384",
-      "ats": "workday",
-      "posted_at": null,
-      "category": "full-time",
-      "tags": [
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-12-09T18:08:15.175872+00:00",
-      "last_seen": "2026-12-17T16:59:28.438118+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:blueowl:/job/NY---375---18/Real-Assets--Digital-Infrastructure--Associate-_R-102502",
       "company": "Blue Owl",
       "title": "Real Assets, Digital Infrastructure (Associate)",
@@ -39909,7 +39930,7 @@
       "location": "Port of Tyne, Great Britain",
       "url": "https://equinor.wd3.myworkdayjobs.com/en-US/EQNR/job/Port-of-Tyne-Great-Britain/Control-Room-Operator---Control-Engineer_JR108411",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
@@ -39917,7 +39938,7 @@
         "europe"
       ],
       "first_seen": "2026-12-09T18:08:15.175872+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -74365,14 +74386,14 @@
       "location": "Gurugram Job Posting Location - India",
       "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Gurugram-Job-Posting-Location---India/Automation-Engineer-Specialist_REQ-17673",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-11-30T15:53:25.271802+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -80907,14 +80928,14 @@
       "location": "Paris",
       "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Paris/Battery-Optimisation-Analysis-Intern_JR1001548",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "uk"
       ],
       "first_seen": "2026-11-27T11:48:14.373605+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -80924,14 +80945,14 @@
       "location": "Paris",
       "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Paris/Intraday-Trading-Intern--AI-Integration_JR1001547",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "uk"
       ],
       "first_seen": "2026-11-27T11:48:14.373605+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -80941,14 +80962,14 @@
       "location": "Paris",
       "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Paris/Intraday-Trading-Intern--European-Power-Market-Research_JR1001546",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "uk"
       ],
       "first_seen": "2026-11-27T11:48:14.373605+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -80958,14 +80979,14 @@
       "location": "Paris",
       "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Paris/Short-Term-Analyst-Intern_JR1001545",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "uk"
       ],
       "first_seen": "2026-11-27T11:48:14.373605+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -80975,14 +80996,14 @@
       "location": "Paris",
       "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Long-Term-Power-_JR1001555",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "uk"
       ],
       "first_seen": "2026-11-27T11:48:14.373605+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -80992,14 +81013,14 @@
       "location": "Paris",
       "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Short-Term-Power-Markets-_JR1001554",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "uk"
       ],
       "first_seen": "2026-11-27T11:48:14.373605+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -90329,14 +90350,14 @@
       "location": "Pune Job Posting Location - India",
       "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Pune-Job-Posting-Location---India/AppSec-and-AI-Pen-Tester_REQ-17653",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-11-25T19:28:33.876852+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -96437,14 +96458,14 @@
       "location": "2 Locations",
       "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Edinburgh---United-Kingdom/AI-Security-Engineer---Identity_REQ-17659",
       "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-11-25T00:55:44.411609+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -133537,7 +133558,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-11-18T11:59:17.977791+00:00",
-      "last_seen": "2026-12-17T16:59:28.438118+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -146387,14 +146408,14 @@
       "location": "London",
       "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/London/Junior-Power-Trader_JR1001544-1",
       "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "uk"
       ],
       "first_seen": "2026-11-16T22:23:10.286740+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -148957,22 +148978,6 @@
       "title": "DCS Applications Engineer",
       "location": "Varkaus, Finland (+7)",
       "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161552",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-16",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-16T22:23:10.286740+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:ibqbjb:162221",
-      "company": "Honeywell",
-      "title": "Advanced ELV Systems Engineer",
-      "location": "Cairo, Egypt",
-      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162221",
       "ats": "oraclecloud",
       "posted_at": "2026-11-16",
       "category": "full-time",
@@ -159294,7 +159299,7 @@
         "uk"
       ],
       "first_seen": "2026-11-12T20:11:27.039892+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -162247,7 +162252,7 @@
         "uk"
       ],
       "first_seen": "2026-11-12T12:03:50.807180+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -172875,7 +172880,7 @@
         "uk"
       ],
       "first_seen": "2026-11-10T15:54:47.212766+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -172892,7 +172897,7 @@
         "uk"
       ],
       "first_seen": "2026-11-10T15:54:47.212766+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -178619,7 +178624,7 @@
         "uk"
       ],
       "first_seen": "2026-11-09T17:01:03.323661+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -217158,7 +217163,7 @@
         "uk"
       ],
       "first_seen": "2026-10-30T16:04:51.221953+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -292519,7 +292524,7 @@
         "uk"
       ],
       "first_seen": "2026-10-09T13:59:10.439241+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true
     },
     {
@@ -304831,23 +304836,6 @@
       "category": "full-time",
       "tags": [
         "fintech"
-      ],
-      "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:fnz:/job/Gurugram-Job-Posting-Location---India/Analyst-Developer_REQ-14036",
-      "company": "FNZ",
-      "title": "Analyst Developer",
-      "location": "Gurugram Job Posting Location - India",
-      "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Gurugram-Job-Posting-Location---India/Analyst-Developer_REQ-14036",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech",
-        "uk"
       ],
       "first_seen": "2026-10-06T13:44:59.696249+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
@@ -343327,7 +343315,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-15T13:32:41.891197+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -343338,14 +343326,14 @@
       "location": "Singapore",
       "url": "https://gunvor.wd3.myworkdayjobs.com/en-US/Gunvor_Careers/job/Singapore/Tax-Intern_JR102796",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted 4 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-15T13:32:41.891197+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -343363,7 +343351,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-15T13:32:41.891197+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -343374,14 +343362,14 @@
       "location": "Houston",
       "url": "https://gunvor.wd3.myworkdayjobs.com/en-US/Gunvor_Careers/job/Houston/EPA-Trading-Compliance-Analyst_JR102767-1",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-15T13:32:41.891197+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -343399,7 +343387,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-15T13:32:41.891197+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -343417,7 +343405,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -343435,7 +343423,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -343453,7 +343441,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -343471,7 +343459,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -370776,7 +370764,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -370794,7 +370782,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -370812,7 +370800,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -370830,7 +370818,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -370848,7 +370836,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
@@ -434349,7 +434337,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T11:44:07.007553+00:00",
+      "last_seen": "2026-12-19T15:57:46.167824+00:00",
       "active": true,
       "backfill": true
     },
