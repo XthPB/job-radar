@@ -135170,7 +135170,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-19T11:12:07.797842+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "oraclecloud:jpmc:210786037": {
@@ -274305,7 +274305,7 @@
     "location": "Paris, France",
     "url": "https://job-boards.greenhouse.io/mirakl/jobs/5490504004",
     "ats": "greenhouse",
-    "posted_at": "2026-12-11T08:26:49-05:00",
+    "posted_at": "2026-12-19T12:35:52-05:00",
     "category": "internship",
     "tags": [
       "swe",
@@ -338192,7 +338192,7 @@
       "swe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-11T00:49:17.224494+00:00",
+    "last_seen": "2026-12-19T19:29:06.219191+00:00",
     "active": true,
     "backfill": true
   },
@@ -485065,7 +485065,7 @@
     ],
     "first_seen": "2026-10-06T19:12:11.269095+00:00",
     "last_seen": "2026-12-12T23:34:17.689625+00:00",
-    "active": true
+    "active": false
   },
   "workday:zillow:/job/Mexico-City/Backend-Software-Development-Engineer---Mexico_P751468-1": {
     "uid": "workday:zillow:/job/Mexico-City/Backend-Software-Development-Engineer---Mexico_P751468-1",
@@ -604194,22 +604194,6 @@
     "last_seen": "2026-10-21T00:43:47.122385+00:00",
     "active": false
   },
-  "oraclecloud:jpmc:210788994": {
-    "uid": "oraclecloud:jpmc:210788994",
-    "company": "J.P. Morgan",
-    "title": "Back-end Java Software Engineer III",
-    "location": "Plano, TX, United States",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788994",
-    "ats": "oraclecloud",
-    "posted_at": "2026-10-20",
-    "category": "full-time",
-    "tags": [
-      "bank"
-    ],
-    "first_seen": "2026-10-20T19:25:43.675630+00:00",
-    "last_seen": "2026-10-20T19:25:43.675630+00:00",
-    "active": false
-  },
   "oraclecloud:jpmc:210795363": {
     "uid": "oraclecloud:jpmc:210795363",
     "company": "J.P. Morgan",
@@ -606925,22 +606909,6 @@
     ],
     "first_seen": "2026-10-20T19:25:43.675630+00:00",
     "last_seen": "2026-10-29T00:30:37.880603+00:00",
-    "active": false
-  },
-  "greenhouse:waymo:8286842": {
-    "uid": "greenhouse:waymo:8286842",
-    "company": "Waymo",
-    "title": "Product Data Scientist - Marketplace Logistics",
-    "location": "Mountain View, CA, USA, San Francisco, CA, USA",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8286842",
-    "ats": "greenhouse",
-    "posted_at": "2026-10-20T11:34:31-04:00",
-    "category": "full-time",
-    "tags": [
-      "ai"
-    ],
-    "first_seen": "2026-10-20T19:25:43.675630+00:00",
-    "last_seen": "2026-10-20T19:25:43.675630+00:00",
     "active": false
   },
   "workday:cloudera:/job/US-Washington-Remote/Applied-AI-Specialist_261005-2": {
@@ -644012,7 +643980,7 @@
       "swe"
     ],
     "first_seen": "2026-10-23T12:56:14.245097+00:00",
-    "last_seen": "2026-12-18T17:02:34.901109+00:00",
+    "last_seen": "2026-12-19T19:29:06.219191+00:00",
     "active": true
   },
   "workday:cloudera:/job/Singapore--Singapore/Solutions-Engineer_261362-1": {
@@ -663764,13 +663732,13 @@
     "location": "United States of America",
     "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Vertical-Strategist--Retail-QSR_JR0027625",
     "ats": "workday",
-    "posted_at": "Posted 19 Days Ago",
+    "posted_at": "Posted 26 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-10-26T19:38:18.187802+00:00",
-    "last_seen": "2026-12-12T23:34:17.689625+00:00",
+    "last_seen": "2026-12-19T19:29:06.219191+00:00",
     "active": true
   },
   "workday:zillow:/job/Seattle-WA-2nd-Ave/HR-Undergraduate-Intern---People-Org_P751612-1": {
@@ -779903,7 +779871,7 @@
     ],
     "first_seen": "2026-11-06T17:35:13.889281+00:00",
     "last_seen": "2026-12-19T11:12:07.797842+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210805766": {
     "uid": "oraclecloud:jpmc:210805766",
@@ -829000,14 +828968,14 @@
     "location": "Hyderabad, Telangana, India",
     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806703",
     "ats": "oraclecloud",
-    "posted_at": "2026-12-06",
+    "posted_at": "2026-12-19",
     "category": "full-time",
     "tags": [
       "bank"
     ],
     "first_seen": "2026-11-12T20:11:27.039892+00:00",
-    "last_seen": "2026-12-08T07:46:28.067843+00:00",
-    "active": false
+    "last_seen": "2026-12-19T19:29:06.219191+00:00",
+    "active": true
   },
   "oraclecloud:jpmc:210808221": {
     "uid": "oraclecloud:jpmc:210808221",
@@ -907304,14 +907272,14 @@
     "location": "Edinburgh",
     "url": "https://abrdn.wd3.myworkdayjobs.com/en-US/abrdn/job/Edinburgh/Engineer--Power-Platform-_R0074310",
     "ats": "workday",
-    "posted_at": "Posted Today",
+    "posted_at": "Posted 3 Days Ago",
     "category": "full-time",
     "tags": [
       "asset-mgmt",
       "uk"
     ],
     "first_seen": "2026-11-20T23:12:23.491718+00:00",
-    "last_seen": "2026-12-16T17:39:49.964435+00:00",
+    "last_seen": "2026-12-19T19:29:06.219191+00:00",
     "active": true
   },
   "workday:cppib:/job/Sao-Paulo/Associate--Infrastructure---Sustainable-Energies_JR00932": {
@@ -909982,7 +909950,7 @@
     ],
     "first_seen": "2026-11-20T23:12:23.491718+00:00",
     "last_seen": "2026-12-19T00:44:55.958309+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:eeho:350426": {
     "uid": "oraclecloud:eeho:350426",
@@ -938569,7 +938537,7 @@
     ],
     "first_seen": "2026-11-25T09:23:33.575773+00:00",
     "last_seen": "2026-12-11T00:49:17.224494+00:00",
-    "active": true
+    "active": false
   },
   "workday:cadence:/job/OUJDA-01/Internship--Integration-of-License-Management-and-Associated-Metrics-into-Securyzr-Server_R57178": {
     "uid": "workday:cadence:/job/OUJDA-01/Internship--Integration-of-License-Management-and-Associated-Metrics-into-Securyzr-Server_R57178",
@@ -957197,14 +957165,14 @@
     "location": "Edinburgh",
     "url": "https://abrdn.wd3.myworkdayjobs.com/en-US/abrdn/job/Edinburgh/Fund-Controller--Economic-Infrastructure_R0074235",
     "ats": "workday",
-    "posted_at": "Posted Yesterday",
+    "posted_at": "Posted 4 Days Ago",
     "category": "full-time",
     "tags": [
       "asset-mgmt",
       "uk"
     ],
     "first_seen": "2026-11-27T20:26:28.758567+00:00",
-    "last_seen": "2026-12-16T17:39:49.964435+00:00",
+    "last_seen": "2026-12-19T19:29:06.219191+00:00",
     "active": true
   },
   "beesite:api-deutschebank.beesite.de:72738": {
@@ -995555,13 +995523,13 @@
     "location": "Singapore-Remote",
     "url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Singapore-Remote/Platform-Engineer-I_261550",
     "ats": "workday",
-    "posted_at": "Posted 14 Days Ago",
+    "posted_at": "Posted 15 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-12-05T03:12:10.226483+00:00",
-    "last_seen": "2026-12-18T17:02:34.901109+00:00",
+    "last_seen": "2026-12-19T19:29:06.219191+00:00",
     "active": true
   },
   "workday:wellington:/job/Boston-MA-United-States/Quantitative-Research-Analyst_R95162-1": {
@@ -995595,7 +995563,7 @@
     ],
     "first_seen": "2026-12-05T12:19:18.453294+00:00",
     "last_seen": "2026-12-16T17:39:49.964435+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:egug:26016946": {
     "uid": "oraclecloud:egug:26016946",
@@ -1002402,7 +1002370,7 @@
     ],
     "first_seen": "2026-12-08T07:46:28.067843+00:00",
     "last_seen": "2026-12-19T00:44:55.958309+00:00",
-    "active": true
+    "active": false
   },
   "workday:capitalone:/job/New-York-NY/AI-Engineer-4--AI-Foundations--Agentic-Systems-and-Personalization-_R1007157": {
     "uid": "workday:capitalone:/job/New-York-NY/AI-Engineer-4--AI-Foundations--Agentic-Systems-and-Personalization-_R1007157",
@@ -1015915,13 +1015883,13 @@
     "location": "Singapore > Singapore",
     "url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Singapore--Singapore/Forward-Deployed-AI-Engineer_261079",
     "ats": "workday",
-    "posted_at": "Posted 10 Days Ago",
+    "posted_at": "Posted 11 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-12-10T07:44:30.647390+00:00",
-    "last_seen": "2026-12-18T17:02:34.901109+00:00",
+    "last_seen": "2026-12-19T19:29:06.219191+00:00",
     "active": true
   },
   "oraclecloud:edel:23081": {
@@ -1023860,14 +1023828,14 @@
     "location": "Chennai Perungudi",
     "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers/job/Chennai-Perungudi/ServiceNow-Developer_JR2583-1",
     "ats": "workday",
-    "posted_at": "Posted 6 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-12-12T07:56:28.524614+00:00",
-    "last_seen": "2026-12-17T10:40:35.316123+00:00",
+    "last_seen": "2026-12-19T19:29:06.219191+00:00",
     "active": true
   },
   "greenhouse:scalapaysrl:5076448101": {
@@ -1027320,14 +1027288,14 @@
     "location": "Edinburgh",
     "url": "https://bailliegifford.wd3.myworkdayjobs.com/en-US/BaillieGiffordCareers/job/Edinburgh/Data-Analytics-Engineer---Data-Analytics---Enablement_R0004687",
     "ats": "workday",
-    "posted_at": "Posted 7 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "asset-mgmt",
       "uk"
     ],
     "first_seen": "2026-12-14T17:45:02.014274+00:00",
-    "last_seen": "2026-12-18T21:14:37.100750+00:00",
+    "last_seen": "2026-12-19T19:29:06.219191+00:00",
     "active": true
   },
   "gsgraphql:190965_GS_MID_CAREER": {
@@ -1035986,7 +1035954,7 @@
     ],
     "first_seen": "2026-12-16T06:50:10.251421+00:00",
     "last_seen": "2026-12-19T11:12:07.797842+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210813199": {
     "uid": "oraclecloud:jpmc:210813199",
@@ -1036002,7 +1035970,7 @@
     ],
     "first_seen": "2026-12-16T06:50:10.251421+00:00",
     "last_seen": "2026-12-19T11:12:07.797842+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210814716": {
     "uid": "oraclecloud:jpmc:210814716",
@@ -1036050,7 +1036018,7 @@
     ],
     "first_seen": "2026-12-16T06:50:10.251421+00:00",
     "last_seen": "2026-12-19T11:12:07.797842+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210817215": {
     "uid": "oraclecloud:jpmc:210817215",
@@ -1040321,7 +1040289,7 @@
     ],
     "first_seen": "2026-12-16T17:39:49.964435+00:00",
     "last_seen": "2026-12-19T11:12:07.797842+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210817924": {
     "uid": "oraclecloud:jpmc:210817924",
@@ -1058478,7 +1058446,7 @@
     ],
     "first_seen": "2026-12-19T11:12:07.797842+00:00",
     "last_seen": "2026-12-19T11:12:07.797842+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210811110": {
     "uid": "oraclecloud:jpmc:210811110",
@@ -1058494,7 +1058462,7 @@
     ],
     "first_seen": "2026-12-19T11:12:07.797842+00:00",
     "last_seen": "2026-12-19T11:12:07.797842+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210811130": {
     "uid": "oraclecloud:jpmc:210811130",
