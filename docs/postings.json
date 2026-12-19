@@ -1,7 +1,329 @@
 {
-  "generated_at": "2026-12-19T00:44:55.958309+00:00",
-  "count": 32505,
+  "generated_at": "2026-12-19T05:49:00.930981+00:00",
+  "count": 32515,
   "postings": [
+    {
+      "uid": "smartrecruiters:cdprojektred:744000167992399",
+      "company": "CD Projekt Red",
+      "title": "Build Engineer, DevOps",
+      "location": "Warsaw, Masovian Voivodeship, pl",
+      "url": "https://jobs.smartrecruiters.com/cdprojektred/744000167992399",
+      "ats": "smartrecruiters",
+      "posted_at": "2026-12-19T02:32:37.415Z",
+      "category": "full-time",
+      "tags": [
+        "gaming",
+        "europe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "smartrecruiters:cdprojektred:744000167992199",
+      "company": "CD Projekt Red",
+      "title": "Expert Gameplay Programmer - AI",
+      "location": "Vancouver, ca",
+      "url": "https://jobs.smartrecruiters.com/cdprojektred/744000167992199",
+      "ats": "smartrecruiters",
+      "posted_at": "2026-12-19T02:22:53.434Z",
+      "category": "full-time",
+      "tags": [
+        "gaming",
+        "europe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "greenhouse:tailscale:4766093005",
+      "company": "Tailscale",
+      "title": "Curriculum Developer",
+      "location": "Remote (Canada)",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766093005",
+      "ats": "greenhouse",
+      "posted_at": "2026-12-18T20:04:06-05:00",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "greenhouse:tailscale:4766096005",
+      "company": "Tailscale",
+      "title": "Curriculum Developer",
+      "location": "Remote (United States)",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766096005",
+      "ats": "greenhouse",
+      "posted_at": "2026-12-18T20:04:08-05:00",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10633909",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
+      "location": "Seattle, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10633910",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
+      "location": "Seattle, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10633910/software-development-engineer-amazonapi-infrastructure",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10633948",
+      "company": "Amazon",
+      "title": "Forward Deployed Engineer, AWS Forward Deployed Engineering, National Government",
+      "location": "Arlington, Virginia, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10633948/forward-deployed-engineer-aws-forward-deployed-engineering-national-government",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10633947",
+      "company": "Amazon",
+      "title": "Forward Deployed Engineer, AWS Forward Deployed Engineering, National Government",
+      "location": "Arlington, Virginia, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10633947/forward-deployed-engineer-aws-forward-deployed-engineering-national-government",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10633912",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
+      "location": "Seattle, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10633912/software-development-engineer-amazonapi-infrastructure",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10633914",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AmazonAPI",
+      "location": "Seattle, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10633915",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AmazonAPI",
+      "location": "Seattle, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10633915/software-development-engineer-amazonapi",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10629040",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Leo Software and Networking Lab",
+      "location": "Redmond, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10629040/software-development-engineer-leo-software-and-networking-lab",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10629451",
+      "company": "Amazon",
+      "title": "Software Dev Engineer II, Amazon Leo",
+      "location": "Redmond, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10629451/software-dev-engineer-ii-amazon-leo",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10629450",
+      "company": "Amazon",
+      "title": "Software Dev Engineer II, Amazon Leo",
+      "location": "Redmond, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10629450/software-dev-engineer-ii-amazon-leo",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10629449",
+      "company": "Amazon",
+      "title": "Software Dev Engineer II, Amazon Leo",
+      "location": "Redmond, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10629449/software-dev-engineer-ii-amazon-leo",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10629448",
+      "company": "Amazon",
+      "title": "Software Dev Engineer, Amazon Leo",
+      "location": "Redmond, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10629448/software-dev-engineer-amazon-leo",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10633911",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
+      "location": "Seattle, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10633911/software-development-engineer-amazonapi-infrastructure",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10633939",
+      "company": "Amazon",
+      "title": "Applied Scientist, Numerical & Floating-Point Verification, Annapurna Neuron ARG",
+      "location": "Seattle, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10633939/applied-scientist-numerical-floating-point-verification-annapurna-neuron-arg",
+      "ats": "amazon",
+      "posted_at": "2026-12-19",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:eeho:351985",
+      "company": "Oracle",
+      "title": "AI HCM Solution Engineer,  AI and Innovation Team",
+      "location": "United States",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351985",
+      "ats": "oraclecloud",
+      "posted_at": "2026-12-01",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:zoom:/job/Remote--US/Strategist--Customer-Advocacy-Programs_R19901-1",
+      "company": "Zoom",
+      "title": "Strategist, Customer Advocacy Programs",
+      "location": "Remote  (US)",
+      "url": "https://zoom.wd5.myworkdayjobs.com/en-US/Zoom/job/Remote--US/Strategist--Customer-Advocacy-Programs_R19901-1",
+      "ats": "workday",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-19T05:49:00.930981+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
     {
       "uid": "ashby:openai:7f34040e-6963-42bc-be3b-c022e6e205b5",
       "company": "OpenAI",
@@ -5843,7 +6165,7 @@
         "uk"
       ],
       "first_seen": "2026-12-18T05:40:57.871725+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -5860,7 +6182,7 @@
         "uk"
       ],
       "first_seen": "2026-12-18T05:40:57.871725+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -7637,7 +7959,7 @@
       "location": "Costa Mesa, California, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007",
       "ats": "greenhouse",
-      "posted_at": "2026-12-17T14:13:19-05:00",
+      "posted_at": "2026-12-18T22:23:29-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -18234,23 +18556,6 @@
       "tags": [
         "swe",
         "uk"
-      ],
-      "first_seen": "2026-12-16T06:50:10.251421+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:cdprojektred:744000167257214",
-      "company": "CD Projekt Red",
-      "title": "Build Engineer, DevOps",
-      "location": "Warsaw, Masovian Voivodeship, pl",
-      "url": "https://jobs.smartrecruiters.com/cdprojektred/744000167257214",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-12-15T16:13:13.644Z",
-      "category": "full-time",
-      "tags": [
-        "gaming",
-        "europe"
       ],
       "first_seen": "2026-12-16T06:50:10.251421+00:00",
       "last_seen": "2026-12-19T00:44:55.958309+00:00",
@@ -30380,23 +30685,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:egug:26017153",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017153",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-11",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-12-11T15:55:40.376854+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:egug:26017109",
       "company": "American Express",
       "title": "Dir-Software Engineering",
@@ -32604,13 +32892,13 @@
       "location": "Austin, TX",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/PEAK6/job/Austin-TX/AI-Engineer_JR105493",
       "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
+      "posted_at": "Posted 7 Days Ago",
       "category": "full-time",
       "tags": [
         "quant"
       ],
       "first_seen": "2026-12-11T00:49:17.224494+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -46661,7 +46949,7 @@
       "location": "Salt Lake City",
       "url": "https://higher.gs.com/roles/190461_GS_EARLY_CAREER",
       "ats": "gsgraphql",
-      "posted_at": "2026-12-08T19:40:23.078Z",
+      "posted_at": "2026-12-19T04:12:54.948Z",
       "category": "full-time",
       "tags": [
         "bank",
@@ -52686,22 +52974,6 @@
       "title": "Information Systems Security Officer, Secure Communications",
       "location": "Reston, Virginia, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5314258007?gh_jid=5314258007",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-11T17:32:28-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-04T21:43:34.346690+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
-      "uid": "greenhouse:andurilindustries:5311919007",
-      "company": "Anduril",
-      "title": "Product Data Engineer",
-      "location": "Quincy, Massachusetts, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311919007?gh_jid=5311919007",
       "ats": "greenhouse",
       "posted_at": "2026-12-11T17:32:28-05:00",
       "category": "full-time",
@@ -63136,7 +63408,7 @@
       "location": "Costa Mesa, California, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007",
       "ats": "greenhouse",
-      "posted_at": "2026-12-11T17:32:28-05:00",
+      "posted_at": "2026-12-18T22:32:58-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -63152,7 +63424,7 @@
       "location": "Costa Mesa, California, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007",
       "ats": "greenhouse",
-      "posted_at": "2026-12-11T17:32:28-05:00",
+      "posted_at": "2026-12-18T22:24:55-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -77800,7 +78072,7 @@
         "uk"
       ],
       "first_seen": "2026-11-27T20:26:28.758567+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -97742,7 +98014,7 @@
         "uk"
       ],
       "first_seen": "2026-11-24T16:02:09.304104+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -103736,7 +104008,7 @@
         "uk"
       ],
       "first_seen": "2026-11-23T20:40:56.706695+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -111198,22 +111470,6 @@
       "active": true
     },
     {
-      "uid": "greenhouse:andurilindustries:5295058007",
-      "company": "Anduril",
-      "title": "Product Data Engineer",
-      "location": "Ashville, Ohio, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295058007?gh_jid=5295058007",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-11T17:32:28-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-21T04:05:24.856310+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:andurilindustries:5304457007",
       "company": "Anduril",
       "title": "Systems Engineer, EW",
@@ -111450,7 +111706,7 @@
         "swe"
       ],
       "first_seen": "2026-11-21T04:05:24.856310+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -116218,22 +116474,6 @@
       "active": true
     },
     {
-      "uid": "amazon:10610161",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Holmes (Specialist Tech Engineering) , AWS Holmes, Specialist Tech Engineering",
-      "location": "Austin, Texas, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10610161/software-development-engineer-ii-holmes-specialist-tech-engineering-aws-holmes-specialist-tech-engineering",
-      "ats": "amazon",
-      "posted_at": "2026-11-20",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-20T17:03:23.635274+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
       "uid": "amazon:10610393",
       "company": "Amazon",
       "title": "Data Engineer II, Veritas, Security Tools Foundation",
@@ -118151,22 +118391,6 @@
       ],
       "first_seen": "2026-11-20T08:00:50.270998+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10610061",
-      "company": "Amazon",
-      "title": "Software Development Engineer , AWS CloudWatch",
-      "location": "Vancouver, British Columbia, CAN",
-      "url": "https://www.amazon.jobs/en/jobs/10610061/software-development-engineer-aws-cloudwatch",
-      "ats": "amazon",
-      "posted_at": "2026-11-20",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-20T08:00:50.270998+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
       "active": true
     },
     {
@@ -128579,7 +128803,7 @@
         "uk"
       ],
       "first_seen": "2026-11-18T20:01:34.870821+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -135803,22 +136027,6 @@
       ],
       "first_seen": "2026-11-18T03:18:40.521319+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10607712",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Devices Software & Services",
-      "location": "Irvine, California, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10607712/software-development-engineer-devices-software-services",
-      "ats": "amazon",
-      "posted_at": "2026-11-17",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-18T03:18:40.521319+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
       "active": true
     },
     {
@@ -157878,7 +158086,7 @@
         "quant"
       ],
       "first_seen": "2026-11-12T20:11:27.039892+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -163715,7 +163923,7 @@
         "uk"
       ],
       "first_seen": "2026-11-11T23:12:12.419872+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -163732,7 +163940,7 @@
         "uk"
       ],
       "first_seen": "2026-11-11T23:12:12.419872+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -178455,23 +178663,6 @@
       ],
       "first_seen": "2026-11-09T17:01:03.323661+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:cdprojektred:744000160657129",
-      "company": "CD Projekt Red",
-      "title": "Expert Gameplay Programmer - AI",
-      "location": "Vancouver, ca",
-      "url": "https://jobs.smartrecruiters.com/cdprojektred/744000160657129",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-11-09T16:02:25.722Z",
-      "category": "full-time",
-      "tags": [
-        "gaming",
-        "europe"
-      ],
-      "first_seen": "2026-11-09T17:01:03.323661+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
       "active": true
     },
     {
@@ -214235,7 +214426,7 @@
         "uk"
       ],
       "first_seen": "2026-10-30T20:55:49.523469+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -224558,22 +224749,6 @@
       "active": true
     },
     {
-      "uid": "workday:zoom:/job/San-Jose-CA/Software-Development-Engineer_R19815-2",
-      "company": "Zoom",
-      "title": "Machine Learning Engineer",
-      "location": "San Jose (CA)",
-      "url": "https://zoom.wd5.myworkdayjobs.com/en-US/Zoom/job/San-Jose-CA/Software-Development-Engineer_R19815-2",
-      "ats": "workday",
-      "posted_at": null,
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-29T00:30:37.880603+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:blueorigin:/job/Space-Coast-FL/Materials-and-Process-Engineer-II_R74382-1",
       "company": "Blue Origin",
       "title": "Materials and Process Engineer II",
@@ -226264,7 +226439,7 @@
         "swe"
       ],
       "first_seen": "2026-10-28T20:39:54.902830+00:00",
-      "last_seen": "2026-12-16T17:39:49.964435+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -249657,7 +249832,7 @@
         "uk"
       ],
       "first_seen": "2026-10-22T12:09:57.935290+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -258626,7 +258801,7 @@
         "quant"
       ],
       "first_seen": "2026-10-20T15:26:13.639964+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -263030,7 +263205,7 @@
         "quant"
       ],
       "first_seen": "2026-10-19T17:04:10.375074+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -263047,7 +263222,7 @@
         "quant"
       ],
       "first_seen": "2026-10-19T17:04:10.375074+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -267047,7 +267222,7 @@
       "uid": "rippling:rippling:86e4b180-a27e-4b86-bc80-6b7cefa2e1c9",
       "company": "Rippling",
       "title": "Software Engineer II, Backend - HR Product",
-      "location": "Seattle, WA",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/86e4b180-a27e-4b86-bc80-6b7cefa2e1c9",
       "ats": "rippling",
       "posted_at": null,
@@ -269024,7 +269199,7 @@
       "uid": "rippling:rippling:34c9af5f-e70c-4923-95db-31524cbb665a",
       "company": "Rippling",
       "title": "Platform Solutions Consultant",
-      "location": "Chicago, IL",
+      "location": "New York, NY",
       "url": "https://ats.rippling.com/rippling/jobs/34c9af5f-e70c-4923-95db-31524cbb665a",
       "ats": "rippling",
       "posted_at": null,
@@ -270317,7 +270492,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-12-18T18:16:35-05:00",
+      "posted_at": "2026-12-19T00:46:14-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -274289,7 +274464,7 @@
         "swe"
       ],
       "first_seen": "2026-10-15T15:55:06.528520+00:00",
-      "last_seen": "2026-12-16T17:39:49.964435+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -278571,6 +278746,22 @@
       "active": true
     },
     {
+      "uid": "workday:zoom:/job/San-Jose-CA/Audio-AI-Engineer_R19753-1",
+      "company": "Zoom",
+      "title": "Audio AI Engineer",
+      "location": "San Jose (CA)",
+      "url": "https://zoom.wd5.myworkdayjobs.com/en-US/Zoom/job/San-Jose-CA/Audio-AI-Engineer_R19753-1",
+      "ats": "workday",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-14T15:36:19.819152+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true
+    },
+    {
       "uid": "workday:blueorigin:/job/Greater-Seattle-Area/Avionics-Test-Engineer-II---Lunar-Core-Components_R73310",
       "company": "Blue Origin",
       "title": "Avionics Test Engineer II – Lunar Core Components",
@@ -278809,7 +279000,7 @@
         "uk"
       ],
       "first_seen": "2026-10-14T10:48:06.127687+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -278826,7 +279017,7 @@
         "uk"
       ],
       "first_seen": "2026-10-14T10:48:06.127687+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -280593,7 +280784,7 @@
         "quant"
       ],
       "first_seen": "2026-10-13T21:37:57.046601+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -280610,7 +280801,7 @@
         "quant"
       ],
       "first_seen": "2026-10-13T21:37:57.046601+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -291220,7 +291411,7 @@
         "swe"
       ],
       "first_seen": "2026-10-09T19:16:57.122952+00:00",
-      "last_seen": "2026-12-16T17:39:49.964435+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -298006,7 +298197,7 @@
         "quant"
       ],
       "first_seen": "2026-10-07T21:41:16.789453+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -300449,7 +300640,7 @@
         "uk"
       ],
       "first_seen": "2026-10-07T09:29:19.869746+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -302648,7 +302839,7 @@
         "uk"
       ],
       "first_seen": "2026-10-06T19:12:11.269095+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -303011,22 +303202,6 @@
       "url": "https://ionq.com/job?gh_jid=6206645004",
       "ats": "greenhouse",
       "posted_at": "2026-12-17T11:40:55-05:00",
-      "category": "full-time",
-      "tags": [
-        "quantum"
-      ],
-      "first_seen": "2026-10-06T19:12:11.269095+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
-      "uid": "greenhouse:ionq:6215966004",
-      "company": "IonQ",
-      "title": "Quantum Network Support Engineer",
-      "location": "Chattanooga, Tennessee, United States",
-      "url": "https://ionq.com/job?gh_jid=6215966004",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-16T11:48:20-05:00",
       "category": "full-time",
       "tags": [
         "quantum"
@@ -306785,7 +306960,7 @@
         "uk"
       ],
       "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -306836,7 +307011,7 @@
         "quant"
       ],
       "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -306853,7 +307028,7 @@
         "quant"
       ],
       "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true
     },
     {
@@ -313492,7 +313667,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313510,7 +313685,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313528,7 +313703,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313546,7 +313721,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313564,7 +313739,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313582,7 +313757,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313600,7 +313775,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313618,7 +313793,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313636,7 +313811,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313654,7 +313829,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313672,7 +313847,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313690,7 +313865,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313708,7 +313883,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313726,7 +313901,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313744,7 +313919,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313762,7 +313937,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313780,7 +313955,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313798,7 +313973,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313816,7 +313991,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313834,7 +314009,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313852,7 +314027,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313870,7 +314045,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313888,7 +314063,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313906,7 +314081,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313924,7 +314099,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313942,7 +314117,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313960,7 +314135,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -313978,7 +314153,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -314505,7 +314680,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -314516,13 +314691,13 @@
       "location": "3 Locations",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/PEAK6/job/Chicago-IL/Trading-Associate---2027_JR105060",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted Yesterday",
       "category": "full-time",
       "tags": [
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -314539,7 +314714,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -314550,13 +314725,13 @@
       "location": "Chicago, IL",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/PEAK6/job/Chicago-IL/Trading-Bootcamp-Micro-Internship---Summer-2027_JR105057-1",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted Yesterday",
       "category": "internship",
       "tags": [
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -318836,7 +319011,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -318854,7 +319029,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -318872,7 +319047,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -318890,7 +319065,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -318908,7 +319083,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -318926,7 +319101,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -318944,7 +319119,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -318962,7 +319137,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -318980,7 +319155,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -318998,7 +319173,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -319016,7 +319191,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -319034,7 +319209,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -319052,7 +319227,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -322039,7 +322214,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -322057,7 +322232,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -322075,7 +322250,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -322093,7 +322268,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -322111,7 +322286,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-17T20:58:11.411325+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -324618,7 +324793,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T05:40:57.871725+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -340805,7 +340980,7 @@
         "bank"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-18T00:11:12.657523+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -417879,23 +418054,6 @@
       "backfill": true
     },
     {
-      "uid": "amazon:10555703",
-      "company": "Amazon",
-      "title": "Software Development Engineer, 3P Measurement Tech ",
-      "location": "New York, New York, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10555703/software-development-engineer-3p-measurement-tech",
-      "ats": "amazon",
-      "posted_at": "2026-09-22",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "amazon:10559474",
       "company": "Amazon",
       "title": "Software Development Engineer II, Data Center Software (DC BRIDGE)",
@@ -423030,6 +423188,23 @@
       "backfill": true
     },
     {
+      "uid": "amazon:10505644",
+      "company": "Amazon",
+      "title": "Software Development Engineer, EC2 Nitro High Memory and HPC team",
+      "location": "Santa Clara, California, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10505644/software-development-engineer-ec2-nitro-high-memory-and-hpc-team",
+      "ats": "amazon",
+      "posted_at": "2026-08-18",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
       "uid": "amazon:10467610",
       "company": "Amazon",
       "title": "Software Dev Engineer II, WW Stores FinTech",
@@ -423043,6 +423218,23 @@
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
       "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "active": true,
+      "backfill": true
+    },
+    {
+      "uid": "amazon:10505645",
+      "company": "Amazon",
+      "title": "Software Development Engineer, EC2 Nitro High Memory and HPC team",
+      "location": "Santa Clara, California, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10505645/software-development-engineer-ec2-nitro-high-memory-and-hpc-team",
+      "ats": "amazon",
+      "posted_at": "2026-08-18",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-04T22:31:38.852569+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -456056,7 +456248,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -456073,7 +456265,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-13T10:41:24.788821+00:00",
+      "last_seen": "2026-12-19T05:49:00.930981+00:00",
       "active": true,
       "backfill": true
     },
@@ -504330,22 +504522,6 @@
       "active": true
     },
     {
-      "uid": "ashby:sentry:ac1cb3c4-5408-4912-8591-eea2a84480b7",
-      "company": "Sentry",
-      "title": "Security Engineer, Detection & Response",
-      "location": "San Francisco, California",
-      "url": "https://jobs.ashbyhq.com/sentry/ac1cb3c4-5408-4912-8591-eea2a84480b7",
-      "ats": "ashby",
-      "posted_at": "2026-08-26T21:50:28.092+00:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-08-26T23:49:51.590499+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
       "uid": "ashby:sentry:67f20449-6b01-4cfa-92ca-bace58c10684",
       "company": "Sentry",
       "title": "Security Engineer, Application Security",
@@ -504353,22 +504529,6 @@
       "url": "https://jobs.ashbyhq.com/sentry/67f20449-6b01-4cfa-92ca-bace58c10684",
       "ats": "ashby",
       "posted_at": "2026-08-26T21:50:09.157+00:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-08-26T23:49:51.590499+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
-      "active": true
-    },
-    {
-      "uid": "ashby:sentry:ac8fd540-f3a2-4306-b52c-195fdbd2b998",
-      "company": "Sentry",
-      "title": "Security Engineer, Detection & Response",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://jobs.ashbyhq.com/sentry/ac8fd540-f3a2-4306-b52c-195fdbd2b998",
-      "ats": "ashby",
-      "posted_at": "2026-08-26T21:50:52.300+00:00",
       "category": "full-time",
       "tags": [
         "swe"
