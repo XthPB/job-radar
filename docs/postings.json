@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-20T17:34:31.197175+00:00",
-  "count": 32505,
+  "generated_at": "2026-12-20T20:53:42.724337+00:00",
+  "count": 32494,
   "postings": [
+    {
+      "uid": "gem:the-boring-company:am9icG9zdDpg8kONsIcglqiFXSTxSl2v",
+      "company": "The Boring Company",
+      "title": "Tunnel Design Engineer ",
+      "location": "Nashville, United States",
+      "url": "https://jobs.gem.com/the-boring-company/am9icG9zdDpg8kONsIcglqiFXSTxSl2v",
+      "ats": "gem",
+      "posted_at": "2025-09-18T17:14:20.225Z",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-20T20:53:42.724337+00:00",
+      "last_seen": "2026-12-20T20:53:42.724337+00:00",
+      "active": true
+    },
+    {
+      "uid": "gem:the-boring-company:am9icG9zdDrHJZPCyZQ4-UxpRdZuIp_U",
+      "company": "The Boring Company",
+      "title": "Associate Tunnel Design Engineer",
+      "location": "Nashville, United States",
+      "url": "https://jobs.gem.com/the-boring-company/am9icG9zdDrHJZPCyZQ4-UxpRdZuIp_U",
+      "ats": "gem",
+      "posted_at": "2026-04-24T18:49:07.265Z",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-20T20:53:42.724337+00:00",
+      "last_seen": "2026-12-20T20:53:42.724337+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:eeho:352950",
+      "company": "Oracle",
+      "title": "Core Infrastructure Engineer 2",
+      "location": "Nashville, TN, United States",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950",
+      "ats": "oraclecloud",
+      "posted_at": "2026-12-20",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-20T20:53:42.724337+00:00",
+      "last_seen": "2026-12-20T20:53:42.724337+00:00",
+      "active": true
+    },
     {
       "uid": "smartrecruiters:BoschGroup:744000168044794",
       "company": "Bosch",
@@ -190,22 +238,6 @@
       "active": true
     },
     {
-      "uid": "greenhouse:jfrog:8497707",
-      "company": "JFrog",
-      "title": "Full-Stack Engineer - JFrog Security",
-      "location": "Tel Aviv/ Netanya, Israel",
-      "url": "https://join.jfrog.com/job/?job=8497707&gh_jid=8497707",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-20T04:49:18-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-20T12:56:41.163028+00:00",
-      "last_seen": "2026-12-20T12:56:41.163028+00:00",
-      "active": true
-    },
-    {
       "uid": "amazon:10633977",
       "company": "Amazon",
       "title": "Embedded Software Engineer, SRD Annapurna Labs",
@@ -388,7 +420,7 @@
       "location": "Frankfurt",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Frankfurt/Infrastructure-Private-Equity-Analyst-Internship---Q2-Q4-2027---Frankfurt--M-F-_JR1002383",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -3348,14 +3380,14 @@
       "location": "Home Worker - Poland",
       "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Home-Worker---Poland/Data-Engineer_R_18280",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-12-19T00:44:55.958309+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T20:53:42.724337+00:00",
       "active": true
     },
     {
@@ -23683,7 +23715,7 @@
       "location": "London",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -23700,7 +23732,7 @@
       "location": "New York",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/New-York/Corporate-Finance-Intern_JR1002367",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -23717,7 +23749,7 @@
       "location": "London",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -31796,14 +31828,14 @@
       "location": "Chennai Perungudi",
       "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers/job/Chennai-Perungudi/ServiceNow-Developer_JR2583-1",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "europe"
       ],
       "first_seen": "2026-12-12T07:56:28.524614+00:00",
-      "last_seen": "2026-12-19T19:29:06.219191+00:00",
+      "last_seen": "2026-12-20T20:53:42.724337+00:00",
       "active": true
     },
     {
@@ -32734,22 +32766,6 @@
       "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019857",
       "ats": "oraclecloud",
       "posted_at": "2026-12-11",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-12T07:56:28.524614+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:iaziqy:305740",
-      "company": "Uber",
-      "title": "Software Engineer II",
-      "location": "Sunnyvale, CA, United States (+1)",
-      "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/305740",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-18",
       "category": "full-time",
       "tags": [
         "swe"
@@ -39194,14 +39210,14 @@
       "location": "Bangalore, India",
       "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Bangalore-India/Infrastructure-Engineer_R_18195",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-12-10T07:44:30.647390+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T20:53:42.724337+00:00",
       "active": true
     },
     {
@@ -40638,7 +40654,7 @@
       "location": "Singapore > Singapore",
       "url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Singapore--Singapore/Forward-Deployed-AI-Engineer_261079",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -47935,38 +47951,6 @@
       "active": true
     },
     {
-      "uid": "lever:mobileye:e5df7d3b-9f4f-410d-a399-4afe1855b5ef",
-      "company": "Mobileye",
-      "title": "Experienced C++ Software Developer",
-      "location": "Haifa, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/e5df7d3b-9f4f-410d-a399-4afe1855b5ef",
-      "ats": "lever",
-      "posted_at": "2026-12-07T11:35:41.171000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-12-08T19:52:21.382395+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
-      "uid": "lever:mobileye:fec448b2-aa0a-47c3-ab5d-69f039d5839c",
-      "company": "Mobileye",
-      "title": "Experienced Software Integrator",
-      "location": "Haifa, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/fec448b2-aa0a-47c3-ab5d-69f039d5839c",
-      "ats": "lever",
-      "posted_at": "2026-12-07T11:54:17.568000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-12-08T19:52:21.382395+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
       "uid": "eightfold:netapp:44826448",
       "company": "NetApp",
       "title": "Enterprise Solutions Engineer - Washington",
@@ -49257,23 +49241,6 @@
         "bank",
         "quant",
         "swe"
-      ],
-      "first_seen": "2026-12-07T22:14:52.839105+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:egug:26017702",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017702",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-07",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
       ],
       "first_seen": "2026-12-07T22:14:52.839105+00:00",
       "last_seen": "2026-12-20T01:15:19.154688+00:00",
@@ -54325,7 +54292,7 @@
       "location": "Singapore-Remote",
       "url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Singapore-Remote/Platform-Engineer-I_261550",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
@@ -57394,23 +57361,6 @@
         "bank",
         "quant",
         "swe"
-      ],
-      "first_seen": "2026-12-04T03:41:37.029143+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:egug:26017101",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017101",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-11",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
       ],
       "first_seen": "2026-12-04T03:41:37.029143+00:00",
       "last_seen": "2026-12-20T01:15:19.154688+00:00",
@@ -79196,22 +79146,6 @@
       "active": true
     },
     {
-      "uid": "lever:mobileye:a26d63ee-55ae-4e81-b7c7-a600e723e8d2",
-      "company": "Mobileye",
-      "title": "Experienced Python Infrastructure Developer - Farm Infrastructure",
-      "location": "Jerusalem, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/a26d63ee-55ae-4e81-b7c7-a600e723e8d2",
-      "ats": "lever",
-      "posted_at": "2026-11-24T06:39:12.812000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-11-29T23:13:12.948003+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:cmcmarkets:/job/Singapore/Finance-Intern_CMC5912",
       "company": "CMC Markets",
       "title": "Finance Intern",
@@ -86302,7 +86236,7 @@
       "location": "Milan",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Milan/Infrastructure-Intern-January-2027-Milan--M-F-_JR1002358",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -90252,7 +90186,7 @@
       "location": "London",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Data-Science-Intern---March-2027---London_JR1002355",
       "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -96465,7 +96399,7 @@
       "location": "New York",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---September-2027-I-NYC_JR1002354",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -99890,7 +99824,7 @@
       "location": "Milan",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Milan/Buyout-Intern---March-2027I-Milan--M-F-_JR1002349",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -116115,7 +116049,7 @@
       "location": "London",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -155808,23 +155742,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:egug:26016451",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016451",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-16",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-11-13T16:35:30.877713+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:barclays:/job/Bengaluru-Maruthi-Onyx---TESCO-TSA/Software-Engineer---Developer-Experience_JR-0000103127",
       "company": "Barclays",
       "title": "Software Engineer - Flink",
@@ -157544,22 +157461,6 @@
       ],
       "first_seen": "2026-11-13T16:35:30.877713+00:00",
       "last_seen": "2026-12-17T03:49:46.521549+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:genpact:/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Developer---Application-Development-N-4A_JR10030808-1",
-      "company": "Genpact",
-      "title": "Developer - Application Development N 4A",
-      "location": "1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida",
-      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Developer---Application-Development-N-4A_JR10030808-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-13T16:35:30.877713+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
       "active": true
     },
     {
@@ -175650,7 +175551,7 @@
         "uk"
       ],
       "first_seen": "2026-11-10T07:52:09.000915+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T20:53:42.724337+00:00",
       "active": true
     },
     {
@@ -198961,7 +198862,7 @@
       "location": "Luxembourg",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Luxembourg/Compliance-Analyst-Intern---July-2027---Luxembourg--M-F-_JR1002297",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -203173,23 +203074,6 @@
         "bank",
         "quant",
         "swe"
-      ],
-      "first_seen": "2026-11-03T19:39:54.922208+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:egug:26016059",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016059",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-17",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
       ],
       "first_seen": "2026-11-03T19:39:54.922208+00:00",
       "last_seen": "2026-12-20T01:15:19.154688+00:00",
@@ -247426,7 +247310,7 @@
       "location": "Montreal",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Montreal/Fund-Finance-Infrastructure-Intern---December-2026---MTL_JR1002272",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "internship",
       "tags": [
         "asset-mgmt",
@@ -251932,7 +251816,7 @@
         "uk"
       ],
       "first_seen": "2026-10-22T06:14:18.603679+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T20:53:42.724337+00:00",
       "active": true
     },
     {
@@ -255408,14 +255292,14 @@
       "location": "Bangalore, India",
       "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Bangalore-India/ServiceNow-Engineer_R_17544-2",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-10-21T15:43:12.579984+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T20:53:42.724337+00:00",
       "active": true
     },
     {
@@ -261696,7 +261580,7 @@
         "uk"
       ],
       "first_seen": "2026-10-20T05:30:24.846147+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T20:53:42.724337+00:00",
       "active": true
     },
     {
@@ -271426,7 +271310,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-12-20T12:31:24-05:00",
+      "posted_at": "2026-12-20T14:16:27-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -325847,7 +325731,7 @@
       "location": "Paris",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Fund-Finance-Infrastructure-Stage---Mars-2027-I-Paris--H-F-_JR1002108",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
@@ -330607,24 +330491,6 @@
       "title": "Full Stack Engineer 5",
       "location": "4 Locations",
       "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1002063-1",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "fintech"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:capitalone:/job/New-York-NY/AI-Engineer-4--Gen-AI-Platform-Services-_R1002056-1",
-      "company": "Capital One",
-      "title": "AI Engineer 4 (Gen AI Platform Services)",
-      "location": "4 Locations",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-4--Gen-AI-Platform-Services-_R1002056-1",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
@@ -336268,23 +336134,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210619687",
       "ats": "oraclecloud",
       "posted_at": "2026-12-18",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "oraclecloud:jpmc:210260943_300015306973757_ORA_DELETED",
-      "company": "J.P. Morgan",
-      "title": "Java Automation Software Engineer (602)",
-      "location": "Plano, TX, United States",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210260943_300015306973757_ORA_DELETED",
-      "ats": "oraclecloud",
-      "posted_at": "2022-03-24",
       "category": "full-time",
       "tags": [
         "bank"
@@ -409920,23 +409769,6 @@
       "url": "https://jobs.gem.com/the-boring-company/am9icG9zdDotYQlDflaagSMMVO9_krtm",
       "ats": "gem",
       "posted_at": "2026-04-22T21:33:17.742Z",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "gem:the-boring-company:am9icG9zdDpCfAbWObmXO9L7iWnTyraS",
-      "company": "The Boring Company",
-      "title": "Tunnel Design Engineer",
-      "location": "Las Vegas, United States",
-      "url": "https://jobs.gem.com/the-boring-company/am9icG9zdDpCfAbWObmXO9L7iWnTyraS",
-      "ats": "gem",
-      "posted_at": "2026-05-04T17:31:13.745Z",
       "category": "full-time",
       "tags": [
         "swe"
@@ -486686,23 +486518,6 @@
       "url": "https://jobs.eu.lever.co/mobileye/02a48a84-5044-42c0-b179-cda1399dbdd2",
       "ats": "lever",
       "posted_at": "2024-03-27T12:06:25.644000+00:00",
-      "category": "full-time",
-      "tags": [
-        "ai"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "lever:mobileye:2c8dbb83-2f6d-4e2a-a393-770d2a27e679",
-      "company": "Mobileye",
-      "title": "Embedded System Engineer - Camera Team",
-      "location": "Jerusalem, Israel",
-      "url": "https://jobs.eu.lever.co/mobileye/2c8dbb83-2f6d-4e2a-a393-770d2a27e679",
-      "ats": "lever",
-      "posted_at": "2026-08-27T09:38:10.624000+00:00",
       "category": "full-time",
       "tags": [
         "ai"
