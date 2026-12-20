@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-20T01:15:19.154688+00:00",
-  "count": 32505,
+  "generated_at": "2026-12-20T06:44:03.055864+00:00",
+  "count": 32498,
   "postings": [
+    {
+      "uid": "ashby:1x:dde9aabc-bfed-4e12-b339-376458dca50e",
+      "company": "1X Technologies",
+      "title": "Software Engineer — Data Infrastructure & Tooling",
+      "location": "San Carlos, CA",
+      "url": "https://jobs.ashbyhq.com/1x/dde9aabc-bfed-4e12-b339-376458dca50e",
+      "ats": "ashby",
+      "posted_at": "2026-12-20T03:33:45.209+00:00",
+      "category": "full-time",
+      "tags": [
+        "ai"
+      ],
+      "first_seen": "2026-12-20T06:44:03.055864+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
+      "active": true
+    },
     {
       "uid": "workday:ardian:/job/Frankfurt/Infrastructure-Private-Equity-Analyst-Internship---Q2-Q4-2027---Frankfurt--M-F-_JR1002383",
       "company": "Ardian",
@@ -1428,7 +1444,7 @@
         "quant"
       ],
       "first_seen": "2026-12-19T11:12:07.797842+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -2986,13 +3002,13 @@
       "location": "Chicago, IL",
       "url": "https://cboe.wd1.myworkdayjobs.com/en-US/External_Career_CBOE/job/Chicago-IL/Platform-Support-Associate_R-4897",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted Yesterday",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-12-19T00:44:55.958309+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -3002,13 +3018,13 @@
       "location": "London, United Kingdom",
       "url": "https://cboe.wd1.myworkdayjobs.com/en-US/External_Career_CBOE/job/London-United-Kingdom/Senior-Software-Engineer--Web_R-4341",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-12-19T00:44:55.958309+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -3018,13 +3034,13 @@
       "location": "New York, NY",
       "url": "https://cboe.wd1.myworkdayjobs.com/en-US/External_Career_CBOE/job/New-York-NY/Equities-Rotational-Internship-Program_R-4903",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "internship",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-12-19T00:44:55.958309+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -3034,13 +3050,13 @@
       "location": "Toronto, Canada",
       "url": "https://cboe.wd1.myworkdayjobs.com/en-US/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "internship",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-12-19T00:44:55.958309+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -5546,22 +5562,6 @@
       "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354715",
       "ats": "oraclecloud",
       "posted_at": "2026-12-18",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-18T21:14:37.100750+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:eeho:354519",
-      "company": "Oracle",
-      "title": "Platform Software Engineer",
-      "location": "United States",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354519",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-17",
       "category": "full-time",
       "tags": [
         "swe"
@@ -11084,22 +11084,6 @@
       "location": "Pasadena, California, USA",
       "url": "https://www.amazon.jobs/en/jobs/10632475/applied-scientist-center-for-quantum-computing",
       "ats": "amazon",
-      "posted_at": "2026-12-17",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:eeho:354428",
-      "company": "Oracle",
-      "title": "Support Engineer 2",
-      "location": "India",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354428",
-      "ats": "oraclecloud",
       "posted_at": "2026-12-17",
       "category": "full-time",
       "tags": [
@@ -138246,7 +138230,7 @@
         "quant"
       ],
       "first_seen": "2026-11-17T21:58:28.567882+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -147172,7 +147156,7 @@
         "fintech"
       ],
       "first_seen": "2026-11-16T22:23:10.286740+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -164280,7 +164264,7 @@
     {
       "uid": "ashby:1x:0ac33259-1b12-447c-95a3-d2d0c6b1a996",
       "company": "1X Technologies",
-      "title": "Researcher - Applied AI",
+      "title": "Researcher — Applied AI",
       "location": "San Carlos, CA",
       "url": "https://jobs.ashbyhq.com/1x/0ac33259-1b12-447c-95a3-d2d0c6b1a996",
       "ats": "ashby",
@@ -167280,13 +167264,13 @@
       "location": "Chicago, IL",
       "url": "https://cboe.wd1.myworkdayjobs.com/en-US/External_Career_CBOE/job/Chicago-IL/Software-Engineer--Test_R-4331",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 29 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-11-11T16:44:23.995023+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -176366,38 +176350,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:jpmc:210805978",
-      "company": "J.P. Morgan",
-      "title": "2027 Global Finance & Business Management Analyst Program - Full-time Analyst - Columbus, OH",
-      "location": "Columbus, OH, United States",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805978",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-09",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-10T00:45:17.780343+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:jpmc:210805977",
-      "company": "J.P. Morgan",
-      "title": "2027 Global Finance & Business Management Analyst Program - Full-time Analyst - Delaware",
-      "location": "Newark, DE, United States",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805977",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-09",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-10T00:45:17.780343+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:jpmc:210807952",
       "company": "J.P. Morgan",
       "title": "Software Engineer III - Java/Payments",
@@ -176933,7 +176885,7 @@
         "fintech"
       ],
       "first_seen": "2026-11-10T00:45:17.780343+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -188908,22 +188860,6 @@
       "active": true
     },
     {
-      "uid": "amazon:10597417",
-      "company": "Amazon",
-      "title": "Forward Deployed Engineer (FDE), AWS Forward Deployed Engineering, US Government",
-      "location": "Denver, Colorado, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10597417/forward-deployed-engineer-fde-aws-forward-deployed-engineering-us-government",
-      "ats": "amazon",
-      "posted_at": "2026-11-05",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T02:38:39.201663+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
       "uid": "amazon:10598377",
       "company": "Amazon",
       "title": "Software Development Engineer II, Last Mile",
@@ -196272,23 +196208,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:egug:26016084",
-      "company": "American Express",
-      "title": "Campus Undergraduate Summer Internship Program 2027 – International Card Services & Global Merchant Network Services – Toronto, Canada",
-      "location": "Toronto, ON, Canada",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016084",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-17",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-11-04T20:59:58.645968+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:ghr:/job/Charlotte/Platform-Engineer---AI-Guardrails--OpenShift-_26040675-1",
       "company": "Bank of America",
       "title": "Platform Engineer - AI Guardrails (OpenShift)",
@@ -196993,7 +196912,7 @@
         "fintech"
       ],
       "first_seen": "2026-11-04T20:59:58.645968+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -201894,7 +201813,7 @@
         "quant"
       ],
       "first_seen": "2026-11-04T00:15:30.217337+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -213261,22 +213180,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:jpmc:210802461",
-      "company": "J.P. Morgan",
-      "title": "2027 Global Finance & Business Management Analyst Program  - Full Time Analyst Corporate Controllers Track (DE)",
-      "location": "Newark, DE, United States",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802461",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-02",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-11-02T06:30:31.482896+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:statestreet:/job/Hangzhou-China/Global-Technology-Services-Intern---2027_R-800186",
       "company": "State Street",
       "title": "Global Technology Services Intern - 2027",
@@ -215068,7 +214971,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-31T00:15:05.806310+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -216016,7 +215919,7 @@
     {
       "uid": "ashby:1x:4cb3ef10-8755-4050-b5f1-309591626d1c",
       "company": "1X Technologies",
-      "title": "Firmware Engineer - Testing",
+      "title": "Firmware Engineer — Testing",
       "location": "San Carlos, CA",
       "url": "https://jobs.ashbyhq.com/1x/4cb3ef10-8755-4050-b5f1-309591626d1c",
       "ats": "ashby",
@@ -244001,7 +243904,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-23T17:37:19.645454+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -253165,7 +253068,7 @@
     {
       "uid": "ashby:1x:59a00e67-dd1d-4b1c-a860-fc5ef72dea99",
       "company": "1X Technologies",
-      "title": "Integration Engineer - Hands",
+      "title": "Integration Engineer — Hands",
       "location": "San Carlos, CA",
       "url": "https://jobs.ashbyhq.com/1x/59a00e67-dd1d-4b1c-a860-fc5ef72dea99",
       "ats": "ashby",
@@ -261557,6 +261460,22 @@
       ],
       "first_seen": "2026-10-20T10:35:01.326242+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:genpact:/job/Dalian-JP/Intern---Japanese_JR10032276",
+      "company": "Genpact",
+      "title": "Intern - Japanese",
+      "location": "Dalian JP",
+      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/Dalian-JP/Intern---Japanese_JR10032276",
+      "ats": "workday",
+      "posted_at": "Posted 30+ Days Ago",
+      "category": "internship",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-10-20T10:35:01.326242+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -271368,7 +271287,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-12-19T19:31:33-05:00",
+      "posted_at": "2026-12-20T01:31:25-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -277843,7 +277762,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-14T19:48:57.205316+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -283584,7 +283503,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-13T16:33:42.291434+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -283600,7 +283519,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-13T16:33:42.291434+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -283616,7 +283535,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-13T16:33:42.291434+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -283632,7 +283551,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-13T16:33:42.291434+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -286721,13 +286640,13 @@
       "location": "Kansas City, MO",
       "url": "https://cboe.wd1.myworkdayjobs.com/en-US/External_Career_CBOE/job/Kansas-City-MO/Software-Engineer-Intern--C---_R-4726",
       "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "internship",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-10-12T19:33:20.038416+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true
     },
     {
@@ -287337,22 +287256,6 @@
       ],
       "first_seen": "2026-10-12T19:33:20.038416+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:expedia:/job/Austin-Domain-11---HomeAway/Machine-Learning-Scientist-III---VRBO-Pricing_R-105582-1",
-      "company": "Expedia",
-      "title": "Applied Scientist III - Vrbo Pricing",
-      "location": "Austin Domain 11 - HomeAway",
-      "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Austin-Domain-11---HomeAway/Machine-Learning-Scientist-III---VRBO-Pricing_R-105582-1",
-      "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-12T19:33:20.038416+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
       "active": true
     },
     {
@@ -324597,7 +324500,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -324615,7 +324518,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -324633,7 +324536,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -324651,7 +324554,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -324669,7 +324572,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -324687,7 +324590,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -324705,7 +324608,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -324723,7 +324626,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -325362,7 +325265,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -325380,7 +325283,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -325398,7 +325301,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -325416,7 +325319,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -325434,7 +325337,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -336244,23 +336147,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210619687",
       "ats": "oraclecloud",
       "posted_at": "2026-12-18",
-      "category": "full-time",
-      "tags": [
-        "bank"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-20T01:15:19.154688+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "oraclecloud:jpmc:210260943_300015306973757_ORA_DELETED",
-      "company": "J.P. Morgan",
-      "title": "Java Automation Software Engineer (602)",
-      "location": "Plano, TX, United States",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210260943_300015306973757_ORA_DELETED",
-      "ats": "oraclecloud",
-      "posted_at": "2022-03-24",
       "category": "full-time",
       "tags": [
         "bank"
@@ -348296,7 +348182,7 @@
     {
       "uid": "ashby:1x:c1e085fa-16b5-4f5d-963b-52e20ee339a6",
       "company": "1X Technologies",
-      "title": "Open Call – Research Engineer / Scientist",
+      "title": "Open Call — Research Engineer / Scientist",
       "location": "San Carlos, CA",
       "url": "https://jobs.ashbyhq.com/1x/c1e085fa-16b5-4f5d-963b-52e20ee339a6",
       "ats": "ashby",
@@ -348313,7 +348199,7 @@
     {
       "uid": "ashby:1x:a5ad1287-e0a0-471d-9a65-cc24c62b6664",
       "company": "1X Technologies",
-      "title": "AI Researcher - Robot Learning",
+      "title": "AI Researcher — Robot Learning",
       "location": "San Carlos, CA",
       "url": "https://jobs.ashbyhq.com/1x/a5ad1287-e0a0-471d-9a65-cc24c62b6664",
       "ats": "ashby",
@@ -348364,7 +348250,7 @@
     {
       "uid": "ashby:1x:3ad18b50-52b3-4fc0-995f-19cea501a6bd",
       "company": "1X Technologies",
-      "title": "Software Engineer - Backend",
+      "title": "Software Engineer — Backend",
       "location": "San Carlos, CA",
       "url": "https://jobs.ashbyhq.com/1x/3ad18b50-52b3-4fc0-995f-19cea501a6bd",
       "ats": "ashby",
@@ -348381,7 +348267,7 @@
     {
       "uid": "ashby:1x:bd7452e9-1f5a-4e49-b468-2ad98c20e2c3",
       "company": "1X Technologies",
-      "title": "Simulation Engineer - Physics Modeling",
+      "title": "Simulation Engineer — Physics Modeling",
       "location": "San Carlos, CA",
       "url": "https://jobs.ashbyhq.com/1x/bd7452e9-1f5a-4e49-b468-2ad98c20e2c3",
       "ats": "ashby",
@@ -348415,7 +348301,7 @@
     {
       "uid": "ashby:1x:edd41b07-52fa-43c6-a251-e92d07caedee",
       "company": "1X Technologies",
-      "title": "Supplier Development Engineer- Motors and Magnets",
+      "title": "Supplier Development Engineer — Motors and Magnets",
       "location": "San Carlos, CA",
       "url": "https://jobs.ashbyhq.com/1x/edd41b07-52fa-43c6-a251-e92d07caedee",
       "ats": "ashby",
@@ -348466,7 +348352,7 @@
     {
       "uid": "ashby:1x:8065ae1f-697e-4b73-9ae2-cc55a5373991",
       "company": "1X Technologies",
-      "title": "AI Researcher - Perception",
+      "title": "AI Researcher — Perception",
       "location": "San Carlos, CA",
       "url": "https://jobs.ashbyhq.com/1x/8065ae1f-697e-4b73-9ae2-cc55a5373991",
       "ats": "ashby",
@@ -367549,7 +367435,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -367566,7 +367452,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -367583,7 +367469,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -367600,7 +367486,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -367617,7 +367503,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -367628,13 +367514,13 @@
       "location": "3 Locations",
       "url": "https://cboe.wd1.myworkdayjobs.com/en-US/External_Career_CBOE/job/Chicago-IL/Software-Engineer-Intern_R-4654",
       "ats": "workday",
-      "posted_at": "Posted 7 Days Ago",
+      "posted_at": "Posted 8 Days Ago",
       "category": "internship",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -367651,7 +367537,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T00:44:55.958309+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
@@ -372230,7 +372116,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T11:12:07.797842+00:00",
+      "last_seen": "2026-12-20T06:44:03.055864+00:00",
       "active": true,
       "backfill": true
     },
