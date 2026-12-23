@@ -1597,7 +1597,7 @@
     ],
     "first_seen": "2026-06-08T00:47:01.367572+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:point72:8236937002": {
     "uid": "greenhouse:point72:8236937002",
@@ -13524,7 +13524,7 @@
     ],
     "first_seen": "2026-06-08T00:47:01.367572+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:stripe:7230670": {
     "uid": "greenhouse:stripe:7230670",
@@ -41209,7 +41209,7 @@
     "location": "Remote - United Kingdom",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8064090",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:27:40-05:00",
+    "posted_at": "2026-12-23T10:31:33-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -47345,7 +47345,7 @@
     "location": "Remote - Ireland",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
     "ats": "greenhouse",
-    "posted_at": "2026-12-18T10:30:04-05:00",
+    "posted_at": "2026-12-23T10:30:41-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -50083,7 +50083,7 @@
     ],
     "first_seen": "2026-08-13T09:36:55.488818+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:jumptrading:7557793": {
     "uid": "greenhouse:jumptrading:7557793",
@@ -58743,7 +58743,7 @@
     ],
     "first_seen": "2026-08-27T17:01:46.134483+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:imc:4823836101": {
     "uid": "greenhouse:imc:4823836101",
@@ -66419,7 +66419,7 @@
     "location": "Remote - United States",
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8194576",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T19:17:11-05:00",
+    "posted_at": "2026-12-23T07:08:45-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -72705,7 +72705,7 @@
     ],
     "first_seen": "2026-09-21T15:11:46.468006+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:andurilindustries:5242907007": {
     "uid": "greenhouse:andurilindustries:5242907007",
@@ -78849,7 +78849,7 @@
     "location": "Remote - Singapore",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8114393",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:27:37-05:00",
+    "posted_at": "2026-12-23T10:31:36-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -79292,7 +79292,7 @@
     ],
     "first_seen": "2026-09-29T15:11:58.632274+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:stripe:8227570": {
     "uid": "greenhouse:stripe:8227570",
@@ -82620,7 +82620,7 @@
     "location": "Remote - US",
     "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
     "ats": "greenhouse",
-    "posted_at": "2026-12-16T12:23:57-05:00",
+    "posted_at": "2026-12-23T11:25:26-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -87535,14 +87535,14 @@
     "location": "London, UK",
     "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/HR-Placement-Year_R3759",
     "ats": "workday",
-    "posted_at": "Posted 19 Days Ago",
+    "posted_at": "Posted 21 Days Ago",
     "category": "internship",
     "tags": [
       "quant",
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87596,7 +87596,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87614,7 +87614,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87632,7 +87632,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87686,7 +87686,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87704,7 +87704,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87722,7 +87722,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87740,7 +87740,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87758,7 +87758,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87776,7 +87776,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87794,7 +87794,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87830,7 +87830,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87848,7 +87848,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87866,7 +87866,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87884,7 +87884,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87902,7 +87902,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87920,7 +87920,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87967,14 +87967,14 @@
     "location": "London, UK",
     "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Software-Engineer---AI_R3548",
     "ats": "workday",
-    "posted_at": "Posted 20 Days Ago",
+    "posted_at": "Posted 22 Days Ago",
     "category": "full-time",
     "tags": [
       "quant",
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -87992,7 +87992,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -88003,14 +88003,14 @@
     "location": "London, UK",
     "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/AI-Engineer_R3544",
     "ats": "workday",
-    "posted_at": "Posted Yesterday",
+    "posted_at": "Posted 3 Days Ago",
     "category": "full-time",
     "tags": [
       "quant",
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -88046,7 +88046,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -88064,7 +88064,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -88100,7 +88100,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -88154,7 +88154,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -88172,7 +88172,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -88190,7 +88190,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -88226,7 +88226,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -104078,7 +104078,7 @@
       "asset-mgmt"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -118465,7 +118465,7 @@
     "location": "3 Locations",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Nodejs--Angularjs--Java-_R1001599-1",
     "ats": "workday",
-    "posted_at": "Posted 30+ Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "bank",
@@ -120679,7 +120679,7 @@
     "location": "3 Locations",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Nodejs-Go-Angularjs-_R1001628-1",
     "ats": "workday",
-    "posted_at": "Posted 30+ Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "bank",
@@ -178771,7 +178771,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "greenhouse:cognite:4941489101": {
@@ -187508,7 +187508,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "workday:mastercard:/job/OFallon-Missouri/Software-Engineer-II_R-288896": {
@@ -190421,7 +190421,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "teamtailor:aquisexchange:25e1b678-4690-4a46-a554-31353ca690db": {
@@ -190475,7 +190475,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "workday:ig:/job/Krakw---Poland/Data-Engineer_R_17698": {
@@ -190521,14 +190521,14 @@
     "location": "London",
     "url": "https://cmcmarkets.wd3.myworkdayjobs.com/en-US/CMC_Markets_Careers/job/London/ML-Ops-Engineer_CMC5599",
     "ats": "workday",
-    "posted_at": "Posted 20 Days Ago",
+    "posted_at": "Posted 21 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -190564,7 +190564,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -190582,7 +190582,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -190600,7 +190600,7 @@
       "uk"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -190763,7 +190763,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "workday:hargreaveslansdown:/job/Welcome-Building/Software-Engineer---Investment-Growth_R9778": {
@@ -196192,14 +196192,14 @@
     "location": "Tunis",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Tunis/EVERGREEN-INTERNSHIP-TUNIS---CS-Functional-Product_JR103123",
     "ats": "workday",
-    "posted_at": "Posted 14 Days Ago",
+    "posted_at": "Posted 15 Days Ago",
     "category": "internship",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -196217,7 +196217,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -196235,7 +196235,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -196271,7 +196271,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -196318,14 +196318,14 @@
     "location": "Santiago",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Trading-Consultant-Intern_JR102706",
     "ats": "workday",
-    "posted_at": "Posted 15 Days Ago",
+    "posted_at": "Posted 16 Days Ago",
     "category": "internship",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -196390,14 +196390,14 @@
     "location": "Beirut",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Beirut/Office-365-Support-Engineer_JR103019",
     "ats": "workday",
-    "posted_at": "Posted 7 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -196415,7 +196415,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -196433,7 +196433,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -196451,7 +196451,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true,
     "backfill": true
   },
@@ -196542,7 +196542,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "personio:ohpen:2579095": {
@@ -196642,7 +196642,7 @@
     "location": "Portugal, Lisbon",
     "url": "https://jobs.ashbyhq.com/thought-machine/6e000902-bafa-4cb7-8849-57ec38170e75",
     "ats": "ashby",
-    "posted_at": "2026-09-28T11:40:07.183+00:00",
+    "posted_at": "2026-12-23T14:19:32.539+00:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -196686,7 +196686,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "ashby:thought-machine:92f38da6-3192-4cef-b88c-f05e9dcd752d": {
@@ -196714,7 +196714,7 @@
     "location": "United States, New York, New York City",
     "url": "https://jobs.ashbyhq.com/thought-machine/971d2ef1-63f8-4c80-86bb-594f4a1110d3",
     "ats": "ashby",
-    "posted_at": "2026-10-22T15:57:34.895+00:00",
+    "posted_at": "2026-12-23T11:50:29.525+00:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -196750,7 +196750,7 @@
     "location": "United Kingdom, London",
     "url": "https://jobs.ashbyhq.com/thought-machine/8a5af367-976d-40a7-aa27-ea5e6cae3136",
     "ats": "ashby",
-    "posted_at": "2026-10-30T15:44:01.562+00:00",
+    "posted_at": "2026-12-23T11:51:30.322+00:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -198079,7 +198079,7 @@
     "location": "New York",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/7939712",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T07:42:35-05:00",
+    "posted_at": "2026-12-23T09:37:43-05:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -198097,7 +198097,7 @@
     "location": "Chicago",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8142106",
     "ats": "greenhouse",
-    "posted_at": "2026-12-18T15:09:08-05:00",
+    "posted_at": "2026-12-23T09:46:03-05:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -198277,7 +198277,7 @@
     "location": "Chicago",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8210671",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T12:16:04-05:00",
+    "posted_at": "2026-12-23T09:51:52-05:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -209619,7 +209619,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "smartrecruiters:BoschGroup:744000153372868": {
@@ -214353,7 +214353,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "smartrecruiters:BoschGroup:744000148921389": {
@@ -219069,7 +219069,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "smartrecruiters:BoschGroup:744000141243660": {
@@ -219609,7 +219609,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "smartrecruiters:BoschGroup:744000139000428": {
@@ -219645,7 +219645,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "smartrecruiters:BoschGroup:744000138993755": {
@@ -219753,7 +219753,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "smartrecruiters:BoschGroup:744000138990420": {
@@ -224091,7 +224091,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "smartrecruiters:BoschGroup:744000117621707": {
@@ -224541,7 +224541,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "smartrecruiters:BoschGroup:744000112353653": {
@@ -225405,7 +225405,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "smartrecruiters:BoschGroup:744000104427271": {
@@ -233055,7 +233055,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "greenhouse:isaraerospace:4989697101": {
@@ -248769,7 +248769,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "smartrecruiters:kpn:744000150320849": {
@@ -259839,7 +259839,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "lever:blablacar:a613d792-86f2-4fdc-a6ad-065ec3a56f81": {
@@ -260259,7 +260259,7 @@
   "ashby:backmarket:a2d647bf-ab8d-48c5-8fa5-25d11fe55f54": {
     "uid": "ashby:backmarket:a2d647bf-ab8d-48c5-8fa5-25d11fe55f54",
     "company": "Back Market",
-    "title": "Seller Onboarding and Support Intern ",
+    "title": "Seller Operations & Business Development Intern",
     "location": "Paris",
     "url": "https://jobs.ashbyhq.com/backmarket/a2d647bf-ab8d-48c5-8fa5-25d11fe55f54",
     "ats": "ashby",
@@ -263544,7 +263544,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "greenhouse:purestorage:8054368": {
@@ -285213,7 +285213,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "greenhouse:starburst:5416956008": {
@@ -286515,14 +286515,14 @@
     "location": "Hybrid - Islamabad & Lahore",
     "url": "https://job-boards.greenhouse.io/gomotive/jobs/6903824002",
     "ats": "greenhouse",
-    "posted_at": "2026-12-03T15:04:28-05:00",
+    "posted_at": "2026-12-23T10:26:49-05:00",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-16T06:50:10.251421+00:00",
-    "active": false,
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true,
     "backfill": true
   },
   "greenhouse:gomotive:8240269002": {
@@ -293645,7 +293645,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "amazon:10554616": {
@@ -299867,7 +299867,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "amazon:10500481": {
@@ -300751,7 +300751,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "amazon:10499419": {
@@ -367442,7 +367442,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "oraclecloud:edbz:25017277": {
@@ -411879,7 +411879,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "oraclecloud:fa-extu-saasfaprod1:3673": {
@@ -418713,7 +418713,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "oraclecloud:edel:22748": {
@@ -429848,7 +429848,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "lever:mobileye:2c8dbb83-2f6d-4e2a-a393-770d2a27e679": {
@@ -430171,7 +430171,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "lever:mobileye:d41387e9-f9c3-4a72-8f4b-8ecfad129907": {
@@ -430188,7 +430188,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "lever:mobileye:86638ec0-b5f8-4cd5-b3f9-19b1b8932368": {
@@ -430222,7 +430222,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "lever:mobileye:c964c792-eff5-4427-a847-38144b9cd7cd": {
@@ -438418,7 +438418,7 @@
     ],
     "first_seen": "2026-10-05T09:17:11.218071+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:barclays:/job/Noida-Candor-TechSpace/FCS-Data-Scientist_JR-0000125622-1": {
     "uid": "workday:barclays:/job/Noida-Candor-TechSpace/FCS-Data-Scientist_JR-0000125622-1",
@@ -438945,7 +438945,7 @@
       "europe"
     ],
     "first_seen": "2026-10-05T09:17:11.218071+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:fnz:/job/Pune-Job-Posting-Location---India/PAM-CyberArk-Engineer_REQ-16624": {
@@ -440899,7 +440899,7 @@
       "uk"
     ],
     "first_seen": "2026-10-05T18:37:17.354026+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "greenhouse:clearstreet:8256262": {
@@ -442452,7 +442452,7 @@
     ],
     "first_seen": "2026-10-05T18:37:17.354026+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:ig:/job/Melbourne-Australia/Customer-Experience-Associate---Trading-and-Investment_R_17908": {
     "uid": "workday:ig:/job/Melbourne-Australia/Customer-Experience-Associate---Trading-and-Investment_R_17908",
@@ -444488,7 +444488,7 @@
     "location": "Karachi",
     "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8232087",
     "ats": "greenhouse",
-    "posted_at": "2026-12-14T11:36:24-05:00",
+    "posted_at": "2026-12-23T10:42:47-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -453092,7 +453092,7 @@
     "location": "Warsaw",
     "url": "https://flix.careers/job/8870130002?gh_jid=8870130002",
     "ats": "greenhouse",
-    "posted_at": "2026-12-10T03:35:52-05:00",
+    "posted_at": "2026-12-23T08:12:01-05:00",
     "category": "full-time",
     "tags": [
       "swe",
@@ -455744,7 +455744,7 @@
       "uk"
     ],
     "first_seen": "2026-10-06T19:12:11.269095+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "greenhouse:gravitonresearchcapital:8620641002": {
@@ -456703,7 +456703,7 @@
     "location": "College Park, Maryland, United States",
     "url": "https://ionq.com/job?gh_jid=6206645004",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T11:40:55-05:00",
+    "posted_at": "2026-12-23T11:49:40-05:00",
     "category": "full-time",
     "tags": [
       "quantum"
@@ -464678,8 +464678,8 @@
     "location": "Pune",
     "url": "https://careers.db.com/index.php?ac=jobad&id=70817",
     "ats": "beesite",
-    "posted_at": "2026-12-22",
-    "expires_at": "2026-12-23",
+    "posted_at": "2026-12-23",
+    "expires_at": "2026-12-24",
     "category": "full-time",
     "tags": [
       "bank",
@@ -469148,7 +469148,7 @@
     ],
     "first_seen": "2026-10-07T21:41:16.789453+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10571786": {
     "uid": "amazon:10571786",
@@ -472450,7 +472450,7 @@
     "location": "Singapore",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8212878",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T07:42:42-05:00",
+    "posted_at": "2026-12-23T09:51:38-05:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -477261,7 +477261,7 @@
     "location": "Remote - India",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:26:59-05:00",
+    "posted_at": "2026-12-23T10:30:22-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -477657,7 +477657,7 @@
     "location": "4 Locations",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Cambridge-MA/Full-Stack-Engineer-4--Python--React--AWS-_R1003263",
     "ats": "workday",
-    "posted_at": "Posted 30+ Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "bank",
@@ -477674,7 +477674,7 @@
     "location": "4 Locations",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python-AWS-_R1003312",
     "ats": "workday",
-    "posted_at": "Posted 30+ Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "bank",
@@ -488359,7 +488359,7 @@
     ],
     "first_seen": "2026-10-09T19:16:57.122952+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "workday:thales:/job/Toulouse-Basso-Cambo/Infrastructure-Product-Owner--F-H-_R0335180-1": {
@@ -501906,7 +501906,7 @@
     ],
     "first_seen": "2026-10-13T01:42:36.592368+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:voloridgeinvestmentmanagement:4449124009": {
     "uid": "greenhouse:voloridgeinvestmentmanagement:4449124009",
@@ -502534,7 +502534,7 @@
     "location": "San Francisco, California",
     "url": "https://jobs.ashbyhq.com/temporal/372eafe1-5e1d-414b-8e71-56c8b30a78dc",
     "ats": "ashby",
-    "posted_at": "2026-11-23T20:49:58.022+00:00",
+    "posted_at": "2026-12-23T15:02:04.654+00:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -504772,7 +504772,7 @@
     ],
     "first_seen": "2026-10-13T08:40:04.075056+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000155161819": {
     "uid": "smartrecruiters:BoschGroup:744000155161819",
@@ -508079,7 +508079,7 @@
       "europe"
     ],
     "first_seen": "2026-10-13T16:33:42.291434+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:peak6group:/job/Austin-TX/Enterprise-Apps-Engineer-II_JR105329": {
@@ -517060,7 +517060,7 @@
     "location": "Sydney",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8280649",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T07:42:44-05:00",
+    "posted_at": "2026-12-23T09:56:05-05:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -519171,7 +519171,7 @@
     ],
     "first_seen": "2026-10-14T15:36:19.819152+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:winton:5003627101": {
     "uid": "greenhouse:winton:5003627101",
@@ -525276,7 +525276,7 @@
     "location": "Remote - United States",
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T19:17:15-05:00",
+    "posted_at": "2026-12-23T07:08:49-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -526440,7 +526440,7 @@
     ],
     "first_seen": "2026-10-15T01:03:47.312133+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:asml:/job/Wilton-CT-USA/New-Product-Industrialization-Engineer---Optical_J-00354021": {
     "uid": "workday:asml:/job/Wilton-CT-USA/New-Product-Industrialization-Engineer---Optical_J-00354021",
@@ -527165,7 +527165,7 @@
     ],
     "first_seen": "2026-10-15T06:01:07.758351+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000155662139": {
     "uid": "smartrecruiters:BoschGroup:744000155662139",
@@ -530892,7 +530892,7 @@
     ],
     "first_seen": "2026-10-15T15:55:06.528520+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:citi:/job/Pune-Maharashtra-India/Java--Microservices-and-Oracle-PL-SQL-Developer_26998303": {
     "uid": "workday:citi:/job/Pune-Maharashtra-India/Java--Microservices-and-Oracle-PL-SQL-Developer_26998303",
@@ -531340,14 +531340,14 @@
     "location": "Santiago",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Test-Engineering-Intern_JR103328",
     "ats": "workday",
-    "posted_at": "Posted 5 Days Ago",
+    "posted_at": "Posted 6 Days Ago",
     "category": "internship",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-10-15T15:55:06.528520+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:murex:/job/Santiago/Integrations-Internship_JR103327": {
@@ -538081,14 +538081,14 @@
     "location": "US - California - San Francisco",
     "url": "https://procore.wd12.myworkdayjobs.com/en-US/Procore_External_Careers/job/US---California---San-Francisco/Staff-Software-Engineer---DroneDeploy_R0018637",
     "ats": "workday",
-    "posted_at": "Posted 2 Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-10-16T00:52:57.086775+00:00",
-    "last_seen": "2026-10-31T00:15:05.806310+00:00",
-    "active": false
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
   },
   "greenhouse:block:5427855008": {
     "uid": "greenhouse:block:5427855008",
@@ -540998,7 +540998,7 @@
     "location": "Canada",
     "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
     "ats": "greenhouse",
-    "posted_at": "2026-12-23T04:16:25-05:00",
+    "posted_at": "2026-12-23T12:01:41-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -541855,7 +541855,7 @@
     "uid": "rippling:rippling:34c9af5f-e70c-4923-95db-31524cbb665a",
     "company": "Rippling",
     "title": "Platform Solutions Consultant",
-    "location": "New York, NY",
+    "location": "Remote (United States)",
     "url": "https://ats.rippling.com/rippling/jobs/34c9af5f-e70c-4923-95db-31524cbb665a",
     "ats": "rippling",
     "posted_at": null,
@@ -548169,7 +548169,7 @@
     "uid": "rippling:rippling:86e4b180-a27e-4b86-bc80-6b7cefa2e1c9",
     "company": "Rippling",
     "title": "Software Engineer II, Backend - HR Product",
-    "location": "New York, NY",
+    "location": "Seattle, WA",
     "url": "https://ats.rippling.com/rippling/jobs/86e4b180-a27e-4b86-bc80-6b7cefa2e1c9",
     "ats": "rippling",
     "posted_at": null,
@@ -553477,7 +553477,7 @@
     ],
     "first_seen": "2026-10-19T10:28:55.543571+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:soti:/job/Kochi-India/Software-Diagnostics---Performance-Test-Engineer_R10609-1": {
     "uid": "workday:soti:/job/Kochi-India/Software-Diagnostics---Performance-Test-Engineer_R10609-1",
@@ -554906,7 +554906,7 @@
     "location": "New York",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8263972",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T07:42:44-05:00",
+    "posted_at": "2026-12-23T09:55:08-05:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -562432,7 +562432,7 @@
       "uk"
     ],
     "first_seen": "2026-10-20T05:30:24.846147+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:asml:/job/Hsinchu-Taiwan/CS---HMI-Technical-Support-Engineer---Hsinchu_J-00355492": {
@@ -564526,7 +564526,7 @@
     ],
     "first_seen": "2026-10-20T10:35:01.326242+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:abb:/job/Faridabad-Haryana-India/Field-Service-Engineer_JR00021910": {
     "uid": "workday:abb:/job/Faridabad-Haryana-India/Field-Service-Engineer_JR00021910",
@@ -588387,7 +588387,7 @@
       "uk"
     ],
     "first_seen": "2026-10-22T12:09:57.935290+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:vanguard:/job/Hyderabad-India/Quality-Assurance-Engineer--Specialist_177971": {
@@ -594722,14 +594722,14 @@
     "location": "2 Locations",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1",
     "ats": "workday",
-    "posted_at": "Posted 2 Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-10-22T17:23:57.251234+00:00",
-    "last_seen": "2026-12-13T10:41:24.788821+00:00",
-    "active": false
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
   },
   "workday:adobe:/job/Remote-California/Enterprise-Solutions-Consultant_R173030": {
     "uid": "workday:adobe:/job/Remote-California/Enterprise-Solutions-Consultant_R173030",
@@ -597053,15 +597053,15 @@
     "location": "Toronto",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Toronto/Trading-Consultant_JR103355",
     "ats": "workday",
-    "posted_at": "Posted 30+ Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-10-22T20:39:19.816833+00:00",
-    "last_seen": "2026-11-30T04:20:59.140911+00:00",
-    "active": false
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
   },
   "greenhouse:traderepublicbank:6246645003": {
     "uid": "greenhouse:traderepublicbank:6246645003",
@@ -599772,7 +599772,7 @@
     ],
     "first_seen": "2026-10-22T23:45:02.424137+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:aristanetworks:744000157230186": {
     "uid": "smartrecruiters:aristanetworks:744000157230186",
@@ -603539,7 +603539,7 @@
     ],
     "first_seen": "2026-10-23T12:56:14.245097+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "lever:shieldai:633a3038-574c-45ff-babb-7e1b8b7c6196": {
     "uid": "lever:shieldai:633a3038-574c-45ff-babb-7e1b8b7c6196",
@@ -607203,7 +607203,7 @@
       "europe"
     ],
     "first_seen": "2026-10-23T17:37:19.645454+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "ashby:mollie:48cebb11-ab36-4e25-86d3-2cee945a2a91": {
@@ -607230,7 +607230,7 @@
     "location": "India",
     "url": "https://ionq.com/job?gh_jid=6217192004",
     "ats": "greenhouse",
-    "posted_at": "2026-12-09T07:30:35-05:00",
+    "posted_at": "2026-12-23T11:49:40-05:00",
     "category": "full-time",
     "tags": [
       "quantum"
@@ -635544,7 +635544,7 @@
     ],
     "first_seen": "2026-10-27T14:43:54.760334+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "lever:palantir:9ace479e-a9e4-4610-a553-122d3831863a": {
     "uid": "lever:palantir:9ace479e-a9e4-4610-a553-122d3831863a",
@@ -640505,15 +640505,15 @@
     "location": "Plano, TX",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1004594",
     "ats": "workday",
-    "posted_at": "Posted 30+ Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "bank",
       "fintech"
     ],
     "first_seen": "2026-10-27T23:18:33.785892+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
-    "active": false
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
   },
   "workday:citi:/job/Jersey-City-New-Jersey-United-States/UI-Angular-developer---Officer_261002511": {
     "uid": "workday:citi:/job/Jersey-City-New-Jersey-United-States/UI-Angular-developer---Officer_261002511",
@@ -643970,7 +643970,7 @@
     ],
     "first_seen": "2026-10-28T02:27:20.922208+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:grab:744000158197270": {
     "uid": "smartrecruiters:grab:744000158197270",
@@ -646330,7 +646330,7 @@
     ],
     "first_seen": "2026-10-28T08:48:45.096070+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:lowes:/job/Bengaluru/Software-Engineer_JR-02569110": {
     "uid": "workday:lowes:/job/Bengaluru/Software-Engineer_JR-02569110",
@@ -646378,7 +646378,7 @@
     ],
     "first_seen": "2026-10-28T08:48:45.096070+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "eightfold:netapp:45096147": {
     "uid": "eightfold:netapp:45096147",
@@ -659441,7 +659441,7 @@
     ],
     "first_seen": "2026-10-29T13:49:01.976441+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:celonis:8067893003": {
     "uid": "greenhouse:celonis:8067893003",
@@ -672209,7 +672209,7 @@
     ],
     "first_seen": "2026-10-30T09:14:58.784654+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:genpact:/job/1401-G-India-Ph-V--STPI-Gurgaon/Developer---Application-Development-5B_JR10033202-1": {
     "uid": "workday:genpact:/job/1401-G-India-Ph-V--STPI-Gurgaon/Developer---Application-Development-5B_JR10033202-1",
@@ -672598,8 +672598,8 @@
       "quant"
     ],
     "first_seen": "2026-10-30T16:04:51.221953+00:00",
-    "last_seen": "2026-11-21T04:05:24.856310+00:00",
-    "active": false
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
   },
   "greenhouse:radixexperienced:8857316002": {
     "uid": "greenhouse:radixexperienced:8857316002",
@@ -681667,7 +681667,7 @@
     ],
     "first_seen": "2026-10-31T12:52:03.174227+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10593778": {
     "uid": "amazon:10593778",
@@ -685606,7 +685606,7 @@
     "location": "Hyderabad",
     "url": "https://higher.gs.com/roles/186503_GS_MID_CAREER",
     "ats": "gsgraphql",
-    "posted_at": "2026-12-22T10:03:26.240Z",
+    "posted_at": "2026-12-23T10:17:12.862Z",
     "category": "full-time",
     "tags": [
       "bank",
@@ -685930,7 +685930,7 @@
     "location": "New York, NY",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242",
     "ats": "workday",
-    "posted_at": "Posted 21 Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "bank",
@@ -691973,7 +691973,7 @@
     ],
     "first_seen": "2026-11-02T16:39:53.549066+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": false
+    "active": true
   },
   "workday:ncr:/job/GERMANY-VIRTUAL-DEU/Field-Service-Engineer--Nuernberg_R0156757-4": {
     "uid": "workday:ncr:/job/GERMANY-VIRTUAL-DEU/Field-Service-Engineer--Nuernberg_R0156757-4",
@@ -704563,7 +704563,7 @@
       "uk"
     ],
     "first_seen": "2026-11-03T19:39:54.922208+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "ashby:trading212:3869cbd3-5700-4a3f-b32c-ac386518ee9a": {
@@ -711370,7 +711370,7 @@
     ],
     "first_seen": "2026-11-04T06:45:16.888791+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10596122": {
     "uid": "amazon:10596122",
@@ -715282,7 +715282,7 @@
     "location": "Pune, Maharashtra, India",
     "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8346116",
     "ats": "greenhouse",
-    "posted_at": "2026-12-21T10:20:06-05:00",
+    "posted_at": "2026-12-23T10:17:45-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -727675,7 +727675,7 @@
       "uk"
     ],
     "first_seen": "2026-11-05T16:35:34.927107+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:cmcmarkets:/job/London/Trading-Application-Support-Engineer_CMC5823": {
@@ -727685,14 +727685,14 @@
     "location": "London",
     "url": "https://cmcmarkets.wd3.myworkdayjobs.com/en-US/CMC_Markets_Careers/job/London/Trading-Application-Support-Engineer_CMC5823",
     "ats": "workday",
-    "posted_at": "Posted 11 Days Ago",
+    "posted_at": "Posted 12 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
       "uk"
     ],
     "first_seen": "2026-11-05T16:35:34.927107+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:cmcmarkets:/job/Frankfurt/Working-Student---Compliance---AFC_CMC5800": {
@@ -727867,7 +727867,7 @@
     "location": "New York",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8352483",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T18:23:26-05:00",
+    "posted_at": "2026-12-23T09:59:08-05:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -728089,7 +728089,7 @@
     "location": "Bothell, Washington, United States; Boulder, Colorado, United States; College Park, Maryland, United States",
     "url": "https://ionq.com/job?gh_jid=6240483004",
     "ats": "greenhouse",
-    "posted_at": "2026-12-03T16:15:10-05:00",
+    "posted_at": "2026-12-23T11:49:40-05:00",
     "category": "full-time",
     "tags": [
       "quantum"
@@ -731563,7 +731563,7 @@
     "location": "Remote - India",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:28:05-05:00",
+    "posted_at": "2026-12-23T10:32:14-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -733369,7 +733369,7 @@
     ],
     "first_seen": "2026-11-05T22:26:07.779751+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:elastic:8349732": {
     "uid": "greenhouse:elastic:8349732",
@@ -738523,7 +738523,7 @@
     ],
     "first_seen": "2026-11-06T10:03:38.558837+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000160126673": {
     "uid": "smartrecruiters:BoschGroup:744000160126673",
@@ -754255,7 +754255,7 @@
     "location": "Madrid, Spain",
     "url": "https://job-boards.greenhouse.io/celonis/jobs/8199108003?gh_jid=8199108003",
     "ats": "greenhouse",
-    "posted_at": "2026-12-08T06:08:05-05:00",
+    "posted_at": "2026-12-23T11:00:46-05:00",
     "category": "full-time",
     "tags": [
       "ai",
@@ -754273,7 +754273,7 @@
     "location": "Madrid, Spain",
     "url": "https://job-boards.greenhouse.io/celonis/jobs/7986218003?gh_jid=7986218003",
     "ats": "greenhouse",
-    "posted_at": "2026-12-11T06:43:02-05:00",
+    "posted_at": "2026-12-23T11:01:17-05:00",
     "category": "full-time",
     "tags": [
       "ai",
@@ -756512,7 +756512,7 @@
     "location": "Tel Aviv/ Netanya, Israel",
     "url": "https://join.jfrog.com/job/?job=7275887&gh_jid=7275887",
     "ats": "greenhouse",
-    "posted_at": "2026-12-10T04:46:24-05:00",
+    "posted_at": "2026-12-23T10:30:30-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -758039,7 +758039,7 @@
     ],
     "first_seen": "2026-11-09T17:01:03.323661+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "lever:mobileye:a262af21-b179-42a9-b8e4-1b1a32eb66f4": {
     "uid": "lever:mobileye:a262af21-b179-42a9-b8e4-1b1a32eb66f4",
@@ -759532,7 +759532,7 @@
     "location": "San Francisco, New York, London",
     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4752669005",
     "ats": "greenhouse",
-    "posted_at": "2026-12-08T15:07:39-05:00",
+    "posted_at": "2026-12-23T09:55:33-05:00",
     "category": "full-time",
     "tags": [
       "ai",
@@ -759818,7 +759818,7 @@
       "europe"
     ],
     "first_seen": "2026-11-10T00:45:17.780343+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:murex:/job/Mexico/Operations-Intern-2_JR103207": {
@@ -759835,7 +759835,7 @@
       "europe"
     ],
     "first_seen": "2026-11-10T00:45:17.780343+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "ashby:upvest:936058cd-9ffe-4286-9c68-7d024111b2f7": {
@@ -760311,7 +760311,7 @@
     ],
     "first_seen": "2026-11-10T00:45:17.780343+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:contentful:8356206": {
     "uid": "greenhouse:contentful:8356206",
@@ -760328,7 +760328,7 @@
     ],
     "first_seen": "2026-11-10T00:45:17.780343+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:abb:/job/New-Berlin-Wisconsin-United-States-of-America/Process-Engineering-Intern---Summer-2027_JR00049939": {
     "uid": "workday:abb:/job/New-Berlin-Wisconsin-United-States-of-America/Process-Engineering-Intern---Summer-2027_JR00049939",
@@ -763483,7 +763483,7 @@
     ],
     "first_seen": "2026-11-10T07:52:09.000915+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000160793209": {
     "uid": "smartrecruiters:BoschGroup:744000160793209",
@@ -766356,7 +766356,7 @@
     ],
     "first_seen": "2026-11-10T15:54:47.212766+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000160905149": {
     "uid": "smartrecruiters:BoschGroup:744000160905149",
@@ -768339,7 +768339,7 @@
     ],
     "first_seen": "2026-11-10T15:54:47.212766+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:eeho:350201": {
     "uid": "oraclecloud:eeho:350201",
@@ -770915,7 +770915,7 @@
     ],
     "first_seen": "2026-11-10T21:32:40.692689+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:rollsroyce:/job/Indianapolis/Advanced-Cyber-Unit-Analyst---AI-Specialist_JR6162463": {
     "uid": "workday:rollsroyce:/job/Indianapolis/Advanced-Cyber-Unit-Analyst---AI-Specialist_JR6162463",
@@ -771660,7 +771660,7 @@
     ],
     "first_seen": "2026-11-10T21:32:40.692689+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10599519": {
     "uid": "amazon:10599519",
@@ -781769,7 +781769,7 @@
       "uk"
     ],
     "first_seen": "2026-11-11T23:12:12.419872+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:gresearch:/job/London-UK/Network-Security-Engineer--Contract-_R3729-2": {
@@ -781786,7 +781786,7 @@
       "uk"
     ],
     "first_seen": "2026-11-11T23:12:12.419872+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:gresearch:/job/London-UK/Elastic-Security-Engineer--Contract-_R3812-1": {
@@ -782274,7 +782274,7 @@
     "uid": "rippling:rippling:35f68af6-df23-45f0-a2cf-8a609a972c5c",
     "company": "Rippling",
     "title": "Security Engineer II- Infrastructure",
-    "location": "Seattle, WA",
+    "location": "San Francisco, CA",
     "url": "https://ats.rippling.com/rippling/jobs/35f68af6-df23-45f0-a2cf-8a609a972c5c",
     "ats": "rippling",
     "posted_at": null,
@@ -787783,14 +787783,14 @@
     "location": "Tel Aviv/ Netanya, Israel",
     "url": "https://join.jfrog.com/job/?job=8344440&gh_jid=8344440",
     "ats": "greenhouse",
-    "posted_at": "2026-12-10T04:46:24-05:00",
+    "posted_at": "2026-12-23T08:27:54-05:00",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-11-12T12:03:50.807180+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": false
+    "active": true
   },
   "greenhouse:fivetran:8201478003": {
     "uid": "greenhouse:fivetran:8201478003",
@@ -794058,7 +794058,7 @@
     ],
     "first_seen": "2026-11-12T20:11:27.039892+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:sec:/job/1530-FM-973-Taylor-TX-USA/Metal-Equipment-Engineer_R122171": {
     "uid": "workday:sec:/job/1530-FM-973-Taylor-TX-USA/Metal-Equipment-Engineer_R122171",
@@ -797066,7 +797066,7 @@
     "location": "Hyderabad",
     "url": "https://higher.gs.com/roles/188637_GS_EARLY_CAREER",
     "ats": "gsgraphql",
-    "posted_at": "2026-12-23T07:48:05.922Z",
+    "posted_at": "2026-12-23T10:33:42.491Z",
     "category": "full-time",
     "tags": [
       "bank",
@@ -799819,7 +799819,7 @@
     "uid": "rippling:rippling:08c74482-4cee-45df-aa56-11fe9474a473",
     "company": "Rippling",
     "title": "Implementation Specialist, Platform",
-    "location": "Berlin, Germany",
+    "location": "Dublin, Ireland",
     "url": "https://ats.rippling.com/rippling/jobs/08c74482-4cee-45df-aa56-11fe9474a473",
     "ats": "rippling",
     "posted_at": null,
@@ -819686,7 +819686,7 @@
     ],
     "first_seen": "2026-11-16T22:23:10.286740+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "eightfold:netapp:45280192": {
     "uid": "eightfold:netapp:45280192",
@@ -824009,7 +824009,7 @@
     ],
     "first_seen": "2026-11-17T13:56:56.585669+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000162032319": {
     "uid": "smartrecruiters:BoschGroup:744000162032319",
@@ -824026,7 +824026,7 @@
     ],
     "first_seen": "2026-11-17T13:56:56.585669+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000162032109": {
     "uid": "smartrecruiters:BoschGroup:744000162032109",
@@ -825057,7 +825057,7 @@
     ],
     "first_seen": "2026-11-17T13:56:56.585669+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:lucidmotors:5274906007": {
     "uid": "greenhouse:lucidmotors:5274906007",
@@ -826881,7 +826881,7 @@
     ],
     "first_seen": "2026-11-17T13:56:56.585669+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "lever:mobileye:913ec43a-f4de-4470-ac27-907240164fea": {
     "uid": "lever:mobileye:913ec43a-f4de-4470-ac27-907240164fea",
@@ -829090,7 +829090,7 @@
       "europe"
     ],
     "first_seen": "2026-11-17T21:58:28.567882+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "ashby:bitvavo:b444024d-694d-4821-a7d6-52eb81049a73": {
@@ -833307,7 +833307,7 @@
       "europe"
     ],
     "first_seen": "2026-11-18T03:18:40.521319+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "smartrecruiters:BoschGroup:744000162214189": {
@@ -835926,7 +835926,7 @@
     ],
     "first_seen": "2026-11-18T11:59:17.977791+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:raisin:5032531101": {
     "uid": "greenhouse:raisin:5032531101",
@@ -837397,7 +837397,7 @@
     ],
     "first_seen": "2026-11-18T11:59:17.977791+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:ServiceNow:744000162226349": {
     "uid": "smartrecruiters:ServiceNow:744000162226349",
@@ -837543,7 +837543,7 @@
     ],
     "first_seen": "2026-11-18T11:59:17.977791+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10603048": {
     "uid": "amazon:10603048",
@@ -839720,7 +839720,7 @@
     ],
     "first_seen": "2026-11-18T11:59:17.977791+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:WesternDigital:744000162232969": {
     "uid": "smartrecruiters:WesternDigital:744000162232969",
@@ -839842,14 +839842,14 @@
     "location": "London, UK",
     "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/OpenStack-Engineer--Contractor-_R3862",
     "ats": "workday",
-    "posted_at": "Posted 27 Days Ago",
+    "posted_at": "Posted 29 Days Ago",
     "category": "full-time",
     "tags": [
       "quant",
       "uk"
     ],
     "first_seen": "2026-11-18T20:01:34.870821+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "greenhouse:galaxydigitalservices:6265138004": {
@@ -841714,7 +841714,7 @@
       "europe"
     ],
     "first_seen": "2026-11-18T20:01:34.870821+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "greenhouse:drivewealth:8200548003": {
@@ -849481,7 +849481,7 @@
     ],
     "first_seen": "2026-11-19T09:39:26.502598+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:dyson:/job/Netherlands---Amsterdam-Office/Intern_JR39064": {
     "uid": "workday:dyson:/job/Netherlands---Amsterdam-Office/Intern_JR39064",
@@ -851750,7 +851750,7 @@
     "location": "2 Locations",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Python-Java-AWS-_R1005832-1",
     "ats": "workday",
-    "posted_at": "Posted 30+ Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "bank",
@@ -855144,7 +855144,7 @@
     ],
     "first_seen": "2026-11-19T18:43:28.290471+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:salesforce:/job/Sweden---Stockholm/Deployment-Strategist----Sweden_JR368893": {
     "uid": "workday:salesforce:/job/Sweden---Stockholm/Deployment-Strategist----Sweden_JR368893",
@@ -856993,13 +856993,13 @@
     "location": "2 Locations",
     "url": "https://athenahealth.wd1.myworkdayjobs.com/en-US/External/job/Remote---MA/Salesforce-AI-Engineer--Agentforce_R15682",
     "ats": "workday",
-    "posted_at": "Posted 24 Days Ago",
+    "posted_at": "Posted 30+ Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-11-19T18:43:28.290471+00:00",
-    "last_seen": "2026-12-13T10:41:24.788821+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:ciena:/job/Pune/Security-Engineer_R032141": {
@@ -866504,7 +866504,7 @@
     ],
     "first_seen": "2026-11-20T17:03:23.635274+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10610150": {
     "uid": "amazon:10610150",
@@ -867688,7 +867688,7 @@
     ],
     "first_seen": "2026-11-20T17:03:23.635274+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:airbnb:8406333": {
     "uid": "greenhouse:airbnb:8406333",
@@ -869133,7 +869133,7 @@
     "location": "College Park, Maryland, United States",
     "url": "https://ionq.com/job?gh_jid=6134839004",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T11:38:36-05:00",
+    "posted_at": "2026-12-23T11:49:40-05:00",
     "category": "full-time",
     "tags": [
       "quantum"
@@ -869149,7 +869149,7 @@
     "location": "Louisville, Colorado, United States",
     "url": "https://ionq.com/job?gh_jid=6236376004",
     "ats": "greenhouse",
-    "posted_at": "2026-12-14T09:55:36-05:00",
+    "posted_at": "2026-12-23T11:49:40-05:00",
     "category": "full-time",
     "tags": [
       "quantum"
@@ -871617,7 +871617,7 @@
     "location": "Remote - Colombia",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8406763",
     "ats": "greenhouse",
-    "posted_at": "2026-12-21T10:26:58-05:00",
+    "posted_at": "2026-12-23T10:27:14-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -879041,7 +879041,7 @@
     "location": "London",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8405650",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T07:42:50-05:00",
+    "posted_at": "2026-12-23T10:02:52-05:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -879058,7 +879058,7 @@
     "location": "Mexico City",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8393368",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T07:42:49-05:00",
+    "posted_at": "2026-12-23T10:02:28-05:00",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -883409,13 +883409,13 @@
     "location": "2 Locations",
     "url": "https://athenahealth.wd1.myworkdayjobs.com/en-US/External/job/Remote---MA/Associate-Application-Security-Engineer_R15689",
     "ats": "workday",
-    "posted_at": "Posted 20 Days Ago",
+    "posted_at": "Posted 30 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-11-23T20:40:56.706695+00:00",
-    "last_seen": "2026-12-13T10:41:24.788821+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:ciena:/job/Ottawa/Optical-Engineer---New-Grad_R032146": {
@@ -885185,7 +885185,7 @@
     "location": "Remote - Canada",
     "url": "https://www.samsara.com/company/careers/roles/8412814?gh_jid=8412814",
     "ats": "greenhouse",
-    "posted_at": "2026-12-16T12:23:57-05:00",
+    "posted_at": "2026-12-23T11:26:09-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -886934,14 +886934,14 @@
     "location": "London, UK",
     "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883",
     "ats": "workday",
-    "posted_at": "Posted 26 Days Ago",
+    "posted_at": "Posted 28 Days Ago",
     "category": "internship",
     "tags": [
       "quant",
       "uk"
     ],
     "first_seen": "2026-11-24T16:02:09.304104+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "ashby:voleon:98a23a0d-660f-4f57-b887-27b0411f8a67": {
@@ -888643,14 +888643,14 @@
     "location": "Santiago",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Risk-Consultant_JR103431",
     "ats": "workday",
-    "posted_at": "Posted 5 Days Ago",
+    "posted_at": "Posted 6 Days Ago",
     "category": "internship",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-11-24T16:02:09.304104+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:murex:/job/Tokyo/Technical-Support-Engineer---SaaS---DevOps--_JR103449": {
@@ -888660,14 +888660,14 @@
     "location": "Tokyo",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Tokyo/Technical-Support-Engineer---SaaS---DevOps--_JR103449",
     "ats": "workday",
-    "posted_at": "Posted 28 Days Ago",
+    "posted_at": "Posted 29 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-11-24T16:02:09.304104+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "greenhouse:traderepublicbank:8215182003": {
@@ -902634,14 +902634,14 @@
     "location": "Paris",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/Software-Engineer-C--_JR103439",
     "ats": "workday",
-    "posted_at": "Posted 27 Days Ago",
+    "posted_at": "Posted 28 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-11-25T19:28:33.876852+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:fnz:/job/Pune-Job-Posting-Location---India/AppSec-and-AI-Pen-Tester_REQ-17653": {
@@ -903576,7 +903576,7 @@
     ],
     "first_seen": "2026-11-25T19:28:33.876852+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:flix:8725185002": {
     "uid": "greenhouse:flix:8725185002",
@@ -903593,7 +903593,7 @@
     ],
     "first_seen": "2026-11-25T19:28:33.876852+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:flix:8931531002": {
     "uid": "greenhouse:flix:8931531002",
@@ -913019,7 +913019,7 @@
     ],
     "first_seen": "2026-11-26T20:19:17.112460+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000163852510": {
     "uid": "smartrecruiters:BoschGroup:744000163852510",
@@ -913791,7 +913791,7 @@
     ],
     "first_seen": "2026-11-26T20:19:17.112460+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:lucidmotors:5306687007": {
     "uid": "greenhouse:lucidmotors:5306687007",
@@ -918182,14 +918182,14 @@
     "location": "London, UK",
     "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Contract-Software-Engineer---TAG_R3560",
     "ats": "workday",
-    "posted_at": "Posted 24 Days Ago",
+    "posted_at": "Posted 26 Days Ago",
     "category": "full-time",
     "tags": [
       "quant",
       "uk"
     ],
     "first_seen": "2026-11-27T20:26:28.758567+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:vanguard:/job/Manchester-United-Kingdom/AI-Engineer--Operations-Technology_184197-2": {
@@ -921241,14 +921241,14 @@
     "location": "Singapore",
     "url": "https://cmcmarkets.wd3.myworkdayjobs.com/en-US/CMC_Markets_Careers/job/Singapore/Finance-Intern_CMC5912",
     "ats": "workday",
-    "posted_at": "Posted 22 Days Ago",
+    "posted_at": "Posted 23 Days Ago",
     "category": "internship",
     "tags": [
       "fintech",
       "uk"
     ],
     "first_seen": "2026-11-29T17:00:31.989946+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "greenhouse:payoneer:8419266": {
@@ -923106,11 +923106,11 @@
   "greenhouse:quberesearchandtechnologies:8964966002": {
     "uid": "greenhouse:quberesearchandtechnologies:8964966002",
     "company": "Qube Research & Technologies",
-    "title": "Post Trade Support Engineer ",
+    "title": "Post-Trade IT Application Support Engineer",
     "location": "New York",
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964966002",
     "ats": "greenhouse",
-    "posted_at": "2026-11-30T06:33:51-05:00",
+    "posted_at": "2026-12-23T05:45:21-05:00",
     "category": "full-time",
     "tags": [
       "quant",
@@ -925283,7 +925283,7 @@
     ],
     "first_seen": "2026-11-30T15:53:25.271802+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000164265054": {
     "uid": "smartrecruiters:BoschGroup:744000164265054",
@@ -938008,7 +938008,7 @@
     ],
     "first_seen": "2026-12-02T03:12:36.769893+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:bitpanda:5055922101": {
     "uid": "greenhouse:bitpanda:5055922101",
@@ -938052,15 +938052,15 @@
     "location": "Luxembourg",
     "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5055215101",
     "ats": "greenhouse",
-    "posted_at": "2026-12-01T12:22:08-05:00",
+    "posted_at": "2026-12-23T08:39:32-05:00",
     "category": "full-time",
     "tags": [
       "fintech",
       "uk"
     ],
     "first_seen": "2026-12-02T03:12:36.769893+00:00",
-    "last_seen": "2026-12-11T00:49:17.224494+00:00",
-    "active": false
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
   },
   "greenhouse:ebury:5055914101": {
     "uid": "greenhouse:ebury:5055914101",
@@ -938077,7 +938077,7 @@
     ],
     "first_seen": "2026-12-02T03:12:36.769893+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:ebury:5055305101": {
     "uid": "greenhouse:ebury:5055305101",
@@ -941822,7 +941822,7 @@
     "location": "Remote - India",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:25:45-05:00",
+    "posted_at": "2026-12-23T10:28:40-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -944844,7 +944844,7 @@
     "location": "Remote - United States",
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T19:17:14-05:00",
+    "posted_at": "2026-12-23T07:08:49-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -948008,11 +948008,11 @@
   "greenhouse:celonis:8104007003": {
     "uid": "greenhouse:celonis:8104007003",
     "company": "Celonis",
-    "title": "Demo Engineer",
+    "title": "Demo Strategist",
     "location": "Madrid, Spain",
     "url": "https://job-boards.greenhouse.io/celonis/jobs/8104007003?gh_jid=8104007003",
     "ats": "greenhouse",
-    "posted_at": "2026-12-13T08:34:59-05:00",
+    "posted_at": "2026-12-23T07:18:31-05:00",
     "category": "full-time",
     "tags": [
       "ai",
@@ -948509,7 +948509,7 @@
     ],
     "first_seen": "2026-12-04T03:41:37.029143+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000165043534": {
     "uid": "smartrecruiters:BoschGroup:744000165043534",
@@ -948985,7 +948985,7 @@
     ],
     "first_seen": "2026-12-04T03:41:37.029143+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000164948979": {
     "uid": "smartrecruiters:BoschGroup:744000164948979",
@@ -953569,7 +953569,7 @@
   "oraclecloud:ibqbjb:163043": {
     "uid": "oraclecloud:ibqbjb:163043",
     "company": "Honeywell",
-    "title": "Tech Support Specialist - Intern (m/f/d)",
+    "title": "Intern - Tech Support Specialist (m/f/d)",
     "location": "Bucuresti, Bucuresti, Romania",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163043",
     "ats": "oraclecloud",
@@ -954909,7 +954909,7 @@
     ],
     "first_seen": "2026-12-04T21:43:34.346690+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:rocketlab:8225808003": {
     "uid": "greenhouse:rocketlab:8225808003",
@@ -959791,7 +959791,7 @@
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210812517": {
     "uid": "oraclecloud:jpmc:210812517",
@@ -959807,7 +959807,7 @@
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210814290": {
     "uid": "oraclecloud:jpmc:210814290",
@@ -959839,7 +959839,7 @@
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210814704": {
     "uid": "oraclecloud:jpmc:210814704",
@@ -960559,14 +960559,14 @@
     "location": "Santiago",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Technical-Consultant-Intern_JR103481-1",
     "ats": "workday",
-    "posted_at": "Posted 18 Days Ago",
+    "posted_at": "Posted 19 Days Ago",
     "category": "internship",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:murex:/job/Santiago/DevOps-Consultant_JR102385": {
@@ -960576,14 +960576,14 @@
     "location": "Santiago",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/DevOps-Consultant_JR102385",
     "ats": "workday",
-    "posted_at": "Posted 18 Days Ago",
+    "posted_at": "Posted 19 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:murex:/job/Santiago/Finance-Intern--Capital-Markets-_JR103477": {
@@ -960593,14 +960593,14 @@
     "location": "Santiago",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Finance-Intern--Capital-Markets-_JR103477",
     "ats": "workday",
-    "posted_at": "Posted 18 Days Ago",
+    "posted_at": "Posted 19 Days Ago",
     "category": "internship",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:murex:/job/Paris/INTERNSHIP-BAC-4-5----Analyste-RSE-en-entreprise---Bilan-Carbone_JR103472": {
@@ -960610,14 +960610,14 @@
     "location": "Paris",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/INTERNSHIP-BAC-4-5----Analyste-RSE-en-entreprise---Bilan-Carbone_JR103472",
     "ats": "workday",
-    "posted_at": "Posted 20 Days Ago",
+    "posted_at": "Posted 21 Days Ago",
     "category": "internship",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "greenhouse:ebury:5060011101": {
@@ -961264,7 +961264,7 @@
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "lever:octoenergy:78a63205-7bbe-49c1-96c2-4f98af90024e": {
     "uid": "lever:octoenergy:78a63205-7bbe-49c1-96c2-4f98af90024e",
@@ -962234,7 +962234,7 @@
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10622197": {
     "uid": "amazon:10622197",
@@ -962330,7 +962330,7 @@
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10622182": {
     "uid": "amazon:10622182",
@@ -965282,7 +965282,7 @@
     ],
     "first_seen": "2026-12-08T19:52:21.382395+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210810413": {
     "uid": "oraclecloud:jpmc:210810413",
@@ -966256,7 +966256,7 @@
     ],
     "first_seen": "2026-12-08T19:52:21.382395+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000165939349": {
     "uid": "smartrecruiters:BoschGroup:744000165939349",
@@ -966324,7 +966324,7 @@
     ],
     "first_seen": "2026-12-08T19:52:21.382395+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000165936819": {
     "uid": "smartrecruiters:BoschGroup:744000165936819",
@@ -966358,7 +966358,7 @@
     ],
     "first_seen": "2026-12-08T19:52:21.382395+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000165935829": {
     "uid": "smartrecruiters:BoschGroup:744000165935829",
@@ -969205,7 +969205,7 @@
     ],
     "first_seen": "2026-12-09T04:24:20.673224+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000166116949": {
     "uid": "smartrecruiters:BoschGroup:744000166116949",
@@ -969572,7 +969572,7 @@
     "location": "Remote, Poland",
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955478002",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T11:46:54-05:00",
+    "posted_at": "2026-12-23T10:37:31-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -971740,7 +971740,7 @@
     "location": "Louisville, Colorado, United States",
     "url": "https://ionq.com/job?gh_jid=6284037004",
     "ats": "greenhouse",
-    "posted_at": "2026-12-14T09:42:33-05:00",
+    "posted_at": "2026-12-23T11:49:40-05:00",
     "category": "full-time",
     "tags": [
       "quantum"
@@ -977325,7 +977325,7 @@
     ],
     "first_seen": "2026-12-11T00:49:17.224494+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "avature:careers.twosigma.com:14447": {
     "uid": "avature:careers.twosigma.com:14447",
@@ -977341,7 +977341,7 @@
     ],
     "first_seen": "2026-12-11T00:49:17.224494+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "avature:careers.twosigma.com:14448": {
     "uid": "avature:careers.twosigma.com:14448",
@@ -977357,7 +977357,7 @@
     ],
     "first_seen": "2026-12-11T00:49:17.224494+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "ashby:voleon:b1fbc357-5aa5-4e82-a967-1c1ed778ba58": {
     "uid": "ashby:voleon:b1fbc357-5aa5-4e82-a967-1c1ed778ba58",
@@ -979886,14 +979886,14 @@
     "location": "France - Paris",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Specialist-Solution-Engineer---Agentforce-Operations_JR370447",
     "ats": "workday",
-    "posted_at": "Posted 11 Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-12-11T00:49:17.224494+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
-    "active": false
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
   },
   "amazon:10626419": {
     "uid": "amazon:10626419",
@@ -982231,7 +982231,7 @@
     "location": "Oxford, England, United Kingdom",
     "url": "https://ionq.com/job?gh_jid=6278302004",
     "ats": "greenhouse",
-    "posted_at": "2026-12-11T05:04:51-05:00",
+    "posted_at": "2026-12-23T11:49:40-05:00",
     "category": "full-time",
     "tags": [
       "quantum"
@@ -983983,7 +983983,7 @@
     "location": "Remote - United Kingdom",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8437959",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:25:26-05:00",
+    "posted_at": "2026-12-23T10:25:52-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -983999,7 +983999,7 @@
     "location": "Remote - Japan",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8469228",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:24:28-05:00",
+    "posted_at": "2026-12-23T10:24:28-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -985518,7 +985518,7 @@
     "location": "Seattle",
     "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049",
     "ats": "greenhouse",
-    "posted_at": "2026-12-11T16:26:13-05:00",
+    "posted_at": "2026-12-23T10:42:49-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -985534,7 +985534,7 @@
     "location": "San Francisco",
     "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045",
     "ats": "greenhouse",
-    "posted_at": "2026-12-11T16:24:29-05:00",
+    "posted_at": "2026-12-23T10:42:48-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -985550,7 +985550,7 @@
     "location": "Austin",
     "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046",
     "ats": "greenhouse",
-    "posted_at": "2026-12-11T16:24:57-05:00",
+    "posted_at": "2026-12-23T10:42:49-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -985566,7 +985566,7 @@
     "location": "Boston",
     "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351047",
     "ats": "greenhouse",
-    "posted_at": "2026-12-11T16:25:17-05:00",
+    "posted_at": "2026-12-23T10:42:48-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -985582,7 +985582,7 @@
     "location": "Denver",
     "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351048",
     "ats": "greenhouse",
-    "posted_at": "2026-12-11T16:25:43-05:00",
+    "posted_at": "2026-12-23T10:42:48-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -986876,7 +986876,7 @@
     ],
     "first_seen": "2026-12-13T10:41:24.788821+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10627520": {
     "uid": "amazon:10627520",
@@ -989076,14 +989076,14 @@
     "location": "India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)",
     "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Software-Engineer---AI-Foundry-Data-Foundation-Knowledge-Services_R34094",
     "ats": "workday",
-    "posted_at": "Posted 5 Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "fintech"
     ],
     "first_seen": "2026-12-14T17:45:02.014274+00:00",
-    "last_seen": "2026-12-21T00:00:24.672357+00:00",
-    "active": false
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
   },
   "workday:factset:/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst---Funds-Metadata_R33729": {
     "uid": "workday:factset:/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst---Funds-Metadata_R33729",
@@ -989208,7 +989208,7 @@
     "location": "College Park, Maryland, United States",
     "url": "https://ionq.com/job?gh_jid=6288683004",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T11:32:00-05:00",
+    "posted_at": "2026-12-23T11:49:40-05:00",
     "category": "full-time",
     "tags": [
       "quantum"
@@ -990484,7 +990484,7 @@
     "location": "Hyderabad",
     "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8096333",
     "ats": "greenhouse",
-    "posted_at": "2026-12-14T06:42:39-05:00",
+    "posted_at": "2026-12-23T10:42:45-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -990500,7 +990500,7 @@
     "location": "Hyderabad",
     "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8325573",
     "ats": "greenhouse",
-    "posted_at": "2026-12-14T06:36:47-05:00",
+    "posted_at": "2026-12-23T10:42:48-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -991172,7 +991172,7 @@
     "location": "Remote - India",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:24:12-05:00",
+    "posted_at": "2026-12-23T10:24:07-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -991611,7 +991611,7 @@
     ],
     "first_seen": "2026-12-14T17:45:02.014274+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "lever:mobileye:19f2bd7b-2a34-416f-8e04-cdee78e84d55": {
     "uid": "lever:mobileye:19f2bd7b-2a34-416f-8e04-cdee78e84d55",
@@ -994777,7 +994777,7 @@
     "location": "Hyderabad",
     "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=7761087",
     "ats": "greenhouse",
-    "posted_at": "2026-12-15T18:01:24-05:00",
+    "posted_at": "2026-12-23T10:42:42-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -995184,7 +995184,7 @@
     ],
     "first_seen": "2026-12-15T13:32:41.891197+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10628145": {
     "uid": "amazon:10628145",
@@ -995584,7 +995584,7 @@
     ],
     "first_seen": "2026-12-15T13:32:41.891197+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10629028": {
     "uid": "amazon:10629028",
@@ -997779,10 +997779,10 @@
     "uid": "greenhouse:riverlane:5079527101",
     "company": "Riverlane",
     "title": "FPGA Engineer ",
-    "location": "Boston, US",
+    "location": "Boston, MA",
     "url": "https://www.riverlane.com/jobs?gh_jid=5079527101#vacancies",
     "ats": "greenhouse",
-    "posted_at": "2026-12-15T11:06:04-05:00",
+    "posted_at": "2026-12-23T10:18:51-05:00",
     "category": "full-time",
     "tags": [
       "quantum",
@@ -998448,18 +998448,18 @@
   "greenhouse:andurilindustries:5327483007": {
     "uid": "greenhouse:andurilindustries:5327483007",
     "company": "Anduril",
-    "title": "Camera Test Engineer",
+    "title": "Electro Optical Test Engineer",
     "location": "Waltham, Massachusetts, United States",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327483007?gh_jid=5327483007",
     "ats": "greenhouse",
-    "posted_at": "2026-12-15T16:55:05-05:00",
+    "posted_at": "2026-12-23T10:23:52-05:00",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-12-16T06:50:10.251421+00:00",
-    "last_seen": "2026-12-17T03:49:46.521549+00:00",
-    "active": false
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
   },
   "greenhouse:andurilindustries:5297008007": {
     "uid": "greenhouse:andurilindustries:5297008007",
@@ -999056,11 +999056,11 @@
   "workday:salesforce:/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149": {
     "uid": "workday:salesforce:/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
     "company": "Salesforce",
-    "title": "Offensive AI Security Researcher",
+    "title": "Offensive Security Researcher",
     "location": "Israel - Tel Aviv",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
     "ats": "workday",
-    "posted_at": "Posted 8 Days Ago",
+    "posted_at": "Posted Today",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1000532,7 +1000532,7 @@
     "location": "Remote - Colombia",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8435213",
     "ats": "greenhouse",
-    "posted_at": "2026-12-21T10:25:31-05:00",
+    "posted_at": "2026-12-23T10:26:13-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1002049,7 +1002049,7 @@
     ],
     "first_seen": "2026-12-16T17:39:49.964435+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000167416569": {
     "uid": "smartrecruiters:BoschGroup:744000167416569",
@@ -1003214,7 +1003214,7 @@
     ],
     "first_seen": "2026-12-16T17:39:49.964435+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10630855": {
     "uid": "amazon:10630855",
@@ -1003326,7 +1003326,7 @@
     ],
     "first_seen": "2026-12-16T17:39:49.964435+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10630642": {
     "uid": "amazon:10630642",
@@ -1003687,7 +1003687,7 @@
     "location": "Australia; Australia",
     "url": "https://job-boards.greenhouse.io/axon/jobs/7836782003",
     "ats": "greenhouse",
-    "posted_at": "2026-12-17T10:42:43-05:00",
+    "posted_at": "2026-12-23T11:46:42-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1003735,7 +1003735,7 @@
     "location": "Remote - India",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:24:42-05:00",
+    "posted_at": "2026-12-23T10:24:45-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1003902,7 +1003902,7 @@
     ],
     "first_seen": "2026-12-16T17:39:49.964435+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:genpact:/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Engineer--Testing---QA-4A_JR10041257": {
     "uid": "workday:genpact:/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Engineer--Testing---QA-4A_JR10041257",
@@ -1005439,7 +1005439,7 @@
     ],
     "first_seen": "2026-12-16T23:37:53.037519+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:salesforce:/job/Illinois---Remote/Specialist-Solution-Engineer-6_JR372415": {
     "uid": "workday:salesforce:/job/Illinois---Remote/Specialist-Solution-Engineer-6_JR372415",
@@ -1005455,7 +1005455,7 @@
     ],
     "first_seen": "2026-12-16T23:37:53.037519+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:salesforce:/job/Germany---Berlin/Software-Engineering-LMTS_JR372544": {
     "uid": "workday:salesforce:/job/Germany---Berlin/Software-Engineering-LMTS_JR372544",
@@ -1006954,7 +1006954,7 @@
     "location": "Remote - Japan; Remote - Singapore",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8494645",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:24:45-05:00",
+    "posted_at": "2026-12-23T10:24:48-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1008300,7 +1008300,7 @@
     ],
     "first_seen": "2026-12-17T10:40:35.316123+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:WesternDigital:744000167618869": {
     "uid": "smartrecruiters:WesternDigital:744000167618869",
@@ -1008438,7 +1008438,7 @@
     ],
     "first_seen": "2026-12-17T16:59:28.438118+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "gsgraphql:189785_GS_MID_CAREER": {
     "uid": "gsgraphql:189785_GS_MID_CAREER",
@@ -1009038,7 +1009038,7 @@
     ],
     "first_seen": "2026-12-17T16:59:28.438118+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000167658299": {
     "uid": "smartrecruiters:BoschGroup:744000167658299",
@@ -1009140,7 +1009140,7 @@
     ],
     "first_seen": "2026-12-17T16:59:28.438118+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:fa-evmr-saasfaprod1:42360": {
     "uid": "oraclecloud:fa-evmr-saasfaprod1:42360",
@@ -1012348,14 +1012348,14 @@
     "location": "London, UK",
     "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
     "ats": "workday",
-    "posted_at": "Posted 4 Days Ago",
+    "posted_at": "Posted 6 Days Ago",
     "category": "internship",
     "tags": [
       "quant",
       "uk"
     ],
     "first_seen": "2026-12-18T05:40:57.871725+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:gresearch:/job/London-UK/Machine-Learning-Performance-Engineer_R3366-5": {
@@ -1012365,14 +1012365,14 @@
     "location": "London, UK",
     "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Machine-Learning-Performance-Engineer_R3366-5",
     "ats": "workday",
-    "posted_at": "Posted 7 Days Ago",
+    "posted_at": "Posted 9 Days Ago",
     "category": "full-time",
     "tags": [
       "quant",
       "uk"
     ],
     "first_seen": "2026-12-18T05:40:57.871725+00:00",
-    "last_seen": "2026-12-21T22:09:02.252489+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "oraclecloud:egug:26018335": {
@@ -1017658,7 +1017658,7 @@
     "location": "Remote - Estonia",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8494651",
     "ats": "greenhouse",
-    "posted_at": "2026-12-18T15:25:02-05:00",
+    "posted_at": "2026-12-23T10:24:59-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1017674,7 +1017674,7 @@
     "location": "Remote - Ireland",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8494647",
     "ats": "greenhouse",
-    "posted_at": "2026-12-18T15:26:32-05:00",
+    "posted_at": "2026-12-23T10:24:56-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1018444,7 +1018444,7 @@
     "location": "Remote - US",
     "url": "https://lattice.com/job?gh_jid=8979936002",
     "ats": "greenhouse",
-    "posted_at": "2026-12-21T10:18:51-05:00",
+    "posted_at": "2026-12-23T10:48:51-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1018515,7 +1018515,7 @@
     ],
     "first_seen": "2026-12-19T00:44:55.958309+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:salesforce:/job/California---San-Francisco/Software-Engineering-LMTS_JR373317": {
     "uid": "workday:salesforce:/job/California---San-Francisco/Software-Engineering-LMTS_JR373317",
@@ -1019736,7 +1019736,7 @@
     ],
     "first_seen": "2026-12-19T11:12:07.797842+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:jpmc:210797528": {
     "uid": "oraclecloud:jpmc:210797528",
@@ -1021891,14 +1021891,14 @@
     "location": "Nashville, TN, United States",
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594",
     "ats": "oraclecloud",
-    "posted_at": "2026-12-17",
+    "posted_at": "2026-12-23",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-12-20T12:56:41.163028+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
-    "active": false
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
   },
   "greenhouse:moloco:8235022003": {
     "uid": "greenhouse:moloco:8235022003",
@@ -1022576,7 +1022576,7 @@
     ],
     "first_seen": "2026-12-21T14:10:17.195117+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "eightfold:mlp:755960441829": {
     "uid": "eightfold:mlp:755960441829",
@@ -1023418,7 +1023418,7 @@
     ],
     "first_seen": "2026-12-21T14:10:17.195117+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:deliveryhero:744000168219159": {
     "uid": "smartrecruiters:deliveryhero:744000168219159",
@@ -1025635,7 +1025635,7 @@
   "oraclecloud:eeho:354953": {
     "uid": "oraclecloud:eeho:354953",
     "company": "Oracle",
-    "title": "Oracle Heath Business Support Intern",
+    "title": "Oracle Health Business Support Intern",
     "location": "LONDON, United Kingdom",
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354953",
     "ats": "oraclecloud",
@@ -1025651,7 +1025651,7 @@
   "oraclecloud:eeho:354951": {
     "uid": "oraclecloud:eeho:354951",
     "company": "Oracle",
-    "title": "Oracle Heath Business Support Intern",
+    "title": "Oracle Health Business Support Intern",
     "location": "LONDON, United Kingdom",
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354951",
     "ats": "oraclecloud",
@@ -1025895,7 +1025895,7 @@
     "location": "Remote - United Kingdom",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8507111",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:24:38-05:00",
+    "posted_at": "2026-12-23T10:24:42-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1026616,7 +1026616,7 @@
     ],
     "first_seen": "2026-12-22T03:23:16.516983+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "avature:synopsys.avature.net:20187": {
     "uid": "avature:synopsys.avature.net:20187",
@@ -1027076,7 +1027076,7 @@
     ],
     "first_seen": "2026-12-22T10:33:34.534974+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "smartrecruiters:BoschGroup:744000168461099": {
     "uid": "smartrecruiters:BoschGroup:744000168461099",
@@ -1027289,7 +1027289,7 @@
     "location": "Taipei, Taiwan",
     "url": "https://job-boards.greenhouse.io/verkada/jobs/5331169007",
     "ats": "greenhouse",
-    "posted_at": "2026-12-23T01:57:08-05:00",
+    "posted_at": "2026-12-23T04:54:05-05:00",
     "category": "internship",
     "tags": [
       "swe"
@@ -1027504,7 +1027504,7 @@
     ],
     "first_seen": "2026-12-22T10:33:34.534974+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "workday:genpact:/job/1401-G-India-Ph-V--STPI-Gurgaon/Engineer--Application-Development-4A_JR10042424": {
     "uid": "workday:genpact:/job/1401-G-India-Ph-V--STPI-Gurgaon/Engineer--Application-Development-4A_JR10042424",
@@ -1027988,11 +1027988,11 @@
   "oraclecloud:jpmc:210818680": {
     "uid": "oraclecloud:jpmc:210818680",
     "company": "J.P. Morgan",
-    "title": "Software Engineer III - Associate - AI/ML Platform",
+    "title": "Software Engineer III - Associate - AI/ML Platform - London, UK",
     "location": "LONDON, LONDON, United Kingdom",
     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818680",
     "ats": "oraclecloud",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-23",
     "category": "full-time",
     "tags": [
       "bank"
@@ -1028808,7 +1028808,7 @@
     ],
     "first_seen": "2026-12-22T17:45:54.962783+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:boxinc:8508847": {
     "uid": "greenhouse:boxinc:8508847",
@@ -1029213,11 +1029213,11 @@
   "greenhouse:mongodb:8306658": {
     "uid": "greenhouse:mongodb:8306658",
     "company": "MongoDB",
-    "title": "Software Engineer 3",
+    "title": "Software Engineer 3, Search Developer and Agentic Experience",
     "location": "Dublin, Ireland",
     "url": "https://www.mongodb.com/careers/job/?gh_jid=8306658",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T09:28:14-05:00",
+    "posted_at": "2026-12-23T04:45:50-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1029233,7 +1029233,7 @@
     "location": "Remote - United Kingdom",
     "url": "https://job-boards.greenhouse.io/twilio/jobs/8494658",
     "ats": "greenhouse",
-    "posted_at": "2026-12-22T10:25:04-05:00",
+    "posted_at": "2026-12-23T10:25:06-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -1029492,14 +1029492,14 @@
     "location": "Sydney",
     "url": "https://cmcmarkets.wd3.myworkdayjobs.com/en-US/CMC_Markets_Careers/job/Sydney/Trading-Application-Support-Engineer_CMC5885",
     "ats": "workday",
-    "posted_at": "Posted 11 Days Ago",
+    "posted_at": "Posted 12 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
       "uk"
     ],
     "first_seen": "2026-12-22T22:36:09.362318+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:murex:/job/Paris/INTERNSHIP---Production-Architecture-Consultant_JR103514": {
@@ -1029509,14 +1029509,14 @@
     "location": "Paris",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/INTERNSHIP---Production-Architecture-Consultant_JR103514",
     "ats": "workday",
-    "posted_at": "Posted 5 Days Ago",
+    "posted_at": "Posted 6 Days Ago",
     "category": "internship",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-12-22T22:36:09.362318+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:murex:/job/Beirut/MX3-DevOps-Engineer_JR103486": {
@@ -1029526,14 +1029526,14 @@
     "location": "Beirut",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Beirut/MX3-DevOps-Engineer_JR103486",
     "ats": "workday",
-    "posted_at": "Posted 7 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-12-22T22:36:09.362318+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "workday:murex:/job/Paris/INTERNSHIP-2027---Software-Engineer-Java_JR103478": {
@@ -1029543,14 +1029543,14 @@
     "location": "Paris",
     "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/INTERNSHIP-2027---Software-Engineer-Java_JR103478",
     "ats": "workday",
-    "posted_at": "Posted 14 Days Ago",
+    "posted_at": "Posted 15 Days Ago",
     "category": "internship",
     "tags": [
       "fintech",
       "europe"
     ],
     "first_seen": "2026-12-22T22:36:09.362318+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   },
   "greenhouse:oportun:4766359005": {
@@ -1031084,7 +1031084,7 @@
     ],
     "first_seen": "2026-12-23T02:59:04.876233+00:00",
     "last_seen": "2026-12-23T02:59:04.876233+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:edel:25498": {
     "uid": "oraclecloud:edel:25498",
@@ -1031728,7 +1031728,7 @@
     ],
     "first_seen": "2026-12-23T09:36:59.060500+00:00",
     "last_seen": "2026-12-23T09:36:59.060500+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:eeho:354912": {
     "uid": "oraclecloud:eeho:354912",
@@ -1031904,6 +1031904,1308 @@
     ],
     "first_seen": "2026-12-23T09:36:59.060500+00:00",
     "last_seen": "2026-12-23T09:36:59.060500+00:00",
+    "active": false
+  },
+  "greenhouse:imc:5087619101": {
+    "uid": "greenhouse:imc:5087619101",
+    "company": "IMC Trading",
+    "title": "Network Engineer",
+    "location": "Amsterdam, Netherlands",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5087619101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T06:31:14-05:00",
+    "category": "full-time",
+    "tags": [
+      "quant",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:imc:5087344101": {
+    "uid": "greenhouse:imc:5087344101",
+    "company": "IMC Trading",
+    "title": "Operations Engineer",
+    "location": "New York, United States",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5087344101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T11:49:42-05:00",
+    "category": "full-time",
+    "tags": [
+      "quant",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:quberesearchandtechnologies:8998828002": {
+    "uid": "greenhouse:quberesearchandtechnologies:8998828002",
+    "company": "Qube Research & Technologies",
+    "title": "2027 - Internship, Quantitative Research",
+    "location": "Houston",
+    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T10:48:33-05:00",
+    "category": "internship",
+    "tags": [
+      "quant",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "optiver:17949": {
+    "uid": "optiver:17949",
+    "company": "Optiver",
+    "title": "Institutional Trader",
+    "location": "London",
+    "url": "https://www.optiver.com/join-us/jobs/trading/london/institutional-trader-4/",
+    "ats": "optiver",
+    "posted_at": null,
+    "category": "full-time",
+    "tags": [
+      "quant",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "optiver:17946": {
+    "uid": "optiver:17946",
+    "company": "Optiver",
+    "title": "Institutional Trader",
+    "location": "Amsterdam",
+    "url": "https://www.optiver.com/join-us/jobs/trading/amsterdam/institutional-trader-3/",
+    "ats": "optiver",
+    "posted_at": null,
+    "category": "full-time",
+    "tags": [
+      "quant",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:capstoneinvestmentadvisors:8998891002": {
+    "uid": "greenhouse:capstoneinvestmentadvisors:8998891002",
+    "company": "Capstone Investment Advisors",
+    "title": "2027 - Software Engineer, Digital Transformation",
+    "location": "New York, New York",
+    "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T11:54:25-05:00",
+    "category": "full-time",
+    "tags": [
+      "hedge-fund",
+      "quant"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:capstoneinvestmentadvisors:8998892002": {
+    "uid": "greenhouse:capstoneinvestmentadvisors:8998892002",
+    "company": "Capstone Investment Advisors",
+    "title": "2027 - Software Engineer, Digital Transformation",
+    "location": "London, England",
+    "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998892002",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T11:54:38-05:00",
+    "category": "full-time",
+    "tags": [
+      "hedge-fund",
+      "quant"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "beesite:api-deutschebank.beesite.de:77291": {
+    "uid": "beesite:api-deutschebank.beesite.de:77291",
+    "company": "Deutsche Bank",
+    "title": "Corporate Bank - Corporate Cash Management Products Local Intern - Shanghai",
+    "location": "Shanghai",
+    "url": "https://careers.db.com/index.php?ac=jobad&id=77291",
+    "ats": "beesite",
+    "posted_at": "2026-12-23",
+    "expires_at": "2099-12-31",
+    "category": "internship",
+    "tags": [
+      "bank",
+      "quant",
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:egug:26018480": {
+    "uid": "oraclecloud:egug:26018480",
+    "company": "American Express",
+    "title": "Apprentice",
+    "location": "India (+1)",
+    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018480",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "internship",
+    "tags": [
+      "fintech",
+      "bank"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "workday:capitalone:/job/Richmond-VA/Cloud-Engineer-4--Managing-Individual-Contributor----Core-Technologies---AWS--Python--Gen-AI-Tooling_R1007707-1": {
+    "uid": "workday:capitalone:/job/Richmond-VA/Cloud-Engineer-4--Managing-Individual-Contributor----Core-Technologies---AWS--Python--Gen-AI-Tooling_R1007707-1",
+    "company": "Capital One",
+    "title": "Cloud Engineer 4 (Managing Individual Contributor) - Core Technologies - AWS, Python, Gen AI Tooling",
+    "location": "2 Locations",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Cloud-Engineer-4--Managing-Individual-Contributor----Core-Technologies---AWS--Python--Gen-AI-Tooling_R1007707-1",
+    "ats": "workday",
+    "posted_at": "Posted Today",
+    "category": "full-time",
+    "tags": [
+      "bank",
+      "fintech"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "workday:capitalone:/job/New-York-NY/Mobile-Engineer-4--iOS-Engineer-_R1008138-1": {
+    "uid": "workday:capitalone:/job/New-York-NY/Mobile-Engineer-4--iOS-Engineer-_R1008138-1",
+    "company": "Capital One",
+    "title": "Mobile Engineer 4 (iOS Engineer)",
+    "location": "2 Locations",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Mobile-Engineer-4--iOS-Engineer-_R1008138-1",
+    "ats": "workday",
+    "posted_at": "Posted Today",
+    "category": "full-time",
+    "tags": [
+      "bank",
+      "fintech"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "workday:capitalone:/job/Chicago-IL/Underwriting-Investment-Research-Analyst---FIG-Investment-Research-Group_R1008144-1": {
+    "uid": "workday:capitalone:/job/Chicago-IL/Underwriting-Investment-Research-Analyst---FIG-Investment-Research-Group_R1008144-1",
+    "company": "Capital One",
+    "title": "Underwriting Investment Research Analyst - FIG Investment Research Group",
+    "location": "2 Locations",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Underwriting-Investment-Research-Analyst---FIG-Investment-Research-Group_R1008144-1",
+    "ats": "workday",
+    "posted_at": "Posted Today",
+    "category": "full-time",
+    "tags": [
+      "bank",
+      "fintech"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:jpmc:210818703": {
+    "uid": "oraclecloud:jpmc:210818703",
+    "company": "J.P. Morgan",
+    "title": "Software Engineer III - Java, AWS",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818703",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "bank"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:jpmc:210819007": {
+    "uid": "oraclecloud:jpmc:210819007",
+    "company": "J.P. Morgan",
+    "title": "Software Engineer II - Java Spring Boot + React + AWS",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819007",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "bank"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:jpmc:210819010": {
+    "uid": "oraclecloud:jpmc:210819010",
+    "company": "J.P. Morgan",
+    "title": "Software Engineer III - Performance Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819010",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "bank"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:jpmc:210819013": {
+    "uid": "oraclecloud:jpmc:210819013",
+    "company": "J.P. Morgan",
+    "title": "Software Engineer III - Java, AWS",
+    "location": "Hyderabad, Telangana, India (+1)",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819013",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "bank"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:jpmc:210819236": {
+    "uid": "oraclecloud:jpmc:210819236",
+    "company": "J.P. Morgan",
+    "title": "Associate Banker - Media, Communications & Digital Infrastructure – Associate",
+    "location": "NY, United States",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819236",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "bank"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:jpmc:210819477": {
+    "uid": "oraclecloud:jpmc:210819477",
+    "company": "J.P. Morgan",
+    "title": "Applied AI/ML, Python, Cloud- Software Engineer II",
+    "location": "Jersey City, NJ, United States",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819477",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "bank"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:jpmc:210778999": {
+    "uid": "oraclecloud:jpmc:210778999",
+    "company": "J.P. Morgan",
+    "title": "Software Engineer III - Full Stack  |  Wealth Management Tech - Digital & Client Services",
+    "location": "Jersey City, NJ, United States",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210778999",
+    "ats": "oraclecloud",
+    "posted_at": "2026-08-21",
+    "category": "full-time",
+    "tags": [
+      "bank"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:vattenfall:744000168743579": {
+    "uid": "smartrecruiters:vattenfall:744000168743579",
+    "company": "Vattenfall",
+    "title": "Application Operations Engineer / Site Reliability Engineer",
+    "location": "Stockholm, Stockholm County, se",
+    "url": "https://jobs.smartrecruiters.com/vattenfall/744000168743579",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T13:20:23.396Z",
+    "category": "full-time",
+    "tags": [
+      "commodities",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "ashby:hcompany:b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1": {
+    "uid": "ashby:hcompany:b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1",
+    "company": "H Company",
+    "title": "Graduation Internship, Research Team (MSc, PhD)",
+    "location": "Hybrid Paris",
+    "url": "https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1",
+    "ats": "ashby",
+    "posted_at": "2026-12-23T13:31:56.727+00:00",
+    "category": "internship",
+    "tags": [
+      "ai",
+      "ai-lab",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "ashby:hcompany:117be4d8-f8d9-4483-915d-55482f2280f1": {
+    "uid": "ashby:hcompany:117be4d8-f8d9-4483-915d-55482f2280f1",
+    "company": "H Company",
+    "title": "Research Intern (PhD)",
+    "location": "Hybrid London",
+    "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1",
+    "ats": "ashby",
+    "posted_at": "2026-12-23T13:32:23.084+00:00",
+    "category": "internship",
+    "tags": [
+      "ai",
+      "ai-lab",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "ashby:hcompany:68f79328-6531-4b87-aafa-bb0b860b344f": {
+    "uid": "ashby:hcompany:68f79328-6531-4b87-aafa-bb0b860b344f",
+    "company": "H Company",
+    "title": "Research Intern (PhD), Reinforcement Learning Team",
+    "location": "Hybrid London",
+    "url": "https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f",
+    "ats": "ashby",
+    "posted_at": "2026-12-23T13:32:28.126+00:00",
+    "category": "internship",
+    "tags": [
+      "ai",
+      "ai-lab",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:dataiku:6304228004": {
+    "uid": "greenhouse:dataiku:6304228004",
+    "company": "Dataiku",
+    "title": "Finance Intern, Tax, Treasury and Accounts Payable",
+    "location": "United States, New York",
+    "url": "https://job-boards.greenhouse.io/dataiku/jobs/6304228004",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T04:43:27-05:00",
+    "category": "internship",
+    "tags": [
+      "ai",
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:celonis:7627660003": {
+    "uid": "greenhouse:celonis:7627660003",
+    "company": "Celonis",
+    "title": "Associate Applied (AI) Value Engineer (Nordics) - Orbit Program",
+    "location": "Madrid, Spain",
+    "url": "https://job-boards.greenhouse.io/celonis/jobs/7627660003?gh_jid=7627660003",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T08:56:51-05:00",
+    "category": "full-time",
+    "tags": [
+      "ai",
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "workday:factset:/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Research-Analyst_R33866": {
+    "uid": "workday:factset:/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Research-Analyst_R33866",
+    "company": "FactSet",
+    "title": "Research Analyst",
+    "location": "India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)",
+    "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Research-Analyst_R33866",
+    "ats": "workday",
+    "posted_at": "Posted Today",
+    "category": "full-time",
+    "tags": [
+      "fintech"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:scalablegmbh:744000168741139": {
+    "uid": "smartrecruiters:scalablegmbh:744000168741139",
+    "company": "Scalable Capital",
+    "title": "Junior Software Engineer – Banking Alliance Hiring Sprint (Clearing & Settlement / Custody)",
+    "location": "Berlin, BE, de",
+    "url": "https://jobs.smartrecruiters.com/scalablegmbh/744000168741139",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T13:07:23.529Z",
+    "category": "full-time",
+    "tags": [
+      "fintech",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:ebury:5088189101": {
+    "uid": "greenhouse:ebury:5088189101",
+    "company": "Ebury",
+    "title": "Business Developer - FX Financial Solutions",
+    "location": "Amsterdam",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5088189101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T10:37:22-05:00",
+    "category": "full-time",
+    "tags": [
+      "fintech",
+      "uk"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:ebury:5088186101": {
+    "uid": "greenhouse:ebury:5088186101",
+    "company": "Ebury",
+    "title": "Business Developer - FX Financial Solutions",
+    "location": "Vilnius",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5088186101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T10:34:31-05:00",
+    "category": "full-time",
+    "tags": [
+      "fintech",
+      "uk"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:ebury:5088183101": {
+    "uid": "greenhouse:ebury:5088183101",
+    "company": "Ebury",
+    "title": "Business Developer - FX Financial Solutions",
+    "location": "Katowice",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5088183101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T10:32:29-05:00",
+    "category": "full-time",
+    "tags": [
+      "fintech",
+      "uk"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:queracomputinginc:5519208008": {
+    "uid": "greenhouse:queracomputinginc:5519208008",
+    "company": "QuEra",
+    "title": "Applied AI Engineer-Intern",
+    "location": "Boston, MA, USA",
+    "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T08:17:04-05:00",
+    "category": "internship",
+    "tags": [
+      "quantum"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "teamtailor:iqm:2d2db53e-4296-462b-883c-8b295a105d38": {
+    "uid": "teamtailor:iqm:2d2db53e-4296-462b-883c-8b295a105d38",
+    "company": "IQM",
+    "title": "QPU Process Engineer",
+    "location": "Espoo",
+    "url": "https://iqm.teamtailor.com/jobs/8938937-qpu-process-engineer",
+    "ats": "teamtailor",
+    "posted_at": "Wed, 23 Dec 2026 10:58:39 +0200",
+    "category": "full-time",
+    "tags": [
+      "quantum",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:BoschGroup:744000168729320": {
+    "uid": "smartrecruiters:BoschGroup:744000168729320",
+    "company": "Bosch",
+    "title": "Pflichtpraktikum IT-Migration im Engineering",
+    "location": "Stuttgart, BW, de",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168729320",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T11:59:28.129Z",
+    "category": "internship",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:BoschGroup:744000168727952": {
+    "uid": "smartrecruiters:BoschGroup:744000168727952",
+    "company": "Bosch",
+    "title": "Process & Maintenance Engineer Wafertest (w/m/div)",
+    "location": "Dresden, SN, de",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168727952",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T11:53:09.955Z",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:BoschGroup:744000168727410": {
+    "uid": "smartrecruiters:BoschGroup:744000168727410",
+    "company": "Bosch",
+    "title": "Maintenance Engineer Epitaxy/RTP (w/m/div.)",
+    "location": "Dresden, SN, de",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168727410",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T11:51:54.943Z",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:BoschGroup:744000168728714": {
+    "uid": "smartrecruiters:BoschGroup:744000168728714",
+    "company": "Bosch",
+    "title": "Maintenance Engineer Furnace (w/m/div.)",
+    "location": "Dresden, SN, de",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168728714",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T11:50:27.716Z",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:BoschGroup:744000168717305": {
+    "uid": "smartrecruiters:BoschGroup:744000168717305",
+    "company": "Bosch",
+    "title": "Product Development Engineer - Hand Tools 100% (w/m/div.) REF303971Q",
+    "location": "Zuchwil, SO, ch",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168717305",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T10:47:31.078Z",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:BoschGroup:744000168715129": {
+    "uid": "smartrecruiters:BoschGroup:744000168715129",
+    "company": "Bosch",
+    "title": "Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Human Resources",
+    "location": "Stuttgart, BW, de",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168715129",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T10:29:33.778Z",
+    "category": "internship",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:isaraerospace:5087893101": {
+    "uid": "greenhouse:isaraerospace:5087893101",
+    "company": "Isar Aerospace",
+    "title": "AI Solutions Engineer, Business Automation (f/m/d)",
+    "location": "Parsdorf, Bavaria, Germany",
+    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T06:18:38-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:isaraerospace:5088113101": {
+    "uid": "greenhouse:isaraerospace:5088113101",
+    "company": "Isar Aerospace",
+    "title": "Application Software Engineer, Data & Analytics (f/m/d)",
+    "location": "Parsdorf, Bavaria, Germany",
+    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T09:42:39-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:isaraerospace:5088191101": {
+    "uid": "greenhouse:isaraerospace:5088191101",
+    "company": "Isar Aerospace",
+    "title": "Backup & DR Engineer, AI & Data Transformation (f/m/d)",
+    "location": "Parsdorf, Bavaria, Germany",
+    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088191101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T10:47:10-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:isaraerospace:5088044101": {
+    "uid": "greenhouse:isaraerospace:5088044101",
+    "company": "Isar Aerospace",
+    "title": "Data & Backend Software Engineer (f/m/d)",
+    "location": "Parsdorf, Bavaria, Germany",
+    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088044101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T08:22:47-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:isaraerospace:5088125101": {
+    "uid": "greenhouse:isaraerospace:5088125101",
+    "company": "Isar Aerospace",
+    "title": "Product Owner Monitoring Software (f/m/d)",
+    "location": "Parsdorf, Bavaria, Germany",
+    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088125101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T10:02:01-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:ocadogroup:5047547101": {
+    "uid": "greenhouse:ocadogroup:5047547101",
+    "company": "Ocado Technology",
+    "title": "Junior Software Engineer (Maternity Cover)",
+    "location": "Sofia, Bulgaria",
+    "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5047547101&gh_jid=5047547101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T09:27:30-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "uk"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:autotrader:5088122101": {
+    "uid": "greenhouse:autotrader:5088122101",
+    "company": "Auto Trader UK",
+    "title": "Data Scientist",
+    "location": "Manchester",
+    "url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/5088122101",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T09:52:24-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "uk"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:sportradar:744000168718809": {
+    "uid": "smartrecruiters:sportradar:744000168718809",
+    "company": "Sportradar",
+    "title": "Forward Deployed AI Engineer (m/f/d) ",
+    "location": "Warszawa, Województwo mazowieckie, pl",
+    "url": "https://jobs.smartrecruiters.com/sportradar/744000168718809",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T10:49:48.884Z",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "lever:tomtom:2063a25b-51e1-424f-b2fa-455654c28151": {
+    "uid": "lever:tomtom:2063a25b-51e1-424f-b2fa-455654c28151",
+    "company": "TomTom",
+    "title": "AI Software Engineer",
+    "location": "Madrid, Spain",
+    "url": "https://jobs.eu.lever.co/tomtom/2063a25b-51e1-424f-b2fa-455654c28151",
+    "ats": "lever",
+    "posted_at": "2026-12-23T14:55:51.988000+00:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:kpn:744000168751659": {
+    "uid": "smartrecruiters:kpn:744000168751659",
+    "company": "KPN",
+    "title": "Internship Shape the Future of Mobile Networks",
+    "location": "Rotterdam, ZH, nl",
+    "url": "https://jobs.smartrecruiters.com/kpn/744000168751659",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T14:01:01.590Z",
+    "category": "internship",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:kpn:744000168719930": {
+    "uid": "smartrecruiters:kpn:744000168719930",
+    "company": "KPN",
+    "title": "ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen",
+    "location": "Diemen, NH, nl",
+    "url": "https://jobs.smartrecruiters.com/kpn/744000168719930",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T10:54:18.099Z",
+    "category": "internship",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "smartrecruiters:deliveryhero:744000168722981": {
+    "uid": "smartrecruiters:deliveryhero:744000168722981",
+    "company": "Delivery Hero",
+    "title": "Intern Catalog Content Global HQ",
+    "location": "Barcelona, es",
+    "url": "https://jobs.smartrecruiters.com/deliveryhero/744000168722981",
+    "ats": "smartrecruiters",
+    "posted_at": "2026-12-23T11:26:37.253Z",
+    "category": "internship",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "personio:1komma5grad:2949429": {
+    "uid": "personio:1komma5grad:2949429",
+    "company": "1KOMMA5",
+    "title": "Praktikant:in (m/w/d) – Energiewirtschaft / Netzanmeldung - Remote",
+    "location": "Remote",
+    "url": "https://1komma5grad.jobs.personio.de/job/2949429",
+    "ats": "personio",
+    "posted_at": "2026-12-23T13:49:01+00:00",
+    "category": "internship",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "lever:sonarsource:054537fc-04c2-4320-94b2-e7065ca81402": {
+    "uid": "lever:sonarsource:054537fc-04c2-4320-94b2-e7065ca81402",
+    "company": "Sonar",
+    "title": "AI Engineer (f/m/d)",
+    "location": "Bochum",
+    "url": "https://jobs.lever.co/sonarsource/054537fc-04c2-4320-94b2-e7065ca81402",
+    "ats": "lever",
+    "posted_at": "2026-12-23T10:55:32.339000+00:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "lever:sonarsource:1ff4cc71-6e64-450c-ac00-e75b2fadfda0": {
+    "uid": "lever:sonarsource:1ff4cc71-6e64-450c-ac00-e75b2fadfda0",
+    "company": "Sonar",
+    "title": "AI Researcher (f/m/d)",
+    "location": "Bochum",
+    "url": "https://jobs.lever.co/sonarsource/1ff4cc71-6e64-450c-ac00-e75b2fadfda0",
+    "ats": "lever",
+    "posted_at": "2026-12-23T11:15:51.186000+00:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "teamtailor:polestar:5cea46d9-8035-4e81-94f7-2535e2ef2f24": {
+    "uid": "teamtailor:polestar:5cea46d9-8035-4e81-94f7-2535e2ef2f24",
+    "company": "Polestar",
+    "title": "Order to Delivery Intern | Norway",
+    "location": "Oslo",
+    "url": "https://polestar.teamtailor.com/jobs/8939630-order-to-delivery-intern-norway",
+    "ats": "teamtailor",
+    "posted_at": "Wed, 23 Dec 2026 11:24:50 +0100",
+    "category": "internship",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "ashby:gen-digital:eac6c40c-f080-4b8b-855a-411336a6a897": {
+    "uid": "ashby:gen-digital:eac6c40c-f080-4b8b-855a-411336a6a897",
+    "company": "Gen Digital (Avast / Norton)",
+    "title": "Princ Sailpoint Engineer",
+    "location": "IND - Pune",
+    "url": "https://jobs.ashbyhq.com/gen-digital/eac6c40c-f080-4b8b-855a-411336a6a897",
+    "ats": "ashby",
+    "posted_at": "2026-12-23T10:26:40.794+00:00",
+    "category": "full-time",
+    "tags": [
+      "swe",
+      "europe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "ashby:snowflake:6e9ec91b-2502-432a-a9e5-8949b5fbc374": {
+    "uid": "ashby:snowflake:6e9ec91b-2502-432a-a9e5-8949b5fbc374",
+    "company": "Snowflake",
+    "title": "AI Product Support Specialist, SW Region",
+    "location": "US-FL-Remote",
+    "url": "https://jobs.ashbyhq.com/snowflake/6e9ec91b-2502-432a-a9e5-8949b5fbc374",
+    "ats": "ashby",
+    "posted_at": "2026-12-23T14:56:22.937+00:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:andurilindustries:5335796007": {
+    "uid": "greenhouse:andurilindustries:5335796007",
+    "company": "Anduril",
+    "title": "Camera Test Engineer",
+    "location": "Waltham, Massachusetts, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335796007?gh_jid=5335796007",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T10:10:29-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "ashby:amplitude:d1521d56-d101-4738-b74a-cec551ecf309": {
+    "uid": "ashby:amplitude:d1521d56-d101-4738-b74a-cec551ecf309",
+    "company": "Amplitude",
+    "title": "Solutions Engineer - Velocity Accounts",
+    "location": "London",
+    "url": "https://jobs.ashbyhq.com/amplitude/d1521d56-d101-4738-b74a-cec551ecf309",
+    "ats": "ashby",
+    "posted_at": "2026-12-23T10:14:43.750+00:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "workday:salesforce:/job/United-Kingdom---London/Account-Solution-Engineer_JR371774": {
+    "uid": "workday:salesforce:/job/United-Kingdom---London/Account-Solution-Engineer_JR371774",
+    "company": "Salesforce",
+    "title": "Account Solution Engineer",
+    "location": "United Kingdom - London",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Account-Solution-Engineer_JR371774",
+    "ats": "workday",
+    "posted_at": "Posted Today",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "amazon:10636599": {
+    "uid": "amazon:10636599",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, Amazon Security Data Engineering, BOAT",
+    "location": "Herndon, Virginia, USA",
+    "url": "https://www.amazon.jobs/en/jobs/10636599/software-development-engineer-ii-amazon-security-data-engineering-boat",
+    "ats": "amazon",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "amazon:10617316": {
+    "uid": "amazon:10617316",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, AWS Identity - IAM Identity Center",
+    "location": "Toronto, Ontario, CAN",
+    "url": "https://www.amazon.jobs/en/jobs/10617316/software-development-engineer-ii-aws-identity-iam-identity-center",
+    "ats": "amazon",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:eeho:354937": {
+    "uid": "oraclecloud:eeho:354937",
+    "company": "Oracle",
+    "title": "Business Development Intern",
+    "location": "READING, United Kingdom",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354937",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "internship",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:eeho:354938": {
+    "uid": "oraclecloud:eeho:354938",
+    "company": "Oracle",
+    "title": "Business Development Intern",
+    "location": "READING, United Kingdom",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354938",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "internship",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:eeho:354940": {
+    "uid": "oraclecloud:eeho:354940",
+    "company": "Oracle",
+    "title": "Alliances Intern UKI",
+    "location": "READING, United Kingdom",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354940",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "internship",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:eeho:354941": {
+    "uid": "oraclecloud:eeho:354941",
+    "company": "Oracle",
+    "title": "Alliances Intern UKI",
+    "location": "READING, United Kingdom",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354941",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "internship",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:edbz:25014105": {
+    "uid": "oraclecloud:edbz:25014105",
+    "company": "Texas Instruments",
+    "title": "Field Applications Engineer - FAST Development Program",
+    "location": "Garching b. Muenchen, Bayern, Germany",
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014105",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:edbz:25021057": {
+    "uid": "oraclecloud:edbz:25021057",
+    "company": "Texas Instruments",
+    "title": "Digital IC Design Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021057",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:lyft:8995781002": {
+    "uid": "greenhouse:lyft:8995781002",
+    "company": "Lyft",
+    "title": "Data Scientist, Causal Inference - Lyft Go",
+    "location": "San Francisco, CA",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T10:36:33-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:lyft:8995808002": {
+    "uid": "greenhouse:lyft:8995808002",
+    "company": "Lyft",
+    "title": "Data Scientist, Causal Inference - Lyft Go",
+    "location": "New York, NY",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T10:36:35-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "ashby:mapbox:38ee5806-3e37-44b8-8824-9eba0cb284cf": {
+    "uid": "ashby:mapbox:38ee5806-3e37-44b8-8824-9eba0cb284cf",
+    "company": "Mapbox",
+    "title": "Software Engineering Intern (Summer 2027), Mapbox",
+    "location": "Mapbox Helsinki",
+    "url": "https://jobs.ashbyhq.com/Mapbox/38ee5806-3e37-44b8-8824-9eba0cb284cf",
+    "ats": "ashby",
+    "posted_at": "2026-12-23T12:41:56.656+00:00",
+    "category": "internship",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:mongodb:8511228": {
+    "uid": "greenhouse:mongodb:8511228",
+    "company": "MongoDB",
+    "title": "Associate Technical Services Engineer, Cloud",
+    "location": "Gurugram",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T07:39:22-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:mongodb:8511249": {
+    "uid": "greenhouse:mongodb:8511249",
+    "company": "MongoDB",
+    "title": "Associate Technical Services Engineer, Cloud",
+    "location": "Bengaluru",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T08:55:22-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:mongodb:8487669": {
+    "uid": "greenhouse:mongodb:8487669",
+    "company": "MongoDB",
+    "title": "Software Engineer 3, Atlas Growth",
+    "location": "Dublin, Ireland",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8487669",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T11:48:47-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "greenhouse:thetradedesk:5332999007": {
+    "uid": "greenhouse:thetradedesk:5332999007",
+    "company": "The Trade Desk",
+    "title": "Software Engineer II, API / AI",
+    "location": "London",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5332999007",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-23T05:33:28-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "workday:genpact:/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Data-Engineer-4A_JR10042668": {
+    "uid": "workday:genpact:/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Data-Engineer-4A_JR10042668",
+    "company": "Genpact",
+    "title": "Data Engineer 4A",
+    "location": "1401-G-India: 1st floor Nyati tech park, Pune",
+    "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Data-Engineer-4A_JR10042668",
+    "ats": "workday",
+    "posted_at": "Posted Today",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:ibqbjb:164156": {
+    "uid": "oraclecloud:ibqbjb:164156",
+    "company": "Honeywell",
+    "title": "Field Service Engineer - Service Coordination e OT Cybersecurity m/f/d",
+    "location": "Monza, Monza e Brianza, Italy (+1)",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164156",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "oraclecloud:ibqbjb:164588": {
+    "uid": "oraclecloud:ibqbjb:164588",
+    "company": "Honeywell",
+    "title": "Intern Bachelors AI",
+    "location": "Pune, Maharashtra, India",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588",
+    "ats": "oraclecloud",
+    "posted_at": "2026-12-23",
+    "category": "internship",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
+    "active": true
+  },
+  "eightfold:netapp:46316529": {
+    "uid": "eightfold:netapp:46316529",
+    "company": "NetApp",
+    "title": "AI Intern",
+    "location": "San Jose, CA, USA Office (SANJOSE)",
+    "url": "https://netapp.eightfold.ai/careers/job/46316529",
+    "ats": "eightfold",
+    "posted_at": 1797953562,
+    "category": "internship",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-23T16:55:52.305764+00:00",
+    "last_seen": "2026-12-23T16:55:52.305764+00:00",
     "active": true
   }
 }
