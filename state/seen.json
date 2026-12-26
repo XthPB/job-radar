@@ -21501,7 +21501,7 @@
     ],
     "first_seen": "2026-06-08T17:02:50.791804+00:00",
     "last_seen": "2026-12-26T01:26:06.129910+00:00",
-    "active": false
+    "active": true
   },
   "ashby:openai:3c67f712-697d-48d8-b05c-01be896e61da": {
     "uid": "ashby:openai:3c67f712-697d-48d8-b05c-01be896e61da",
@@ -130031,7 +130031,7 @@
       "bank"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-24T21:43:39.618582+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -130099,7 +130099,7 @@
       "bank"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-24T21:43:39.618582+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -144093,7 +144093,7 @@
     "location": "Melbourne",
     "url": "https://lgt.wd3.myworkdayjobs.com/en-US/lgtcurrentvacancies/job/Melbourne/Quality-Engineer_JR7937-1",
     "ats": "workday",
-    "posted_at": "Posted 3 Days Ago",
+    "posted_at": "Posted 5 Days Ago",
     "category": "full-time",
     "tags": [
       "asset-mgmt",
@@ -144101,7 +144101,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-24T09:02:48.030675+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -144158,7 +144158,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-24T09:02:48.030675+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -144177,7 +144177,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-24T09:02:48.030675+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -147918,7 +147918,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -147957,7 +147957,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-22T03:23:16.516983+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "workday:criteo:/job/Amsterdam/Account-Strategist-Intern---Retail-Media-Benelux---Nordics_r20739": {
@@ -147994,7 +147994,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -148013,7 +148013,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -148032,7 +148032,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -148051,7 +148051,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -148070,7 +148070,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -148127,7 +148127,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -148165,7 +148165,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -148184,7 +148184,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -148203,7 +148203,7 @@
       "europe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -397424,13 +397424,13 @@
     "location": "Quebec City, Quebec, Canada",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Quebec-City-Quebec-Canada/Applied-AI-Engineer---Engineering-Simulation---Design-Exploration_RC11",
     "ats": "workday",
-    "posted_at": "Posted 8 Days Ago",
+    "posted_at": "Posted 9 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -397458,13 +397458,13 @@
     "location": "Lithuania Vilnius Office",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Lithuania-Vilnius-Office/Software-Engineer-II--Backend-Software-Engineer-_RC28",
     "ats": "workday",
-    "posted_at": "Posted 7 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -397481,7 +397481,7 @@
       "swe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -397498,7 +397498,7 @@
       "swe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -397532,7 +397532,7 @@
       "swe"
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true,
     "backfill": true
   },
@@ -453305,7 +453305,7 @@
       "europe"
     ],
     "first_seen": "2026-10-08T07:38:59.690824+00:00",
-    "last_seen": "2026-12-24T09:02:48.030675+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "ashby:openai:02ec1893-17df-420c-8d19-48eca8edd884": {
@@ -496700,13 +496700,13 @@
     "location": "2 Locations",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Vilnius-Vilniaus-Apskritis-Lithuania/Mid-Backend-Engineer_RC179",
     "ats": "workday",
-    "posted_at": "Posted 7 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-10-14T10:48:06.127687+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:bpinternational:/job/India---Pune/Enterprise-Technology-Engineer_RQ116809": {
@@ -497878,7 +497878,7 @@
       "europe"
     ],
     "first_seen": "2026-10-14T15:36:19.819152+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "lever:shieldai:b63b3f50-9b7b-42c0-8a9d-f3ba4ed1f099": {
@@ -517713,7 +517713,7 @@
     "location": "Canada",
     "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
     "ats": "greenhouse",
-    "posted_at": "2026-12-26T11:16:23-05:00",
+    "posted_at": "2026-12-26T16:16:29-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -553020,7 +553020,7 @@
     "location": "Bangalore, India",
     "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Bangalore-India/ServiceNow-Engineer_R_17544-2",
     "ats": "workday",
-    "posted_at": "Posted 10 Days Ago",
+    "posted_at": "Posted 11 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -581505,13 +581505,13 @@
     "location": "Vilnius, Vilniaus Apskritis, Lithuania",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Vilnius-Vilniaus-Apskritis-Lithuania/Software-Engineer-II_RC3",
     "ats": "workday",
-    "posted_at": "Posted 7 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-10-23T17:37:19.645454+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:bentleysystems:/job/Dublin-Dublin-Ireland/Software-Engineer-II_R11": {
@@ -595421,13 +595421,13 @@
     "location": "United States of America",
     "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Vertical-Strategist--Retail-QSR_JR0027625",
     "ats": "workday",
-    "posted_at": "Posted 29 Days Ago",
+    "posted_at": "Posted 30+ Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-10-26T19:38:18.187802+00:00",
-    "last_seen": "2026-12-22T22:36:09.362318+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:zillow:/job/Seattle-WA-2nd-Ave/HR-Undergraduate-Intern---People-Org_P751612-1": {
@@ -605987,22 +605987,6 @@
     "last_seen": "2026-11-13T01:15:08.212080+00:00",
     "active": false
   },
-  "workday:fmr:/job/Covington-KY/Full-Stack-Java-Engineer--Angular--SpringBoot--TypeScript-NestJS-_2129683-1": {
-    "uid": "workday:fmr:/job/Covington-KY/Full-Stack-Java-Engineer--Angular--SpringBoot--TypeScript-NestJS-_2129683-1",
-    "company": "Fidelity",
-    "title": "Full Stack Java Engineer (Angular, SpringBoot, TypeScript/NestJS)",
-    "location": "Covington, KY",
-    "url": "https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Covington-KY/Full-Stack-Java-Engineer--Angular--SpringBoot--TypeScript-NestJS-_2129683-1",
-    "ats": "workday",
-    "posted_at": "Posted Today",
-    "category": "full-time",
-    "tags": [
-      "asset-mgmt"
-    ],
-    "first_seen": "2026-10-27T19:44:20.673242+00:00",
-    "last_seen": "2026-10-27T19:44:20.673242+00:00",
-    "active": false
-  },
   "workday:vanguard:/job/Malvern-PA/Data-Engineer--Specialist_183417-1": {
     "uid": "workday:vanguard:/job/Malvern-PA/Data-Engineer--Specialist_183417-1",
     "company": "Vanguard",
@@ -606972,22 +606956,6 @@
     ],
     "first_seen": "2026-10-27T19:44:20.673242+00:00",
     "last_seen": "2026-10-29T13:49:01.976441+00:00",
-    "active": false
-  },
-  "workday:truist:/job/Atlanta-GA/XMLNAME-2027-Corporate-Finance---Analyst-Program--Full-time-_R0121243": {
-    "uid": "workday:truist:/job/Atlanta-GA/XMLNAME-2027-Corporate-Finance---Analyst-Program--Full-time-_R0121243",
-    "company": "Truist",
-    "title": "2027 Corporate Finance - Analyst Program (Full-time)",
-    "location": "Atlanta, GA",
-    "url": "https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Atlanta-GA/XMLNAME-2027-Corporate-Finance---Analyst-Program--Full-time-_R0121243",
-    "ats": "workday",
-    "posted_at": "Posted Today",
-    "category": "full-time",
-    "tags": [
-      "bank"
-    ],
-    "first_seen": "2026-10-27T19:44:20.673242+00:00",
-    "last_seen": "2026-10-27T19:44:20.673242+00:00",
     "active": false
   },
   "workday:truist:/job/Charlotte-NC/Mainframe-Environment-Operations-Engineer---Remote_R0121214": {
@@ -608660,22 +608628,6 @@
     "last_seen": "2026-12-03T02:46:52.353141+00:00",
     "active": false
   },
-  "smartrecruiters:ServiceNow:744000158030037": {
-    "uid": "smartrecruiters:ServiceNow:744000158030037",
-    "company": "ServiceNow",
-    "title": "Software Engineer",
-    "location": "Bangalore, Karnataka, in",
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158030037",
-    "ats": "smartrecruiters",
-    "posted_at": "2026-10-27T12:17:04.841Z",
-    "category": "full-time",
-    "tags": [
-      "swe"
-    ],
-    "first_seen": "2026-10-27T19:44:20.673242+00:00",
-    "last_seen": "2026-10-27T19:44:20.673242+00:00",
-    "active": false
-  },
   "greenhouse:spacex:8919699002": {
     "uid": "greenhouse:spacex:8919699002",
     "company": "SpaceX",
@@ -610339,22 +610291,6 @@
     ],
     "first_seen": "2026-10-27T19:44:20.673242+00:00",
     "last_seen": "2026-12-04T03:41:37.029143+00:00",
-    "active": false
-  },
-  "oraclecloud:ibqbjb:160722": {
-    "uid": "oraclecloud:ibqbjb:160722",
-    "company": "Honeywell",
-    "title": "Intern Bachelors Eng Supp",
-    "location": "CMX, Mexico",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160722",
-    "ats": "oraclecloud",
-    "posted_at": "2026-10-27",
-    "category": "internship",
-    "tags": [
-      "swe"
-    ],
-    "first_seen": "2026-10-27T19:44:20.673242+00:00",
-    "last_seen": "2026-10-27T19:44:20.673242+00:00",
     "active": false
   },
   "oraclecloud:ibqbjb:160977": {
@@ -629398,7 +629334,7 @@
       "europe"
     ],
     "first_seen": "2026-10-29T13:49:01.976441+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "ashby:proxima-fusion:ebcaf0e7-3def-4b9b-b627-7ea07675cda4": {
@@ -639413,7 +639349,7 @@
       "europe"
     ],
     "first_seen": "2026-10-30T02:44:46.723024+00:00",
-    "last_seen": "2026-12-24T09:02:48.030675+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "greenhouse:anthropic:5467092008": {
@@ -647524,7 +647460,7 @@
       "bank"
     ],
     "first_seen": "2026-10-30T20:55:49.523469+00:00",
-    "last_seen": "2026-12-24T21:43:39.618582+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:mufgub:/job/Jersey-City-NJ/SysOps-Technical-Engineer--AVP_10080126-WD-1": {
@@ -694261,7 +694197,7 @@
     "location": "Sydney",
     "url": "https://lgt.wd3.myworkdayjobs.com/en-US/lgtcurrentvacancies/job/Sydney/Infrastructure-Engineer_JR8435-1",
     "ats": "workday",
-    "posted_at": "Posted 16 Days Ago",
+    "posted_at": "Posted 18 Days Ago",
     "category": "full-time",
     "tags": [
       "asset-mgmt",
@@ -694269,7 +694205,7 @@
       "europe"
     ],
     "first_seen": "2026-11-05T08:01:00.862050+00:00",
-    "last_seen": "2026-12-24T09:02:48.030675+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:shell:/job/Bangkok/Pack-Filling-Engineer_R213283-1": {
@@ -740175,7 +740111,7 @@
       "europe"
     ],
     "first_seen": "2026-11-10T21:32:40.692689+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "ashby:genesis:e0059971-8b19-4774-97f9-adf4f72f2c77": {
@@ -813102,7 +813038,7 @@
     ],
     "first_seen": "2026-11-18T20:01:34.870821+00:00",
     "last_seen": "2026-12-26T01:26:06.129910+00:00",
-    "active": true
+    "active": false
   },
   "lever:hermeus:7da28373-1836-4e5f-a431-57a3f7888769": {
     "uid": "lever:hermeus:7da28373-1836-4e5f-a431-57a3f7888769",
@@ -870403,13 +870339,13 @@
     "location": "Philadelphia, Pennsylvania, United States",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Philadelphia-Pennsylvania-United-States/Software-Quality-Assurance-II_R81",
     "ats": "workday",
-    "posted_at": "Posted 8 Days Ago",
+    "posted_at": "Posted 9 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-11-25T09:23:33.575773+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:bpinternational:/job/India---Pune/Solution-Analyst--Reward---IM_RQ115350": {
@@ -884591,13 +884527,13 @@
     "location": "2 Locations",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Vilnius-Vilniaus-Apskritis-Lithuania/Site-Reliability-Engineer-II_R266",
     "ats": "workday",
-    "posted_at": "Posted 7 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-11-26T20:19:17.112460+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:bpinternational:/job/India---Pune/Software-Engineer_RQ118021": {
@@ -892924,13 +892860,13 @@
     "location": "Australia Brisbane QLD Office",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Australia-Brisbane-QLD-Office/Software-Engineer-I_R268",
     "ats": "workday",
-    "posted_at": "Posted 23 Days Ago",
+    "posted_at": "Posted 24 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-11-30T04:20:59.140911+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:ciena:/job/Tokyo/Customer-Technical-Support-Engineer--EIC---Early-in-career-_R032205": {
@@ -894566,7 +894502,7 @@
       "europe"
     ],
     "first_seen": "2026-11-30T15:53:25.271802+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "greenhouse:graphcore:8965084002": {
@@ -897602,13 +897538,13 @@
     "location": "2 Locations",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Hoofddorp-North-Holland-Netherlands/Intern_R151",
     "ats": "workday",
-    "posted_at": "Posted 25 Days Ago",
+    "posted_at": "Posted 26 Days Ago",
     "category": "internship",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-11-30T15:53:25.271802+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:bpinternational:/job/India---Pune/Pressure-Systems-Integrity-Engineer---IDMS---TSI_RQ117675-1": {
@@ -899463,7 +899399,7 @@
       "europe"
     ],
     "first_seen": "2026-12-01T06:15:36.787660+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "greenhouse:coreweave:4711001006": {
@@ -926532,13 +926468,13 @@
     "location": "Dublin, Dublin, Ireland",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Dublin-Dublin-Ireland/Web-Operations-Specialist--Workflow-Automation_R196",
     "ats": "workday",
-    "posted_at": "Posted 3 Days Ago",
+    "posted_at": "Posted 4 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-12-05T03:12:10.226483+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:bentleysystems:/job/Vilnius-Vilniaus-Apskritis-Lithuania/Fullstack-Engineer--NET---React-_R74": {
@@ -926548,13 +926484,13 @@
     "location": "2 Locations",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Vilnius-Vilniaus-Apskritis-Lithuania/Fullstack-Engineer--NET---React-_R74",
     "ats": "workday",
-    "posted_at": "Posted 7 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-12-05T03:12:10.226483+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:cloudera:/job/Singapore-Remote/Platform-Engineer-I_261550": {
@@ -929392,7 +929328,7 @@
     ],
     "first_seen": "2026-12-07T22:14:52.839105+00:00",
     "last_seen": "2026-12-26T01:26:06.129910+00:00",
-    "active": true
+    "active": false
   },
   "eightfold:mlp:755957819771": {
     "uid": "eightfold:mlp:755957819771",
@@ -941189,7 +941125,7 @@
     "location": "Port of Tyne, Great Britain",
     "url": "https://equinor.wd3.myworkdayjobs.com/en-US/EQNR/job/Port-of-Tyne-Great-Britain/Control-Room-Operator---Control-Engineer_JR108411",
     "ats": "workday",
-    "posted_at": "Posted 15 Days Ago",
+    "posted_at": "Posted 17 Days Ago",
     "category": "full-time",
     "tags": [
       "commodities",
@@ -941197,7 +941133,7 @@
       "europe"
     ],
     "first_seen": "2026-12-09T18:08:15.175872+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "smartrecruiters:vattenfall:744000166266199": {
@@ -944881,7 +944817,7 @@
     "location": "Bangalore, India",
     "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Bangalore-India/Infrastructure-Engineer_R_18195",
     "ats": "workday",
-    "posted_at": "Posted 18 Days Ago",
+    "posted_at": "Posted 19 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -961259,13 +961195,13 @@
     "location": "Canada Quebec QC Office",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Canada-Quebec-QC-Office/Software-Quality-Assurance-II_R327",
     "ats": "workday",
-    "posted_at": "Posted 16 Days Ago",
+    "posted_at": "Posted 17 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-12-14T17:45:02.014274+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:cloudera:/job/Hungary-Remote/Medior-Full-Stack-Engineer--React---Java-_261626": {
@@ -977140,7 +977076,7 @@
       "europe"
     ],
     "first_seen": "2026-12-17T10:40:35.316123+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:criteo:/job/Sao-Paulo/Account-Strategy-Intern_r21416": {
@@ -977158,7 +977094,7 @@
       "europe"
     ],
     "first_seen": "2026-12-17T10:40:35.316123+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "ashby:quantexa:a75695eb-8e07-4524-95f9-fbab421715da": {
@@ -988090,7 +988026,7 @@
     "location": "Home Worker - Poland",
     "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Home-Worker---Poland/Data-Engineer_R_18280",
     "ats": "workday",
-    "posted_at": "Posted 10 Days Ago",
+    "posted_at": "Posted 11 Days Ago",
     "category": "full-time",
     "tags": [
       "fintech",
@@ -990443,7 +990379,7 @@
       "europe"
     ],
     "first_seen": "2026-12-19T11:12:07.797842+00:00",
-    "last_seen": "2026-12-22T03:23:16.516983+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:remitly:/job/Seattle-Washington-United-States/Software-Development-Engineer-II--New-Markets_R_107142": {
@@ -990553,7 +990489,7 @@
     "location": "6 Locations",
     "url": "https://equinor.wd3.myworkdayjobs.com/en-US/EQNR/job/Stavanger-Norway/Opportunities-within-SURF--Subsea-Production-Systems--Subsea-Control-Systems--Umbilicals--Risers--Pipelines-and-Pipeline-Commissioning_JR108458",
     "ats": "workday",
-    "posted_at": "Posted 6 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "commodities",
@@ -990561,7 +990497,7 @@
       "europe"
     ],
     "first_seen": "2026-12-19T15:57:46.167824+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:fnz:/job/Pune-Job-Posting-Location---India/AI-Security---Data-Specialist_REQ-17658": {
@@ -992309,7 +992245,7 @@
     "location": "2 Locations",
     "url": "https://lgt.wd3.myworkdayjobs.com/en-US/lgtcurrentvacancies/job/Zurich/Avaloq-Developer-Portfolio-Management-80-100---f-m-d-_JR8215",
     "ats": "workday",
-    "posted_at": "Posted 9 Days Ago",
+    "posted_at": "Posted 11 Days Ago",
     "category": "full-time",
     "tags": [
       "asset-mgmt",
@@ -992317,7 +992253,7 @@
       "europe"
     ],
     "first_seen": "2026-12-21T05:58:00.000334+00:00",
-    "last_seen": "2026-12-24T09:02:48.030675+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:lgt:/job/Bendern/DevOps-Platform-Engineer---AI-Platforms-80-100---f-m-d-_JR7758-1": {
@@ -992327,7 +992263,7 @@
     "location": "2 Locations",
     "url": "https://lgt.wd3.myworkdayjobs.com/en-US/lgtcurrentvacancies/job/Bendern/DevOps-Platform-Engineer---AI-Platforms-80-100---f-m-d-_JR7758-1",
     "ats": "workday",
-    "posted_at": "Posted 10 Days Ago",
+    "posted_at": "Posted 12 Days Ago",
     "category": "full-time",
     "tags": [
       "asset-mgmt",
@@ -992335,7 +992271,7 @@
       "europe"
     ],
     "first_seen": "2026-12-21T05:58:00.000334+00:00",
-    "last_seen": "2026-12-24T09:02:48.030675+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:lgt:/job/Melbourne/Economist-Asset-Allocation-specialist_JR8526-1": {
@@ -992345,7 +992281,7 @@
     "location": "Melbourne",
     "url": "https://lgt.wd3.myworkdayjobs.com/en-US/lgtcurrentvacancies/job/Melbourne/Economist-Asset-Allocation-specialist_JR8526-1",
     "ats": "workday",
-    "posted_at": "Posted 16 Days Ago",
+    "posted_at": "Posted 18 Days Ago",
     "category": "full-time",
     "tags": [
       "asset-mgmt",
@@ -992353,7 +992289,7 @@
       "europe"
     ],
     "first_seen": "2026-12-21T05:58:00.000334+00:00",
-    "last_seen": "2026-12-24T09:02:48.030675+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "smartrecruiters:BoschGroup:744000168163559": {
@@ -1004026,7 +1003962,7 @@
     ],
     "first_seen": "2026-12-23T21:42:53.905664+00:00",
     "last_seen": "2026-12-26T01:26:06.129910+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:eeho:355374": {
     "uid": "oraclecloud:eeho:355374",
@@ -1004058,7 +1003994,7 @@
     ],
     "first_seen": "2026-12-23T21:42:53.905664+00:00",
     "last_seen": "2026-12-26T01:26:06.129910+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:eeho:353344": {
     "uid": "oraclecloud:eeho:353344",
@@ -1006455,13 +1006391,13 @@
     "location": "New York, NY (1271 AOA/6th Ave)",
     "url": "https://mizuho.wd1.myworkdayjobs.com/en-US/mizuhoamericas/job/New-York-NY-1271-AOA6th-Ave/Data-Engineer--Client-Relationship-Management--CRM--Solutions_R7625-3",
     "ats": "workday",
-    "posted_at": "Posted Today",
+    "posted_at": "Posted 2 Days Ago",
     "category": "full-time",
     "tags": [
       "bank"
     ],
     "first_seen": "2026-12-24T21:43:39.618582+00:00",
-    "last_seen": "2026-12-24T21:43:39.618582+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:rabobank:/job/Utrecht-Winthontlaan-1/Internship-Software-Engineering-Payments-Cards_JR_00149299": {
@@ -1006561,7 +1006497,7 @@
     ],
     "first_seen": "2026-12-24T21:43:39.618582+00:00",
     "last_seen": "2026-12-26T01:26:06.129910+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:vardaspace:8242981003": {
     "uid": "greenhouse:vardaspace:8242981003",
@@ -1006577,7 +1006513,7 @@
     ],
     "first_seen": "2026-12-24T21:43:39.618582+00:00",
     "last_seen": "2026-12-26T01:26:06.129910+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10637086": {
     "uid": "amazon:10637086",
@@ -1006730,13 +1006666,13 @@
     "location": "London, London, United Kingdom",
     "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/London-London-United-Kingdom/Applied-AI-Scientist--Data---Machine-Learning-_R401",
     "ats": "workday",
-    "posted_at": "Posted 7 Days Ago",
+    "posted_at": "Posted 8 Days Ago",
     "category": "full-time",
     "tags": [
       "swe"
     ],
     "first_seen": "2026-12-25T01:57:49.781455+00:00",
-    "last_seen": "2026-12-25T01:57:49.781455+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   },
   "workday:aviva:/job/London-UK/Associate---Infrastructure-Debt_R-176599-2": {
@@ -1007635,6 +1007571,38 @@
     ],
     "first_seen": "2026-12-26T14:23:11.151366+00:00",
     "last_seen": "2026-12-26T14:23:11.151366+00:00",
+    "active": true
+  },
+  "greenhouse:vardaspace:8243572003": {
+    "uid": "greenhouse:vardaspace:8243572003",
+    "company": "Varda Space",
+    "title": "Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles",
+    "location": "El Segundo, California, United States",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8243572003?gh_jid=8243572003",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-26T16:44:41-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-26T22:37:42.817032+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
+    "active": true
+  },
+  "greenhouse:vardaspace:8243566003": {
+    "uid": "greenhouse:vardaspace:8243566003",
+    "company": "Varda Space",
+    "title": "Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles",
+    "location": "El Segundo, California, United States",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8243566003?gh_jid=8243566003",
+    "ats": "greenhouse",
+    "posted_at": "2026-12-26T16:32:16-05:00",
+    "category": "full-time",
+    "tags": [
+      "swe"
+    ],
+    "first_seen": "2026-12-26T22:37:42.817032+00:00",
+    "last_seen": "2026-12-26T22:37:42.817032+00:00",
     "active": true
   }
 }
