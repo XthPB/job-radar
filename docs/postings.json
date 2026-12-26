@@ -1,7 +1,138 @@
 {
-  "generated_at": "2026-12-26T01:26:06.129910+00:00",
-  "count": 31887,
+  "generated_at": "2026-12-26T07:29:43.410578+00:00",
+  "count": 31877,
   "postings": [
+    {
+      "uid": "smartrecruiters:BoschGroup:744000169001989",
+      "company": "Bosch",
+      "title": "JMP-AI Security Engineer",
+      "location": "Su Zhou Shi, Jiang Su Sheng, cn",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169001989",
+      "ats": "smartrecruiters",
+      "posted_at": "2026-12-26T06:49:19.480Z",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
+    {
+      "uid": "smartrecruiters:BoschGroup:744000169001869",
+      "company": "Bosch",
+      "title": "JMP-Intelligent Driving System Architecture Engineer",
+      "location": "Su Zhou Shi, Jiang Su Sheng, cn",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169001869",
+      "ats": "smartrecruiters",
+      "posted_at": "2026-12-26T06:39:25.452Z",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
+    {
+      "uid": "smartrecruiters:BoschGroup:744000169001559",
+      "company": "Bosch",
+      "title": "JMP-AI Engineer",
+      "location": "wuxi, cn",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169001559",
+      "ats": "smartrecruiters",
+      "posted_at": "2026-12-26T06:20:57.481Z",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:20211",
+      "company": "Synopsys",
+      "title": "Applications Engineering, Engineer",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Applications-Engineering-Engineer-20211/20211?businessTitle=Applications+Engineering%2C+Engineer",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:20212",
+      "company": "Synopsys",
+      "title": "Applications Engineering Verification Intern",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Applications-Engineering-Verification-Intern-20212/20212?businessTitle=Applications+Engineering+Verification+Intern",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "internship",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:20208",
+      "company": "Synopsys",
+      "title": "Application Engineering Internship",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Application-Engineering-Internship-20208/20208?businessTitle=Application+Engineering+Internship",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "internship",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:19976",
+      "company": "Synopsys",
+      "title": "Analog/mixed-signal Design Engineer - 19976",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Analog-Design-Staff-Engineer-19976/19976?businessTitle=Analog%2Fmixed-signal+Design+Engineer+-+19976",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:20015",
+      "company": "Synopsys",
+      "title": "Analog Design Engineer - 20015",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Analog-Design-Engineer-20015/20015?businessTitle=Analog+Design+Engineer+-+20015",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
     {
       "uid": "workday:saxobank:/job/Headquarters/C---Software-Engineer--Price-Distribution_R-19708",
       "company": "Saxo Bank",
@@ -115,23 +246,6 @@
       "ats": "smartrecruiters",
       "posted_at": "2026-12-25T08:43:28.527Z",
       "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-12-25T16:03:57.463458+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:deliveryhero:744000168974089",
-      "company": "Delivery Hero",
-      "title": "Category Management Intern",
-      "location": "Madrid, es",
-      "url": "https://jobs.smartrecruiters.com/deliveryhero/744000168974089",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-12-25T12:37:43.035Z",
-      "category": "internship",
       "tags": [
         "swe",
         "europe"
@@ -6004,23 +6118,6 @@
       "category": "full-time",
       "tags": [
         "fintech",
-        "europe"
-      ],
-      "first_seen": "2026-12-23T02:59:04.876233+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:BoschGroup:744000168660021",
-      "company": "Bosch",
-      "title": "Enterprise Service Management Developer (AI Applications)_GS",
-      "location": "Suzhou, Jiangsu, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168660021",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-12-23T01:30:35.196Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
         "europe"
       ],
       "first_seen": "2026-12-23T02:59:04.876233+00:00",
@@ -16844,14 +16941,14 @@
       "location": "Home Worker - Poland",
       "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Home-Worker---Poland/Data-Engineer_R_18280",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-12-19T00:44:55.958309+00:00",
-      "last_seen": "2026-12-23T09:36:59.060500+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -18037,23 +18134,6 @@
         "bank",
         "quant",
         "swe"
-      ],
-      "first_seen": "2026-12-18T21:14:37.100750+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:egug:26017575",
-      "company": "American Express",
-      "title": "Software Engineer II",
-      "location": "Phoenix, AZ, United States",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017575",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-18",
-      "category": "full-time",
-      "tags": [
-        "fintech",
-        "bank"
       ],
       "first_seen": "2026-12-18T21:14:37.100750+00:00",
       "last_seen": "2026-12-26T01:26:06.129910+00:00",
@@ -21963,14 +22043,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
       "ats": "workday",
-      "posted_at": "Posted 7 Days Ago",
+      "posted_at": "Posted 8 Days Ago",
       "category": "internship",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-12-18T05:40:57.871725+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -21980,14 +22060,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Machine-Learning-Performance-Engineer_R3366-5",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-12-18T05:40:57.871725+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -47761,38 +47841,6 @@
       "active": true
     },
     {
-      "uid": "workday:salesforce:/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1",
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - Demand & Delivery",
-      "location": "Indiana - Indianapolis",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1",
-      "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-11T00:49:17.224494+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:salesforce:/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377-1",
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - Q2C Innovation",
-      "location": "Indiana - Indianapolis",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377-1",
-      "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
-      "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-11T00:49:17.224494+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:salesforce:/job/France---Paris/Specialist-Solution-Engineer---Agentforce-Operations_JR370447",
       "company": "Salesforce",
       "title": "Specialist Solution Engineer - Agentforce Operations",
@@ -49424,14 +49472,14 @@
       "location": "Bangalore, India",
       "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Bangalore-India/Infrastructure-Engineer_R_18195",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-12-10T07:44:30.647390+00:00",
-      "last_seen": "2026-12-23T09:36:59.060500+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -71502,6 +71550,22 @@
       "active": true
     },
     {
+      "uid": "avature:synopsys.avature.net:19861",
+      "company": "Synopsys",
+      "title": "AI Solutions Engineer - Chip Development",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/AI-Staff-Engineer/19861?businessTitle=AI+Solutions+Engineer+-+Chip+Development",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-12-03T02:46:52.353141+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
+    {
       "uid": "oraclecloud:edbz:25020459",
       "company": "Texas Instruments",
       "title": "Plasma Process Engineer (DMOS5- Dallas)",
@@ -86512,40 +86576,6 @@
       "active": true
     },
     {
-      "uid": "smartrecruiters:BoschGroup:744000164220900",
-      "company": "Bosch",
-      "title": "Inverter Software Engineer_HC",
-      "location": "Wuxi, Jiangsu, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164220900",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-11-30T04:10:30.191Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-30T04:20:59.140911+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:BoschGroup:744000164221129",
-      "company": "Bosch",
-      "title": "Control Engineering Leader_HC",
-      "location": "Wuxi, Jiangsu, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164221129",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-11-30T04:00:01.057Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-30T04:20:59.140911+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
       "uid": "smartrecruiters:BoschGroup:744000164214437",
       "company": "Bosch",
       "title": "eAxle engineering order management",
@@ -87986,14 +88016,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Contract-Software-Engineer---TAG_R3560",
       "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
+      "posted_at": "Posted 28 Days Ago",
       "category": "full-time",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-11-27T20:26:28.758567+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -94493,23 +94523,6 @@
       "ats": "smartrecruiters",
       "posted_at": "2026-11-26T07:11:44.665Z",
       "category": "internship",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-26T11:11:26.927949+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:BoschGroup:744000163813430",
-      "company": "Bosch",
-      "title": "Compressor Engineer_HC",
-      "location": "Wuxi, Jiangsu, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163813430",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-11-26T07:08:48.855Z",
-      "category": "full-time",
       "tags": [
         "swe",
         "europe"
@@ -101456,22 +101469,6 @@
       "active": true
     },
     {
-      "uid": "eightfold:netapp:45314860",
-      "company": "NetApp",
-      "title": "Business Systems Analyst",
-      "location": "Bangalore, India Office (BANGALORE)",
-      "url": "https://netapp.eightfold.ai/careers/job/45314860",
-      "ats": "eightfold",
-      "posted_at": 1793650834,
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-25T19:28:33.876852+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:usaa:/job/Plano-Legacy/Infrastructure-Engineer-II_R0122825",
       "company": "USAA",
       "title": "Infrastructure Engineer II",
@@ -102065,23 +102062,6 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163606219",
       "ats": "smartrecruiters",
       "posted_at": "2026-11-25T04:29:29.978Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-25T09:23:33.575773+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:BoschGroup:744000163589152",
-      "company": "Bosch",
-      "title": "Embedded Software Engineer_HC",
-      "location": "Wuxi, Jiangsu, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163589152",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-11-25T01:39:08.547Z",
       "category": "full-time",
       "tags": [
         "swe",
@@ -107054,14 +107034,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883",
       "ats": "workday",
-      "posted_at": "Posted 29 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "internship",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-11-24T16:02:09.304104+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -117763,23 +117743,6 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163133149",
       "ats": "smartrecruiters",
       "posted_at": "2026-11-23T02:22:57.086Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-23T08:36:58.637176+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:BoschGroup:744000163133069",
-      "company": "Bosch",
-      "title": "Refrigeration Cycle Simulation Engineer_HC",
-      "location": "Wuxi, Jiangsu, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163133069",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-11-23T02:21:20.323Z",
       "category": "full-time",
       "tags": [
         "swe",
@@ -131020,40 +130983,6 @@
       "active": true
     },
     {
-      "uid": "smartrecruiters:BoschGroup:744000162542319",
-      "company": "Bosch",
-      "title": "Purchasing Quality Engineer_HC",
-      "location": "Wuhu, Anhui, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162542319",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-11-19T15:25:54.581Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-19T18:43:28.290471+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:BoschGroup:744000162541729",
-      "company": "Bosch",
-      "title": "Purchasing Engineer/Expert (Value Analysis/Value Engineering)_HC",
-      "location": "Wuhu, Anhui, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162541729",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-11-19T15:22:44.565Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-19T18:43:28.290471+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
       "uid": "smartrecruiters:BoschGroup:744000162527759",
       "company": "Bosch",
       "title": "Beszerzési Minőségbiztosítási Mérnök - autóipari terület | Purchasing Quality Engineer - automotive area",
@@ -136500,14 +136429,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/OpenStack-Engineer--Contractor-_R3862",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-11-18T20:01:34.870821+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -157811,23 +157740,6 @@
       "active": true
     },
     {
-      "uid": "smartrecruiters:BoschGroup:744000161675399",
-      "company": "Bosch",
-      "title": "AI学习与组织能力顾问_RBCN",
-      "location": "Suzhou, Jiangsu, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161675399",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-11-15T10:08:02.088Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-15T14:29:44.004216+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:cisco:/job/Tel-Aviv-Yafo-Israel/Software-Engineering-Technical-Leader_2030297",
       "company": "Cisco",
       "title": "Software Engineering Technical Leader",
@@ -164403,23 +164315,6 @@
       "active": true
     },
     {
-      "uid": "workday:capitalone:/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1",
-      "company": "Capital One",
-      "title": "Associate, Data Scientist - US Card",
-      "location": "McLean, VA",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "bank",
-        "fintech"
-      ],
-      "first_seen": "2026-11-12T20:11:27.039892+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:jpmc:210806333",
       "company": "J.P. Morgan",
       "title": "2027 Asset & Wealth Management International Private Bank LatAm MBA Summer Associate Program",
@@ -169849,7 +169744,7 @@
         "uk"
       ],
       "first_seen": "2026-11-11T23:12:12.419872+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -169866,7 +169761,7 @@
         "uk"
       ],
       "first_seen": "2026-11-11T23:12:12.419872+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -179673,7 +179568,7 @@
         "uk"
       ],
       "first_seen": "2026-11-10T07:52:09.000915+00:00",
-      "last_seen": "2026-12-23T09:36:59.060500+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -207783,6 +207678,22 @@
       "active": true
     },
     {
+      "uid": "avature:synopsys.avature.net:19485",
+      "company": "Synopsys",
+      "title": "Applications Engineer – Verification & AI Solutions",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Applications-Engineer-Verification-AI-Solutions-19485/19485?businessTitle=Applications+Engineer+%E2%80%93+Verification+%26+AI+Solutions",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-03T19:39:54.922208+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
+    {
       "uid": "workday:blueorigin:/job/Space-Coast-FL/Fluids-Test-Engineer-III---Lunar-Permanence_R74925",
       "company": "Blue Origin",
       "title": "Fluids Test Engineer III - Lunar Permanence",
@@ -215364,6 +215275,38 @@
       ],
       "first_seen": "2026-11-02T16:39:53.549066+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:19494",
+      "company": "Synopsys",
+      "title": "Applications Engineering, Engineer",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Applications-Engineering-Engineer-19494/19494?businessTitle=Applications+Engineering%2C+Engineer",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-02T16:39:53.549066+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "active": true
+    },
+    {
+      "uid": "avature:synopsys.avature.net:19547",
+      "company": "Synopsys",
+      "title": "Applications Engineer, SoC Design & Verification",
+      "location": "",
+      "url": "https://synopsys.avature.net/careers/JobDetail/Applications-Engineering-Sr-Engineer-19547/19547?businessTitle=Applications+Engineer%2C+SoC+Design+%26+Verification",
+      "ats": "avature",
+      "posted_at": null,
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2026-11-02T16:39:53.549066+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -252153,7 +252096,7 @@
         "uk"
       ],
       "first_seen": "2026-10-22T12:09:57.935290+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -253125,7 +253068,7 @@
         "uk"
       ],
       "first_seen": "2026-10-22T06:14:18.603679+00:00",
-      "last_seen": "2026-12-23T09:36:59.060500+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -256483,14 +256426,14 @@
       "location": "Bangalore, India",
       "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Bangalore-India/ServiceNow-Engineer_R_17544-2",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-10-21T15:43:12.579984+00:00",
-      "last_seen": "2026-12-23T09:36:59.060500+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -262507,7 +262450,7 @@
         "uk"
       ],
       "first_seen": "2026-10-20T05:30:24.846147+00:00",
-      "last_seen": "2026-12-23T09:36:59.060500+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -272054,7 +271997,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-12-25T20:31:26-05:00",
+      "posted_at": "2026-12-26T01:31:30-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -292733,23 +292676,6 @@
       "active": true
     },
     {
-      "uid": "smartrecruiters:BoschGroup:744000154663199",
-      "company": "Bosch",
-      "title": "Embodied AI Engineer (Humanoid Robotics)_RBCN",
-      "location": "Shanghai, Shanghai, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154663199",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-10-09T12:17:17.130Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-09T13:59:10.439241+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true
-    },
-    {
       "uid": "smartrecruiters:BoschGroup:744000154652409",
       "company": "Bosch",
       "title": "EMC Engineer (Power Electronics)_EM",
@@ -303025,7 +302951,7 @@
         "uk"
       ],
       "first_seen": "2026-10-06T19:12:11.269095+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -306929,7 +306855,7 @@
         "uk"
       ],
       "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true
     },
     {
@@ -313426,14 +313352,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/HR-Placement-Year_R3759",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "internship",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313451,7 +313377,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313469,7 +313395,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313487,7 +313413,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313505,7 +313431,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313523,7 +313449,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313541,7 +313467,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313559,7 +313485,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313577,7 +313503,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313595,7 +313521,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313613,7 +313539,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313631,7 +313557,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313649,7 +313575,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313667,7 +313593,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313685,7 +313611,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313703,7 +313629,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313721,7 +313647,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313732,14 +313658,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Software-Engineer---AI_R3548",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313757,7 +313683,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313768,14 +313694,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/AI-Engineer_R3544",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 5 Days Ago",
       "category": "full-time",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313793,7 +313719,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313811,7 +313737,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313829,7 +313755,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313847,7 +313773,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313865,7 +313791,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313883,7 +313809,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -313901,7 +313827,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -324237,7 +324163,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T01:57:49.781455+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -324255,7 +324181,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T01:57:49.781455+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -324273,7 +324199,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T01:57:49.781455+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -324291,7 +324217,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T01:57:49.781455+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -324309,7 +324235,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T01:57:49.781455+00:00",
+      "last_seen": "2026-12-26T07:29:43.410578+00:00",
       "active": true,
       "backfill": true
     },
@@ -375785,24 +375711,6 @@
       "backfill": true
     },
     {
-      "uid": "smartrecruiters:BoschGroup:744000143977409",
-      "company": "Bosch",
-      "title": "Cybersecurity AI Development & Testing Engineer_GS",
-      "location": "Shanghai, Shanghai, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143977409",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-08-18T04:05:40.854Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "smartrecruiters:BoschGroup:744000143758952",
       "company": "Bosch",
       "title": "[EDA] Intern for Embedded Software",
@@ -376206,24 +376114,6 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141203534",
       "ats": "smartrecruiters",
       "posted_at": "2026-08-03T08:42:49.564Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "smartrecruiters:BoschGroup:744000140391125",
-      "company": "Bosch",
-      "title": "Indirect Purchasing Category Expert (IT & Engineering Service)_GS",
-      "location": "Suzhou, Jiangsu, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140391125",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-07-29T07:00:25.557Z",
       "category": "full-time",
       "tags": [
         "swe",
@@ -377070,42 +376960,6 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129087789",
       "ats": "smartrecruiters",
       "posted_at": "2026-05-29T03:56:09.239Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "smartrecruiters:BoschGroup:744000128696345",
-      "company": "Bosch",
-      "title": "Cost Engineer_HC",
-      "location": "Wuxi, Jiangsu, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000128696345",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-05-27T11:00:50.248Z",
-      "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "smartrecruiters:BoschGroup:744000128695059",
-      "company": "Bosch",
-      "title": "Cost Engineer_HC",
-      "location": "Wuxi, Jiangsu, cn",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000128695059",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-05-27T10:52:27.131Z",
       "category": "full-time",
       "tags": [
         "swe",
@@ -411568,23 +411422,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10556562/software-development-engineer-cloudfront-media-entertainment",
       "ats": "amazon",
       "posted_at": "2026-09-22",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "amazon:10554765",
-      "company": "Amazon",
-      "title": "Software Development Engineer III,  Seller and AM GenAI Tools",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10554765/software-development-engineer-iii-seller-and-am-genai-tools",
-      "ats": "amazon",
-      "posted_at": "2026-09-21",
       "category": "full-time",
       "tags": [
         "swe"
@@ -477765,23 +477602,6 @@
       "url": "https://netapp.eightfold.ai/careers/job/40688787",
       "ats": "eightfold",
       "posted_at": 1772752893,
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "eightfold:netapp:44410367",
-      "company": "NetApp",
-      "title": "Salesforce Developer",
-      "location": "Bangalore, India Office (BANGALORE)",
-      "url": "https://netapp.eightfold.ai/careers/job/44410367",
-      "ats": "eightfold",
-      "posted_at": 1788848225,
       "category": "full-time",
       "tags": [
         "swe"
