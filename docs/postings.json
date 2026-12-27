@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T16:24:54.390596+00:00",
-  "count": 31841,
+  "generated_at": "2026-12-27T20:50:06.224831+00:00",
+  "count": 31825,
   "postings": [
     {
       "uid": "oraclecloud:jpmc:210817157",
@@ -1185,22 +1185,6 @@
       "location": "Seattle, Washington, USA",
       "url": "https://www.amazon.jobs/en/jobs/10636896/software-development-engineer-ii-ec2-ec2-capacity-blocks",
       "ats": "amazon",
-      "posted_at": "2026-12-24",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-24T21:43:39.618582+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:eeho:355417",
-      "company": "Oracle",
-      "title": "Software Developer 3",
-      "location": "Nashville, TN, United States",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355417",
-      "ats": "oraclecloud",
       "posted_at": "2026-12-24",
       "category": "full-time",
       "tags": [
@@ -13429,38 +13413,6 @@
       "category": "full-time",
       "tags": [
         "gaming"
-      ],
-      "first_seen": "2026-12-21T14:10:17.195117+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:expedia:/job/India---Gurgaon/Software-Development-Engineer-III_R-111636",
-      "company": "Expedia",
-      "title": "Software Development Engineer III",
-      "location": "India - Gurgaon",
-      "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Software-Development-Engineer-III_R-111636",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-21T14:10:17.195117+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:expedia:/job/India---Gurgaon/Data-Engineer-III_R-111696",
-      "company": "Expedia",
-      "title": "Data Engineer III",
-      "location": "India - Gurgaon",
-      "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Data-Engineer-III_R-111696",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
       ],
       "first_seen": "2026-12-21T14:10:17.195117+00:00",
       "last_seen": "2026-12-27T02:05:41.372654+00:00",
@@ -38039,22 +37991,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10628282/software-development-engineer-ace-rtx",
       "ats": "amazon",
       "posted_at": "2026-12-15",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-15T13:32:41.891197+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10627529",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Ads AI Core Infra",
-      "location": "Seattle, Washington, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10627529/software-development-engineer-ads-ai-core-infra",
-      "ats": "amazon",
-      "posted_at": "2026-12-14",
       "category": "full-time",
       "tags": [
         "swe"
@@ -82170,23 +82106,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:egug:26017162",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017162",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-13",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-11-30T15:53:25.271802+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:ghr:/job/Chicago/Cryptography-Inventory-Developer---Net-Developer_26044066",
       "company": "Bank of America",
       "title": "Cryptography Inventory Developer - .Net Developer",
@@ -118067,22 +117986,6 @@
       "url": "https://synopsys.avature.net/careers/JobDetail/Applications-Engineering-Sr-Engineer-19863/19863?businessTitle=Field+Applications+Engineer%2C+Design+and+Verification",
       "ats": "avature",
       "posted_at": null,
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-23T08:36:58.637176+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:edbz:25017780",
-      "company": "Texas Instruments",
-      "title": "Software Engineer - AIML",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017780",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-23",
       "category": "full-time",
       "tags": [
         "swe"
@@ -160681,7 +160584,7 @@
       "uid": "rippling:rippling:08c74482-4cee-45df-aa56-11fe9474a473",
       "company": "Rippling",
       "title": "Implementation Specialist, Platform",
-      "location": "Berlin, Germany",
+      "location": "Dublin, Ireland",
       "url": "https://ats.rippling.com/rippling/jobs/08c74482-4cee-45df-aa56-11fe9474a473",
       "ats": "rippling",
       "posted_at": null,
@@ -187536,22 +187439,6 @@
       ],
       "first_seen": "2026-11-06T22:29:28.561181+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10598905",
-      "company": "Amazon",
-      "title": "Software Dev Engineer, Amazon Leo Customer Terminal Software",
-      "location": "Austin, Texas, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10598905/software-dev-engineer-amazon-leo-customer-terminal-software",
-      "ats": "amazon",
-      "posted_at": "2026-11-06",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-06T22:29:28.561181+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
       "active": true
     },
     {
@@ -259452,22 +259339,6 @@
       "active": true
     },
     {
-      "uid": "greenhouse:asteralabs:4745535005",
-      "company": "Astera Labs",
-      "title": "Firmware Engineer",
-      "location": "San Jose, California, United States",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4745535005",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-21T17:43:32-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-20T19:25:43.675630+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
       "uid": "ashby:hex:b3921203-d928-40ac-9675-a58a9cdbaafa",
       "company": "Hex",
       "title": "Software Engineer, Infrastructure",
@@ -270160,7 +270031,7 @@
       "uid": "rippling:rippling:34c9af5f-e70c-4923-95db-31524cbb665a",
       "company": "Rippling",
       "title": "Platform Solutions Consultant",
-      "location": "Chicago, IL",
+      "location": "New York, NY",
       "url": "https://ats.rippling.com/rippling/jobs/34c9af5f-e70c-4923-95db-31524cbb665a",
       "ats": "rippling",
       "posted_at": null,
@@ -271452,7 +271323,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-12-27T11:31:23-05:00",
+      "posted_at": "2026-12-27T14:01:27-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -271826,38 +271697,6 @@
       "title": "PECVD Process Engineer, Solar Cells (Starlink)",
       "location": "Bastrop, TX",
       "url": "https://boards.greenhouse.io/spacex/jobs/8888684002?gh_jid=8888684002",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-12T18:48:43-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-16T05:15:17.305577+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "greenhouse:spacex:8893743002",
-      "company": "SpaceX",
-      "title": "Security Engineer",
-      "location": "Bastrop, TX",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8893743002?gh_jid=8893743002",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-12T18:48:43-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-16T05:15:17.305577+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "greenhouse:spacex:8893742002",
-      "company": "SpaceX",
-      "title": "Security Engineer",
-      "location": "Starbase, TX",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8893742002?gh_jid=8893742002",
       "ats": "greenhouse",
       "posted_at": "2026-12-12T18:48:43-05:00",
       "category": "full-time",
@@ -396509,23 +396348,6 @@
       "backfill": true
     },
     {
-      "uid": "greenhouse:spacex:8672670002",
-      "company": "SpaceX",
-      "title": "Fluid Systems Engineer, Solar Cell Factory (Starlink)",
-      "location": "Bastrop, TX",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8672670002?gh_jid=8672670002",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-12T18:48:43-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "greenhouse:spacex:8858634002",
       "company": "SpaceX",
       "title": "FPGA/ASIC Design Engineer (Silicon Engineering)",
@@ -399251,74 +399073,6 @@
       "title": "Screen Printing Equipment Engineer, Solar Cells (Starlink)",
       "location": "Bastrop, TX",
       "url": "https://boards.greenhouse.io/spacex/jobs/8653801002?gh_jid=8653801002",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-12T18:48:43-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "greenhouse:spacex:8567571002",
-      "company": "SpaceX",
-      "title": "Security Engineer",
-      "location": "Hawthorne, CA",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8567571002?gh_jid=8567571002",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-12T18:48:43-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "greenhouse:spacex:8611050002",
-      "company": "SpaceX",
-      "title": "Security Engineer (Blue Team)",
-      "location": "Redmond, WA",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8611050002?gh_jid=8611050002",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-12T18:48:43-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "greenhouse:spacex:8611223002",
-      "company": "SpaceX",
-      "title": "Security Engineer (Blue Team)",
-      "location": "Hawthorne, CA",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8611223002?gh_jid=8611223002",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-12T18:48:43-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "greenhouse:spacex:8650242002",
-      "company": "SpaceX",
-      "title": "Security Engineer (Detection Engineering)",
-      "location": "Redmond, WA",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8650242002?gh_jid=8650242002",
       "ats": "greenhouse",
       "posted_at": "2026-12-12T18:48:43-05:00",
       "category": "full-time",
@@ -483133,22 +482887,6 @@
       "ats": "greenhouse",
       "posted_at": "2026-12-04T14:24:15-05:00",
       "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-09-28T22:10:18.293356+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "greenhouse:lyft:8843341002",
-      "company": "Lyft",
-      "title": "Applied Scientist Intern, PhD (Summer 2027)",
-      "location": "San Francisco, CA",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-14T03:55:18-05:00",
-      "category": "internship",
       "tags": [
         "swe"
       ],

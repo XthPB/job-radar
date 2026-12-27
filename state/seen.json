@@ -76097,7 +76097,7 @@
     ],
     "first_seen": "2026-09-28T22:10:18.293356+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:lyft:8802222002": {
     "uid": "greenhouse:lyft:8802222002",
@@ -252661,7 +252661,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "greenhouse:spacex:8858634002": {
@@ -257098,7 +257098,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "greenhouse:spacex:8567522002": {
@@ -257132,7 +257132,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "greenhouse:spacex:8611223002": {
@@ -257149,7 +257149,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "greenhouse:spacex:8650242002": {
@@ -257166,7 +257166,7 @@
     ],
     "first_seen": "2026-10-04T22:31:38.852569+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true,
+    "active": false,
     "backfill": true
   },
   "greenhouse:spacex:8854691002": {
@@ -438580,22 +438580,6 @@
     "last_seen": "2026-11-09T17:01:03.323661+00:00",
     "active": false
   },
-  "workday:mufgub:/job/Irving-TX/XMLNAME-2027-Summer-Analyst---GFCD---Irving--TX_10079173-WD-2": {
-    "uid": "workday:mufgub:/job/Irving-TX/XMLNAME-2027-Summer-Analyst---GFCD---Irving--TX_10079173-WD-2",
-    "company": "MUFG",
-    "title": "2027 Summer Analyst - Global Financial Crimes Division - Irving, TX",
-    "location": "Irving, TX",
-    "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Irving-TX/XMLNAME-2027-Summer-Analyst---GFCD---Irving--TX_10079173-WD-2",
-    "ats": "workday",
-    "posted_at": "Posted Today",
-    "category": "internship",
-    "tags": [
-      "bank"
-    ],
-    "first_seen": "2026-10-07T21:41:16.789453+00:00",
-    "last_seen": "2026-10-28T20:39:54.902830+00:00",
-    "active": false
-  },
   "avature:recruitment.macquarie.com:23369": {
     "uid": "avature:recruitment.macquarie.com:23369",
     "company": "Macquarie",
@@ -505693,7 +505677,7 @@
     ],
     "first_seen": "2026-10-16T05:15:17.305577+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:spacex:8893742002": {
     "uid": "greenhouse:spacex:8893742002",
@@ -505709,7 +505693,7 @@
     ],
     "first_seen": "2026-10-16T05:15:17.305577+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "greenhouse:spacex:8893744002": {
     "uid": "greenhouse:spacex:8893744002",
@@ -507897,7 +507881,7 @@
     "location": "Canada",
     "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
     "ats": "greenhouse",
-    "posted_at": "2026-12-27T11:31:23-05:00",
+    "posted_at": "2026-12-27T14:01:27-05:00",
     "category": "full-time",
     "tags": [
       "swe"
@@ -508705,7 +508689,7 @@
     "uid": "rippling:rippling:34c9af5f-e70c-4923-95db-31524cbb665a",
     "company": "Rippling",
     "title": "Platform Solutions Consultant",
-    "location": "Chicago, IL",
+    "location": "New York, NY",
     "url": "https://ats.rippling.com/rippling/jobs/34c9af5f-e70c-4923-95db-31524cbb665a",
     "ats": "rippling",
     "posted_at": null,
@@ -534306,7 +534290,7 @@
     ],
     "first_seen": "2026-10-20T19:25:43.675630+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "ashby:hex:b3921203-d928-40ac-9675-a58a9cdbaafa": {
     "uid": "ashby:hex:b3921203-d928-40ac-9675-a58a9cdbaafa",
@@ -609466,22 +609450,6 @@
     ],
     "first_seen": "2026-10-28T20:39:54.902830+00:00",
     "last_seen": "2026-12-03T02:46:52.353141+00:00",
-    "active": false
-  },
-  "workday:paypal:/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0138615": {
-    "uid": "workday:paypal:/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0138615",
-    "company": "PayPal",
-    "title": "Software Engineer",
-    "location": "New York City, New York, United States of America",
-    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0138615",
-    "ats": "workday",
-    "posted_at": "Posted Today",
-    "category": "full-time",
-    "tags": [
-      "fintech"
-    ],
-    "first_seen": "2026-10-28T20:39:54.902830+00:00",
-    "last_seen": "2026-10-28T20:39:54.902830+00:00",
     "active": false
   },
   "workday:remitly:/job/Seattle-Washington-United-States/Senior-Software-Engineer--Remitly-Business_R_106634": {
@@ -705117,7 +705085,7 @@
     ],
     "first_seen": "2026-11-06T22:29:28.561181+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10598904": {
     "uid": "amazon:10598904",
@@ -756941,7 +756909,7 @@
     "uid": "rippling:rippling:08c74482-4cee-45df-aa56-11fe9474a473",
     "company": "Rippling",
     "title": "Implementation Specialist, Platform",
-    "location": "Berlin, Germany",
+    "location": "Dublin, Ireland",
     "url": "https://ats.rippling.com/rippling/jobs/08c74482-4cee-45df-aa56-11fe9474a473",
     "ats": "rippling",
     "posted_at": null,
@@ -833067,7 +833035,7 @@
     ],
     "first_seen": "2026-11-23T08:36:58.637176+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:iaziqy:304810": {
     "uid": "oraclecloud:iaziqy:304810",
@@ -880487,7 +880455,7 @@
     ],
     "first_seen": "2026-11-30T15:53:25.271802+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "workday:ghr:/job/Chicago/Cryptography-Inventory-Developer---Net-Developer_26044066": {
     "uid": "workday:ghr:/job/Chicago/Cryptography-Inventory-Developer---Net-Developer_26044066",
@@ -952466,7 +952434,7 @@
     ],
     "first_seen": "2026-12-15T13:32:41.891197+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "amazon:10628705": {
     "uid": "amazon:10628705",
@@ -980897,7 +980865,7 @@
     ],
     "first_seen": "2026-12-21T14:10:17.195117+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "workday:expedia:/job/India---Gurgaon/Data-Engineer-III_R-111696": {
     "uid": "workday:expedia:/job/India---Gurgaon/Data-Engineer-III_R-111696",
@@ -980913,7 +980881,7 @@
     ],
     "first_seen": "2026-12-21T14:10:17.195117+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:eeho:354598": {
     "uid": "oraclecloud:eeho:354598",
@@ -993788,7 +993756,7 @@
     ],
     "first_seen": "2026-12-24T21:43:39.618582+00:00",
     "last_seen": "2026-12-27T02:05:41.372654+00:00",
-    "active": true
+    "active": false
   },
   "oraclecloud:eeho:353986": {
     "uid": "oraclecloud:eeho:353986",
