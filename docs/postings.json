@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T09:04:27.571711+00:00",
-  "count": 31851,
+  "generated_at": "2026-12-27T16:24:54.390596+00:00",
+  "count": 31841,
   "postings": [
     {
       "uid": "oraclecloud:jpmc:210817157",
@@ -95,7 +95,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-12-26T14:23:11.151366+00:00",
-      "last_seen": "2026-12-26T14:23:11.151366+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -111,7 +111,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-12-26T14:23:11.151366+00:00",
-      "last_seen": "2026-12-26T14:23:11.151366+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -127,7 +127,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-12-26T14:23:11.151366+00:00",
-      "last_seen": "2026-12-26T14:23:11.151366+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -143,7 +143,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-12-26T14:23:11.151366+00:00",
-      "last_seen": "2026-12-26T14:23:11.151366+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -159,7 +159,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-12-26T14:23:11.151366+00:00",
-      "last_seen": "2026-12-26T14:23:11.151366+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -1243,22 +1243,6 @@
       "active": true
     },
     {
-      "uid": "eightfold:netapp:44582852",
-      "company": "NetApp",
-      "title": "Software Engineer",
-      "location": "Tel Aviv Cloud, Israel Office (TELAVIV)",
-      "url": "https://netapp.eightfold.ai/careers/job/44582852",
-      "ats": "eightfold",
-      "posted_at": 1789901167,
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-24T21:43:39.618582+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:nordstrom:/job/Boca-Raton-FL/Asset-Protection---Agent---University-Commons-Rack_R-904692",
       "company": "Nordstrom",
       "title": "Asset Protection - Agent - University Commons Rack",
@@ -1785,22 +1769,6 @@
       "ats": "oraclecloud",
       "posted_at": "2026-12-24",
       "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-24T16:39:58.711421+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:eeho:355411",
-      "company": "Oracle",
-      "title": "Software Developer 2",
-      "location": "Austin, TX, United States",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355411",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-24",
-      "category": "full-time",
       "tags": [
         "swe"
       ],
@@ -4270,22 +4238,6 @@
       "ats": "oraclecloud",
       "posted_at": "2026-12-23",
       "category": "internship",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-23T21:42:53.905664+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:eeho:355374",
-      "company": "Oracle",
-      "title": "Software Developer 3",
-      "location": "Kansas City, MO, United States",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355374",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-23",
-      "category": "full-time",
       "tags": [
         "swe"
       ],
@@ -11320,14 +11272,14 @@
       "location": "Orlando",
       "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers/job/Orlando/Network-Engineer_JR2614",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "europe"
       ],
       "first_seen": "2026-12-21T22:09:02.252489+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -11337,14 +11289,14 @@
       "location": "Chennai Perungudi",
       "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers/job/Chennai-Perungudi/IAM-Operation-Engineer_JR2577",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "europe"
       ],
       "first_seen": "2026-12-21T22:09:02.252489+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -15472,14 +15424,14 @@
       "location": "Shanghai",
       "url": "https://gunvor.wd3.myworkdayjobs.com/en-US/Gunvor_Careers/job/Shanghai/Trade-Support-Intern_JR102906-1",
       "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-19T15:57:46.167824+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -15489,7 +15441,7 @@
       "location": "6 Locations",
       "url": "https://equinor.wd3.myworkdayjobs.com/en-US/EQNR/job/Stavanger-Norway/Opportunities-within-SURF--Subsea-Production-Systems--Subsea-Control-Systems--Umbilicals--Risers--Pipelines-and-Pipeline-Commissioning_JR108458",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
@@ -15497,7 +15449,7 @@
         "europe"
       ],
       "first_seen": "2026-12-19T15:57:46.167824+00:00",
-      "last_seen": "2026-12-26T22:37:42.817032+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -15507,14 +15459,14 @@
       "location": "Pune Job Posting Location - India",
       "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Pune-Job-Posting-Location---India/AI-Security---Data-Specialist_REQ-17658",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-12-19T15:57:46.167824+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -15524,14 +15476,14 @@
       "location": "Johannesburg - South Africa",
       "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Johannesburg---South-Africa/Specialist-Cloud-Engineer_REQ-17682",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-12-19T15:57:46.167824+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -15541,14 +15493,14 @@
       "location": "2 Locations",
       "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Pune-Job-Posting-Location---India/Workplace-Technology-Infrastructure-Engineer_REQ-17694",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-12-19T15:57:46.167824+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -15672,14 +15624,14 @@
       "location": "Remote - Austin Metro",
       "url": "https://dimensional.wd5.myworkdayjobs.com/en-US/DFA_Careers/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
         "quant"
       ],
       "first_seen": "2026-12-19T11:12:07.797842+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -16979,14 +16931,14 @@
       "location": "Home Worker - Poland",
       "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Home-Worker---Poland/Data-Engineer_R_18280",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-12-19T00:44:55.958309+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -22081,14 +22033,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "internship",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-12-18T05:40:57.871725+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -22098,14 +22050,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Machine-Learning-Performance-Engineer_R3366-5",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 13 Days Ago",
       "category": "full-time",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-12-18T05:40:57.871725+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -35751,14 +35703,14 @@
       "location": "Tallinn",
       "url": "https://gunvor.wd3.myworkdayjobs.com/en-US/Gunvor_Careers/job/Tallinn/AI-Engineer_JR102901-1",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-15T13:32:41.891197+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -39159,7 +39111,7 @@
       "location": "Edinburgh",
       "url": "https://bailliegifford.wd3.myworkdayjobs.com/en-US/BaillieGiffordCareers/job/Edinburgh/Data-Analytics-Engineer---Data-Analytics---Enablement_R0004687",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
@@ -42532,14 +42484,14 @@
       "location": "Chennai Perungudi",
       "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers/job/Chennai-Perungudi/ServiceNow-Developer_JR2583-1",
       "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "europe"
       ],
       "first_seen": "2026-12-12T07:56:28.524614+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -44557,23 +44509,6 @@
       "ats": "smartrecruiters",
       "posted_at": "2026-12-11T13:43:08.388Z",
       "category": "full-time",
-      "tags": [
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-12-11T15:55:40.376854+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "smartrecruiters:deliveryhero:744000166626420",
-      "company": "Delivery Hero",
-      "title": "Internship Program - Morocco - 2027 ",
-      "location": "Casablanca, ma",
-      "url": "https://jobs.smartrecruiters.com/deliveryhero/744000166626420",
-      "ats": "smartrecruiters",
-      "posted_at": "2026-12-11T10:55:55.895Z",
-      "category": "internship",
       "tags": [
         "swe",
         "europe"
@@ -48961,14 +48896,14 @@
       "location": "London",
       "url": "https://gunvor.wd3.myworkdayjobs.com/en-US/Gunvor_Careers/job/London/Quantitative-Analyst---Portfolio-Optimization_JR102886-1",
       "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-10T07:44:30.647390+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -49317,14 +49252,14 @@
       "location": "Bangalore, India",
       "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Bangalore-India/Infrastructure-Engineer_R_18195",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 20 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-12-10T07:44:30.647390+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -51238,7 +51173,7 @@
       "location": "Port of Tyne, Great Britain",
       "url": "https://equinor.wd3.myworkdayjobs.com/en-US/EQNR/job/Port-of-Tyne-Great-Britain/Control-Room-Operator---Control-Engineer_JR108411",
       "ats": "workday",
-      "posted_at": "Posted 17 Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
@@ -51246,7 +51181,7 @@
         "europe"
       ],
       "first_seen": "2026-12-09T18:08:15.175872+00:00",
-      "last_seen": "2026-12-26T22:37:42.817032+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -70487,7 +70422,7 @@
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
       "ats": "greenhouse",
-      "posted_at": "2026-12-24T19:14:26-05:00",
+      "posted_at": "2026-12-27T07:14:40-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -83400,14 +83335,14 @@
       "location": "Gurugram Job Posting Location - India",
       "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Gurugram-Job-Posting-Location---India/Automation-Engineer-Specialist_REQ-17673",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-11-30T15:53:25.271802+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -87646,22 +87581,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:eeho:351692",
-      "company": "Oracle",
-      "title": "CX - Oracle Fusion Field Service Cloud Software Engineer with 5+ years’ experience",
-      "location": "HYDERABAD, TELANGANA, India (+1)",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351692",
-      "ats": "oraclecloud",
-      "posted_at": "2026-11-26",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-28T02:51:20.770039+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:eeho:351693",
       "company": "Oracle",
       "title": "CX - Oracle Fusion Field Service Cloud Software Engineer with 5+ years’ experience",
@@ -87781,14 +87700,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Contract-Software-Engineer---TAG_R3560",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-11-27T20:26:28.758567+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -87814,7 +87733,7 @@
       "location": "Edinburgh",
       "url": "https://abrdn.wd3.myworkdayjobs.com/en-US/abrdn/job/Edinburgh/Fund-Controller--Economic-Infrastructure_R0074235",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
@@ -98667,14 +98586,14 @@
       "location": "Pune Job Posting Location - India",
       "url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Pune-Job-Posting-Location---India/AppSec-and-AI-Pen-Tester_REQ-17653",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-11-25T19:28:33.876852+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -104339,7 +104258,7 @@
         "uk"
       ],
       "first_seen": "2026-11-25T00:55:44.411609+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -106766,14 +106685,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-11-24T16:02:09.304104+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -120125,7 +120044,7 @@
       "location": "Edinburgh",
       "url": "https://abrdn.wd3.myworkdayjobs.com/en-US/abrdn/job/Edinburgh/Engineer--Power-Platform-_R0074310",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
@@ -136152,7 +136071,7 @@
         "uk"
       ],
       "first_seen": "2026-11-18T20:01:34.870821+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -139829,7 +139748,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-11-18T11:59:17.977791+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -143737,7 +143656,7 @@
         "quant"
       ],
       "first_seen": "2026-11-17T21:58:28.567882+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -169444,7 +169363,7 @@
         "uk"
       ],
       "first_seen": "2026-11-11T23:12:12.419872+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -169461,7 +169380,7 @@
         "uk"
       ],
       "first_seen": "2026-11-11T23:12:12.419872+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -169708,7 +169627,7 @@
       "uid": "rippling:rippling:35f68af6-df23-45f0-a2cf-8a609a972c5c",
       "company": "Rippling",
       "title": "Security Engineer II- Infrastructure",
-      "location": "Seattle, WA",
+      "location": "New York, NY",
       "url": "https://ats.rippling.com/rippling/jobs/35f68af6-df23-45f0-a2cf-8a609a972c5c",
       "ats": "rippling",
       "posted_at": null,
@@ -179268,7 +179187,7 @@
         "uk"
       ],
       "first_seen": "2026-11-10T07:52:09.000915+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -182934,7 +182853,7 @@
       "location": "Munich, Germany",
       "url": "https://job-boards.greenhouse.io/celonis/jobs/8198943003?gh_jid=8198943003",
       "ats": "greenhouse",
-      "posted_at": "2026-12-21T07:49:19-05:00",
+      "posted_at": "2026-12-27T08:15:08-05:00",
       "category": "full-time",
       "tags": [
         "ai",
@@ -183931,22 +183850,6 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8934043002?gh_jid=8934043002",
       "ats": "greenhouse",
       "posted_at": "2026-12-12T18:48:43-05:00",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-09T17:01:03.323661+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "greenhouse:jfrog:7275887",
-      "company": "JFrog",
-      "title": "Software Engineer - JFrog Security",
-      "location": "Tel Aviv/ Netanya, Israel",
-      "url": "https://join.jfrog.com/job/?job=7275887&gh_jid=7275887",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-23T10:30:30-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -188482,7 +188385,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -190538,7 +190441,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-11-06T10:03:38.558837+00:00",
-      "last_seen": "2026-12-26T14:23:11.151366+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -204719,7 +204622,7 @@
         "quant"
       ],
       "first_seen": "2026-11-04T00:15:30.217337+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -219727,7 +219630,7 @@
         "uk"
       ],
       "first_seen": "2026-10-30T16:04:51.221953+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -230543,38 +230446,6 @@
       "title": "Software Development Engineer – 2027",
       "location": "Amsterdam, North Holland, NLD",
       "url": "https://www.amazon.jobs/en/jobs/10591164/software-development-engineer-2027",
-      "ats": "amazon",
-      "posted_at": "2026-10-28",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10590972",
-      "company": "Amazon",
-      "title": "Software Development Engineer, System SW group",
-      "location": "Haifa, Haifa, ISR",
-      "url": "https://www.amazon.jobs/en/jobs/10590972/software-development-engineer-system-sw-group",
-      "ats": "amazon",
-      "posted_at": "2026-10-28",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10590988",
-      "company": "Amazon",
-      "title": "Software Dev Engineer II, Amazon Now (Tez)",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10590988/software-dev-engineer-ii-amazon-now-tez",
       "ats": "amazon",
       "posted_at": "2026-10-28",
       "category": "full-time",
@@ -251680,7 +251551,7 @@
         "uk"
       ],
       "first_seen": "2026-10-22T12:09:57.935290+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -252652,7 +252523,7 @@
         "uk"
       ],
       "first_seen": "2026-10-22T06:14:18.603679+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -256010,14 +255881,14 @@
       "location": "Bangalore, India",
       "url": "https://ig.wd103.myworkdayjobs.com/en-US/EXT_IG/job/Bangalore-India/ServiceNow-Engineer_R_17544-2",
       "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-10-21T15:43:12.579984+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -262034,7 +261905,7 @@
         "uk"
       ],
       "first_seen": "2026-10-20T05:30:24.846147+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -268378,7 +268249,7 @@
       "uid": "rippling:rippling:86e4b180-a27e-4b86-bc80-6b7cefa2e1c9",
       "company": "Rippling",
       "title": "Software Engineer II, Backend - HR Product",
-      "location": "Seattle, WA",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/86e4b180-a27e-4b86-bc80-6b7cefa2e1c9",
       "ats": "rippling",
       "posted_at": null,
@@ -270289,7 +270160,7 @@
       "uid": "rippling:rippling:34c9af5f-e70c-4923-95db-31524cbb665a",
       "company": "Rippling",
       "title": "Platform Solutions Consultant",
-      "location": "Seattle, WA",
+      "location": "Chicago, IL",
       "url": "https://ats.rippling.com/rippling/jobs/34c9af5f-e70c-4923-95db-31524cbb665a",
       "ats": "rippling",
       "posted_at": null,
@@ -271581,7 +271452,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2026-12-27T00:16:21-05:00",
+      "posted_at": "2026-12-27T11:31:23-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -277047,7 +276918,7 @@
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
       "ats": "greenhouse",
-      "posted_at": "2026-12-24T19:14:26-05:00",
+      "posted_at": "2026-12-27T07:14:40-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -292087,7 +291958,7 @@
         "uk"
       ],
       "first_seen": "2026-10-09T13:59:10.439241+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -302519,7 +302390,7 @@
         "uk"
       ],
       "first_seen": "2026-10-06T19:12:11.269095+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -306423,7 +306294,7 @@
         "uk"
       ],
       "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true
     },
     {
@@ -307517,22 +307388,6 @@
       "title": "Software Development Engineer II",
       "location": "Seattle, Washington, USA",
       "url": "https://www.amazon.jobs/en/jobs/10569159/software-development-engineer-ii",
-      "ats": "amazon",
-      "posted_at": "2026-10-05",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-05T18:37:17.354026+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10568678",
-      "company": "Amazon",
-      "title": "Software Engineer- Annapurna Labs (Tel Aviv / Haifa, Annapurna Labs",
-      "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
-      "url": "https://www.amazon.jobs/en/jobs/10568678/software-engineer-annapurna-labs-tel-aviv-haifa-annapurna-labs",
       "ats": "amazon",
       "posted_at": "2026-10-05",
       "category": "full-time",
@@ -312920,14 +312775,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/HR-Placement-Year_R3759",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "internship",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -312945,7 +312800,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -312963,7 +312818,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -312981,7 +312836,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -312999,7 +312854,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313017,7 +312872,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313035,7 +312890,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313053,7 +312908,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313071,7 +312926,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313089,7 +312944,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313107,7 +312962,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313125,7 +312980,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313143,7 +312998,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313161,7 +313016,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313179,7 +313034,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313197,7 +313052,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313215,7 +313070,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313226,14 +313081,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/Software-Engineer---AI_R3548",
       "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313251,7 +313106,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313262,14 +313117,14 @@
       "location": "London, UK",
       "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/G-Research/job/London-UK/AI-Engineer_R3544",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 7 Days Ago",
       "category": "full-time",
       "tags": [
         "quant",
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313287,7 +313142,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313305,7 +313160,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313323,7 +313178,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313341,7 +313196,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313359,7 +313214,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313377,7 +313232,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -313395,7 +313250,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T07:29:43.410578+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323011,14 +322866,14 @@
       "location": "Austin",
       "url": "https://dimensional.wd5.myworkdayjobs.com/en-US/DFA_Careers/job/Austin/Researcher--Fixed-Income-_2026-9044",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323036,7 +322891,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323054,7 +322909,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323072,7 +322927,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323090,7 +322945,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323108,7 +322963,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323119,14 +322974,14 @@
       "location": "Austin",
       "url": "https://dimensional.wd5.myworkdayjobs.com/en-US/DFA_Careers/job/Austin/Researcher_2026-8957",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323144,7 +322999,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T18:58:33.804711+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323325,13 +323180,13 @@
       "location": "2 Locations",
       "url": "https://carlyle.wd1.myworkdayjobs.com/en-US/Carlyle/job/New-York-NY/Security-Engineer--AI-Platforms---Infrastructure_R-00286",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 26 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323348,7 +323203,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323365,7 +323220,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323382,7 +323237,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323399,7 +323254,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323416,7 +323271,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323467,7 +323322,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T14:23:11.151366+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323484,7 +323339,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T14:23:11.151366+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323501,7 +323356,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T14:23:11.151366+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323552,7 +323407,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -323616,7 +323471,7 @@
       "location": "Edinburgh",
       "url": "https://abrdn.wd3.myworkdayjobs.com/en-US/abrdn/job/Edinburgh/Digital-Engineer_R0074154",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 6 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
@@ -340982,7 +340837,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -340993,14 +340848,14 @@
       "location": "Singapore",
       "url": "https://gunvor.wd3.myworkdayjobs.com/en-US/Gunvor_Careers/job/Singapore/Tax-Intern_JR102796",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 12 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -341018,7 +340873,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -341036,7 +340891,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-24T16:39:58.711421+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -365398,7 +365253,7 @@
         "fintech"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T01:57:49.781455+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -367255,7 +367110,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -367273,7 +367128,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -367291,7 +367146,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -367309,7 +367164,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -367327,7 +367182,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -368747,7 +368602,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-26T01:26:06.129910+00:00",
+      "last_seen": "2026-12-27T16:24:54.390596+00:00",
       "active": true,
       "backfill": true
     },
@@ -414047,23 +413902,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10486012/software-development-engineer-ii-amazon-robotics-autonomous-mobility-motion",
       "ats": "amazon",
       "posted_at": "2026-07-28",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-27T02:05:41.372654+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "amazon:10481131",
-      "company": "Amazon",
-      "title": "Chip Validation Software Engineer",
-      "location": "Haifa, Haifa, ISR",
-      "url": "https://www.amazon.jobs/en/jobs/10481131/chip-validation-software-engineer",
-      "ats": "amazon",
-      "posted_at": "2026-07-29",
       "category": "full-time",
       "tags": [
         "swe"
@@ -489417,7 +489255,7 @@
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8194576",
       "ats": "greenhouse",
-      "posted_at": "2026-12-24T19:14:23-05:00",
+      "posted_at": "2026-12-27T07:14:36-05:00",
       "category": "full-time",
       "tags": [
         "swe"
