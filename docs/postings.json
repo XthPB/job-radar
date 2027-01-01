@@ -1,7 +1,217 @@
 {
-  "generated_at": "2027-01-01T08:44:25.058805+00:00",
-  "count": 31485,
+  "generated_at": "2027-01-01T16:58:52.978256+00:00",
+  "count": 31473,
   "postings": [
+    {
+      "uid": "oraclecloud:jpmc:210814467",
+      "company": "J.P. Morgan",
+      "title": "Data Engineer III",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814467",
+      "ats": "oraclecloud",
+      "posted_at": "2027-01-01",
+      "category": "full-time",
+      "tags": [
+        "bank"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:jpmc:210819739",
+      "company": "J.P. Morgan",
+      "title": "Software Engineer III-Digital Accessibility Tester",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819739",
+      "ats": "oraclecloud",
+      "posted_at": "2027-01-01",
+      "category": "full-time",
+      "tags": [
+        "bank"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:shell:/job/Pennsylvania---Monaca-Chemical-Plant/Process-Control-Engineer-_R216571",
+      "company": "Shell",
+      "title": "Process Control Engineer ",
+      "location": "Pennsylvania - Monaca Chemical Plant",
+      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Pennsylvania---Monaca-Chemical-Plant/Process-Control-Engineer-_R216571",
+      "ats": "workday",
+      "posted_at": "Posted 3 Days Ago",
+      "category": "full-time",
+      "tags": [
+        "commodities",
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:shell:/job/Rotterdam---Weena/Digital-Intern_R216971",
+      "company": "Shell",
+      "title": "Digital Intern",
+      "location": "Rotterdam - Weena",
+      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Rotterdam---Weena/Digital-Intern_R216971",
+      "ats": "workday",
+      "posted_at": "Posted 9 Days Ago",
+      "category": "internship",
+      "tags": [
+        "commodities",
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:shell:/job/Rotterdam---Weena/Automation-Intern_R216972",
+      "company": "Shell",
+      "title": "Automation Intern",
+      "location": "Rotterdam - Weena",
+      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Rotterdam---Weena/Automation-Intern_R216972",
+      "ats": "workday",
+      "posted_at": "Posted 9 Days Ago",
+      "category": "internship",
+      "tags": [
+        "commodities",
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:shell:/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813",
+      "company": "Shell",
+      "title": "Digital Technology Intern",
+      "location": "Texas - Houston - Woodcreek",
+      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813",
+      "ats": "workday",
+      "posted_at": "Posted 14 Days Ago",
+      "category": "internship",
+      "tags": [
+        "commodities",
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:shell:/job/Texas---Houston---One-Thousand-Main/Trader---East-Power_R215129-1",
+      "company": "Shell",
+      "title": "Trader - East Power",
+      "location": "Texas - Houston - One Thousand Main",
+      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Texas---Houston---One-Thousand-Main/Trader---East-Power_R215129-1",
+      "ats": "workday",
+      "posted_at": "Posted 16 Days Ago",
+      "category": "full-time",
+      "tags": [
+        "commodities",
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:shell:/job/Singapore---Metropolis/Trader-Development-Programme_R216302",
+      "company": "Shell",
+      "title": "Trader Development Programme",
+      "location": "Singapore - Metropolis",
+      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Singapore---Metropolis/Trader-Development-Programme_R216302",
+      "ats": "workday",
+      "posted_at": "Posted 17 Days Ago",
+      "category": "full-time",
+      "tags": [
+        "commodities",
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:shell:/job/Assen/Snr-Rotating-Equipment-Engineer_R215888",
+      "company": "Shell",
+      "title": "Snr Rotating Equipment Engineer",
+      "location": "5 Locations",
+      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Assen/Snr-Rotating-Equipment-Engineer_R215888",
+      "ats": "workday",
+      "posted_at": "Posted 18 Days Ago",
+      "category": "full-time",
+      "tags": [
+        "commodities",
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:shell:/job/Texas---Houston---One-Thousand-Main/Intern_R216223",
+      "company": "Shell",
+      "title": "Meteorology Intern",
+      "location": "Texas - Houston - One Thousand Main",
+      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Texas---Houston---One-Thousand-Main/Intern_R216223",
+      "ats": "workday",
+      "posted_at": "Posted 23 Days Ago",
+      "category": "internship",
+      "tags": [
+        "commodities",
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "greenhouse:coreweave:4739516006",
+      "company": "CoreWeave",
+      "title": "Specialist Field Engineer - US East - Compute Infra",
+      "location": "New York, NY",
+      "url": "https://coreweave.com/careers/job?4739516006&board=coreweave&gh_jid=4739516006",
+      "ats": "greenhouse",
+      "posted_at": "2027-01-01T10:12:54-05:00",
+      "category": "full-time",
+      "tags": [
+        "ai",
+        "swe"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
+      "uid": "greenhouse:coreweave:4739530006",
+      "company": "CoreWeave",
+      "title": "Technical Support Engineer - US West - Infra",
+      "location": "San Francisco, CA",
+      "url": "https://coreweave.com/careers/job?4739530006&board=coreweave&gh_jid=4739530006",
+      "ats": "greenhouse",
+      "posted_at": "2027-01-01T10:12:00-05:00",
+      "category": "full-time",
+      "tags": [
+        "ai",
+        "swe"
+      ],
+      "first_seen": "2027-01-01T16:58:52.978256+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
     {
       "uid": "beesite:api-deutschebank.beesite.de:77319",
       "company": "Deutsche Bank",
@@ -12941,14 +13151,14 @@
       "location": "Sydney",
       "url": "https://cmcmarkets.wd3.myworkdayjobs.com/en-US/CMC_Markets_Careers/job/Sydney/Trading-Application-Support-Engineer_CMC5885",
       "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-12-22T22:36:09.362318+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -14077,6 +14287,22 @@
       "active": true
     },
     {
+      "uid": "oraclecloud:jpmc:210814313",
+      "company": "J.P. Morgan",
+      "title": "Software Engineer III - iOS",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814313",
+      "ats": "oraclecloud",
+      "posted_at": "2027-01-01",
+      "category": "full-time",
+      "tags": [
+        "bank"
+      ],
+      "first_seen": "2026-12-22T17:45:54.962783+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
+      "active": true
+    },
+    {
       "uid": "oraclecloud:jpmc:210817320",
       "company": "J.P. Morgan",
       "title": "Trading Services Analyst",
@@ -15128,7 +15354,7 @@
       "location": "Remote - United Kingdom",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8494658",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:24:07-05:00",
+      "posted_at": "2027-01-01T10:24:42-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -18075,7 +18301,7 @@
       "location": "Remote - United Kingdom",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8507111",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:23:41-05:00",
+      "posted_at": "2027-01-01T10:24:15-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -23292,6 +23518,24 @@
       "active": true
     },
     {
+      "uid": "gsgraphql:191788_GS_EARLY_CAREER",
+      "company": "Goldman Sachs",
+      "title": "2027 | Americas | Returnship Program | Dallas | Asset & Wealth Management | Seasonal Intern",
+      "location": "Dallas",
+      "url": "https://higher.gs.com/roles/191788_GS_EARLY_CAREER",
+      "ats": "gsgraphql",
+      "posted_at": "2026-12-18T19:20:59.627Z",
+      "category": "internship",
+      "tags": [
+        "bank",
+        "quant",
+        "swe"
+      ],
+      "first_seen": "2026-12-18T21:14:37.100750+00:00",
+      "last_seen": "2027-01-01T01:28:40.095921+00:00",
+      "active": true
+    },
+    {
       "uid": "gsgraphql:191789_GS_EARLY_CAREER",
       "company": "Goldman Sachs",
       "title": "2027 | Americas | Returnship Program | Dallas | Compliance | Seasonal Intern",
@@ -24908,7 +25152,7 @@
       "location": "Remote - Estonia",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8494651",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:24:00-05:00",
+      "posted_at": "2027-01-01T10:24:36-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -24924,7 +25168,7 @@
       "location": "Remote - Ireland",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8494647",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:23:57-05:00",
+      "posted_at": "2027-01-01T10:24:32-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -28181,24 +28425,6 @@
       "category": "full-time",
       "tags": [
         "quant"
-      ],
-      "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
-      "uid": "greenhouse:ManGroup:5082551101",
-      "company": "Man Group",
-      "title": "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
-      "location": "London",
-      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-17T12:48:37-05:00",
-      "category": "internship",
-      "tags": [
-        "quant",
-        "europe",
-        "uk"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
       "last_seen": "2027-01-01T01:28:40.095921+00:00",
@@ -32381,7 +32607,7 @@
       "location": "Remote - Japan; Remote - Singapore",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8494645",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:23:51-05:00",
+      "posted_at": "2027-01-01T10:24:26-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -36268,7 +36494,7 @@
       "location": "Remote - India",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:23:47-05:00",
+      "posted_at": "2027-01-01T10:24:23-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -39512,7 +39738,7 @@
       "location": "Remote - Colombia",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8435213",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:25:14-05:00",
+      "posted_at": "2027-01-01T10:28:11-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -45381,7 +45607,7 @@
       "location": "Remote - India",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:23:10-05:00",
+      "posted_at": "2027-01-01T10:23:44-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -46622,6 +46848,24 @@
       ],
       "first_seen": "2026-12-14T02:14:23.519949+00:00",
       "last_seen": "2027-01-01T08:44:25.058805+00:00",
+      "active": true
+    },
+    {
+      "uid": "gsgraphql:190517_GS_CAMPUS",
+      "company": "Goldman Sachs",
+      "title": "2028 | Americas | Boston | Asset & Wealth Management, Financial Planning | Summer Analyst",
+      "location": "Boston",
+      "url": "https://higher.gs.com/roles/190517_GS_CAMPUS",
+      "ats": "gsgraphql",
+      "posted_at": "2027-01-01T04:59:22.781Z",
+      "category": "internship",
+      "tags": [
+        "bank",
+        "quant",
+        "swe"
+      ],
+      "first_seen": "2026-12-14T02:14:23.519949+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -50182,7 +50426,7 @@
       "location": "Remote - United Kingdom",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8437959",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:24:52-05:00",
+      "posted_at": "2027-01-01T10:25:26-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -50198,7 +50442,7 @@
       "location": "Remote - Japan",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8469228",
       "ats": "greenhouse",
-      "posted_at": "2027-01-01T03:08:52-05:00",
+      "posted_at": "2027-01-01T10:24:01-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -50502,7 +50746,7 @@
       "location": "Austin, TX",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/PEAK6/job/Austin-TX/AI-Engineer_JR105493",
       "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "full-time",
       "tags": [
         "quant"
@@ -52771,22 +53015,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10619983/machine-learning-engineer",
       "ats": "amazon",
       "posted_at": "2026-12-03",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-11T00:49:17.224494+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10590585",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Amazon Customer Service",
-      "location": "Seattle, Washington, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10590585/software-development-engineer-amazon-customer-service",
-      "ats": "amazon",
-      "posted_at": "2026-10-27",
       "category": "full-time",
       "tags": [
         "swe"
@@ -55338,13 +55566,13 @@
       "location": "5 Locations",
       "url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/US-Illinois-Remote/Solutions-Engineer_261589",
       "ats": "workday",
-      "posted_at": "Posted Yesterday",
+      "posted_at": "Posted 2 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-10T07:44:30.647390+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -55354,13 +55582,13 @@
       "location": "Singapore > Singapore",
       "url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Singapore--Singapore/Forward-Deployed-AI-Engineer_261079",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-10T07:44:30.647390+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -61298,22 +61526,6 @@
       "active": true
     },
     {
-      "uid": "amazon:10621957",
-      "company": "Amazon",
-      "title": "Data Scientist II, Risk and Compliance Solutions (RCS)",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10621957/data-scientist-ii-risk-and-compliance-solutions-rcs",
-      "ats": "amazon",
-      "posted_at": "2026-12-08",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-08T19:52:21.382395+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
       "uid": "amazon:10616803",
       "company": "Amazon",
       "title": "Data Engineer I",
@@ -63124,23 +63336,6 @@
       "active": true
     },
     {
-      "uid": "workday:capitalone:/job/Bloomington-MN/Investment-Banking-Summer-Internship-Analyst---TripleTree---Summer-2028_R1006810-1",
-      "company": "Capital One",
-      "title": "Investment Banking Summer Internship Analyst - TripleTree - Summer 2028",
-      "location": "2 Locations",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Bloomington-MN/Investment-Banking-Summer-Internship-Analyst---TripleTree---Summer-2028_R1006810-1",
-      "ats": "workday",
-      "posted_at": "Posted Yesterday",
-      "category": "internship",
-      "tags": [
-        "bank",
-        "fintech"
-      ],
-      "first_seen": "2026-12-07T22:14:52.839105+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:capitalone:/job/Richmond-VA/Integration-Engineer-5--Google-Workspace-and-Microsoft-365-_R1007009-1",
       "company": "Capital One",
       "title": "Integration Engineer 5 (Google Workspace and Microsoft 365)",
@@ -64924,22 +65119,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10569321/software-development-engineer-amazon-customer-service",
       "ats": "amazon",
       "posted_at": "2026-10-05",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-07T22:14:52.839105+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10574725",
-      "company": "Amazon",
-      "title": "Kernel/Hypervisor Engineer, EC2 Core Compute ",
-      "location": "Berlin, Berlin, DEU",
-      "url": "https://www.amazon.jobs/en/jobs/10574725/kernel-hypervisor-engineer-ec2-core-compute",
-      "ats": "amazon",
-      "posted_at": "2026-10-09",
       "category": "full-time",
       "tags": [
         "swe"
@@ -69844,22 +70023,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:eeho:341673",
-      "company": "Oracle",
-      "title": "Network Developer 2",
-      "location": "BENGALURU, KARNATAKA, India",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/341673",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-04",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-04T13:49:22.716455+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:edbz:25020473",
       "company": "Texas Instruments",
       "title": "Analog IC Design Engineering Intern m/f/d",
@@ -74464,7 +74627,7 @@
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T07:14:12-05:00",
+      "posted_at": "2027-01-01T07:18:03-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -78714,7 +78877,7 @@
       "location": "Remote - India",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:28:01-05:00",
+      "posted_at": "2027-01-01T10:28:08-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -90257,14 +90420,14 @@
       "location": "Singapore",
       "url": "https://cmcmarkets.wd3.myworkdayjobs.com/en-US/CMC_Markets_Careers/job/Singapore/Finance-Intern_CMC5912",
       "ats": "workday",
-      "posted_at": "Posted 25 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-11-29T17:00:31.989946+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -90538,6 +90701,23 @@
       ],
       "first_seen": "2026-11-28T19:00:08.841566+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:fa-evmr-saasfaprod1:42028",
+      "company": "Nokia",
+      "title": "Software Engineer",
+      "location": "India",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42028",
+      "ats": "oraclecloud",
+      "posted_at": "2027-01-01",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "europe"
+      ],
+      "first_seen": "2026-11-28T11:03:11.153913+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -94535,24 +94715,6 @@
       "active": true
     },
     {
-      "uid": "workday:shell:/job/Bintulu/Engineering-Intern_R215773",
-      "company": "Shell",
-      "title": "Engineering Intern",
-      "location": "Bintulu",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Bintulu/Engineering-Intern_R215773",
-      "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
-      "category": "internship",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-27T02:58:59.016179+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:lighting:/job/Shanghai/intern-supply-chain_366950",
       "company": "Signify",
       "title": "intern-supply chain",
@@ -97152,24 +97314,6 @@
       "tags": [
         "bank",
         "asset-mgmt"
-      ],
-      "first_seen": "2026-11-26T11:11:26.927949+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:shell:/job/Bintulu/Inspection-Engineer--Self-Regulation-_R214863-1",
-      "company": "Shell",
-      "title": "Inspection Engineer (Self-Regulation)",
-      "location": "Bintulu",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Bintulu/Inspection-Engineer--Self-Regulation-_R214863-1",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
       ],
       "first_seen": "2026-11-26T11:11:26.927949+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
@@ -104519,24 +104663,6 @@
       "active": true
     },
     {
-      "uid": "workday:shell:/job/SHELL-CENTRE--CHENNAI/Associate-Engineer---Digital---Drw-Mgmt_R215625",
-      "company": "Shell",
-      "title": "Associate Engineer - Digital & Drw Mgmt",
-      "location": "SHELL CENTRE – CHENNAI",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/SHELL-CENTRE--CHENNAI/Associate-Engineer---Digital---Drw-Mgmt_R215625",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-25T09:23:33.575773+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
       "uid": "ashby:handshake:750f5aaf-0e97-4aa0-8778-418d5e0c9e86",
       "company": "Handshake",
       "title": "Software Engineer (Platform)",
@@ -106797,24 +106923,6 @@
       "category": "full-time",
       "tags": [
         "bank"
-      ],
-      "first_seen": "2026-11-25T00:55:44.411609+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:shell:/job/Scotford---Complex/Control-Systems-Engineer-Specialist_R215370",
-      "company": "Shell",
-      "title": "Control Systems Engineer/Specialist",
-      "location": "Scotford - Complex",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Scotford---Complex/Control-Systems-Engineer-Specialist_R215370",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
       ],
       "first_seen": "2026-11-25T00:55:44.411609+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
@@ -116269,24 +116377,6 @@
       "active": true
     },
     {
-      "uid": "workday:shell:/job/Hamburg---Grasbrook-Nord/Inspection---Planning-Engineer_R215585",
-      "company": "Shell",
-      "title": "Inspection & Planning Engineer",
-      "location": "Hamburg - Grasbrook Nord",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Hamburg---Grasbrook-Nord/Inspection---Planning-Engineer_R215585",
-      "ats": "workday",
-      "posted_at": "Posted 7 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-23T20:40:56.706695+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:anthropic:5487188008",
       "company": "Anthropic",
       "title": "Software Engineer, Model-to-Product Behavior Engineering",
@@ -124902,7 +124992,7 @@
       "location": "Remote - Colombia",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8406763",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:26:32-05:00",
+      "posted_at": "2027-01-01T10:26:51-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -178827,24 +178917,6 @@
       "active": true
     },
     {
-      "uid": "workday:shell:/job/Denmark-Odense/Automation-Engineer---PLC---SCADA-Programming-for-Green-Energy-Solutions_R214902",
-      "company": "Shell",
-      "title": "Automation Engineer – PLC & SCADA Programming for Green Energy Solutions",
-      "location": "Denmark-Odense",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Denmark-Odense/Automation-Engineer---PLC---SCADA-Programming-for-Green-Energy-Solutions_R214902",
-      "ats": "workday",
-      "posted_at": "Posted Today",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-10T15:54:47.212766+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:lilasciences:4455701009",
       "company": "Lila Sciences",
       "title": "ML Research Engineer, Performance Optimization",
@@ -189890,24 +189962,6 @@
       "active": true
     },
     {
-      "uid": "workday:shell:/job/New-Jersey---Sewaren-Terminal/Automation-Engineer---East-Coast_R214218",
-      "company": "Shell",
-      "title": "Automation Engineer - East Coast",
-      "location": "New Jersey - Sewaren Terminal",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/New-Jersey---Sewaren-Terminal/Automation-Engineer---East-Coast_R214218",
-      "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
       "uid": "ashby:openai:bd1ac97f-20f9-4727-9f92-7064035a416f",
       "company": "OpenAI",
       "title": "Data Scientist, Preparedness",
@@ -196218,7 +196272,7 @@
         "uk"
       ],
       "first_seen": "2026-11-05T16:35:34.927107+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -196228,14 +196282,14 @@
       "location": "London",
       "url": "https://cmcmarkets.wd3.myworkdayjobs.com/en-US/CMC_Markets_Careers/job/London/Trading-Application-Support-Engineer_CMC5823",
       "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-11-05T16:35:34.927107+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -197964,7 +198018,7 @@
       "location": "Remote - India",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:30:52-05:00",
+      "posted_at": "2027-01-01T10:30:51-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -198117,24 +198171,6 @@
       ],
       "first_seen": "2026-11-05T08:01:00.862050+00:00",
       "last_seen": "2026-12-30T23:50:46.794369+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:shell:/job/Bangkok/Pack-Filling-Engineer_R213283-1",
-      "company": "Shell",
-      "title": "Pack Filling Engineer",
-      "location": "Bangkok",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Bangkok/Pack-Filling-Engineer_R213283-1",
-      "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-11-05T08:01:00.862050+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
       "active": true
     },
     {
@@ -203004,23 +203040,6 @@
       "active": true
     },
     {
-      "uid": "greenhouse:gleanwork:4747460005",
-      "company": "Glean",
-      "title": "Solutions Engineer (EMEA Shift) ",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747460005",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-21T00:14:07-05:00",
-      "category": "full-time",
-      "tags": [
-        "ai",
-        "swe"
-      ],
-      "first_seen": "2026-11-04T14:56:15.690358+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
       "uid": "ashby:legora:c489f707-237c-42bf-b0e6-2121da652251",
       "company": "Legora",
       "title": "Infrastructure Engineer - Cloud Foundations",
@@ -204857,7 +204876,7 @@
       "location": "Sydney, Australia",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922945002",
       "ats": "greenhouse",
-      "posted_at": "2027-01-01T03:20:57-05:00",
+      "posted_at": "2027-01-01T04:07:00-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -207116,7 +207135,7 @@
         "uk"
       ],
       "first_seen": "2026-11-03T19:39:54.922208+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -212271,22 +212290,6 @@
       "active": true
     },
     {
-      "uid": "amazon:10594585",
-      "company": "Amazon",
-      "title": "Software Dev Engineer , Hub Tech",
-      "location": "Gurugram, Haryana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10594585/software-dev-engineer-hub-tech",
-      "ats": "amazon",
-      "posted_at": "2026-11-02",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-02T23:43:39.110149+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
       "uid": "amazon:10594923",
       "company": "Amazon",
       "title": "Software Development Engr II, AWS Kumo - US, AWS Kumo Gaia",
@@ -216922,7 +216925,7 @@
       "location": "2 Locations",
       "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Qatar---Ras-Laffan/Shell-Graduate-Programme-2027---Qatar_R205060",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "new-grad",
       "tags": [
         "commodities",
@@ -216930,7 +216933,7 @@
         "europe"
       ],
       "first_seen": "2026-11-02T00:00:23.194741+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -228321,24 +228324,6 @@
       "active": true
     },
     {
-      "uid": "workday:shell:/job/Pennsylvania---Monaca-Chemical-Plant/Process-Control-Engineer-_R211261",
-      "company": "Shell",
-      "title": "Process Control Engineer ",
-      "location": "Pennsylvania - Monaca Chemical Plant",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Pennsylvania---Monaca-Chemical-Plant/Process-Control-Engineer-_R211261",
-      "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-28T20:39:54.902830+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
       "uid": "ashby:mistral.ai:38140494-a26d-4b24-a777-3dd944215732",
       "company": "Mistral AI",
       "title": "People Tech & Analytics Engineer",
@@ -235092,24 +235077,6 @@
       "tags": [
         "bank",
         "asset-mgmt"
-      ],
-      "first_seen": "2026-10-27T14:43:54.760334+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:shell:/job/London---Shell-Centre/Consultant---Technology--Data---AI-Strategy_R213635",
-      "company": "Shell",
-      "title": "Consultant - Technology, Data & AI Strategy",
-      "location": "London - Shell Centre",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/London---Shell-Centre/Consultant---Technology--Data---AI-Strategy_R213635",
-      "ats": "workday",
-      "posted_at": "Posted 11 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
       ],
       "first_seen": "2026-10-27T14:43:54.760334+00:00",
       "last_seen": "2026-12-01T06:15:36.787660+00:00",
@@ -246303,7 +246270,7 @@
         "swe"
       ],
       "first_seen": "2026-10-23T12:56:14.245097+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -261444,7 +261411,7 @@
         "uk"
       ],
       "first_seen": "2026-10-20T05:30:24.846147+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -270940,7 +270907,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2027-01-01T03:03:43-05:00",
+      "posted_at": "2027-01-01T12:01:30-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -295341,7 +295308,7 @@
       "location": "Remote - India",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:29:44-05:00",
+      "posted_at": "2027-01-01T10:29:50-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -303423,7 +303390,7 @@
         "europe"
       ],
       "first_seen": "2026-10-06T06:39:00.272558+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true
     },
     {
@@ -312421,7 +312388,7 @@
       "location": "3 Locations",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/PEAK6/job/Chicago-IL/Trading-Associate---2027_JR105060",
       "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "full-time",
       "tags": [
         "quant"
@@ -312455,7 +312422,7 @@
       "location": "Chicago, IL",
       "url": "https://peak6group.wd1.myworkdayjobs.com/en-US/PEAK6/job/Chicago-IL/Trading-Bootcamp-Micro-Internship---Summer-2027_JR105057-1",
       "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "internship",
       "tags": [
         "quant"
@@ -338813,25 +338780,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:shell:/job/China-World-Trade-Centre/Shell-Graduate-Programme-2027---China_R205121",
-      "company": "Shell",
-      "title": "Shell Graduate Programme 2027 - China",
-      "location": "5 Locations",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/China-World-Trade-Centre/Shell-Graduate-Programme-2027---China_R205121",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "new-grad",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:shell:/job/Texas---Houston---Woodcreek/Shell-Graduate-Program-2027---United-States_R205157-1",
       "company": "Shell",
       "title": "Shell Graduate Program 2027 - United States",
@@ -338846,45 +338794,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:shell:/job/Rotterdam---Weena/Trading-Operator_R206799",
-      "company": "Shell",
-      "title": "Trading & Supply Optimizer",
-      "location": "Rotterdam - Weena",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Rotterdam---Weena/Trading-Operator_R206799",
-      "ats": "workday",
-      "posted_at": "Posted Today",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:shell:/job/Bangalore-RMZ-ECO-WORLD/Software-Engineer---ENDUR_R211441-1",
-      "company": "Shell",
-      "title": "Software Engineer - ENDUR",
-      "location": "Bangalore RMZ-ECO WORLD",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Bangalore-RMZ-ECO-WORLD/Software-Engineer---ENDUR_R211441-1",
-      "ats": "workday",
-      "posted_at": "Posted Today",
-      "category": "full-time",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -338895,7 +338805,7 @@
       "location": "California - San Diego - Trading Office",
       "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/California---San-Diego---Trading-Office/Energy-Trading-Compliance-Advisor_R206930",
       "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
@@ -338903,26 +338813,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:shell:/job/London---Shell-Centre/Finance---Shell-Graduate-Programme-2027---United-Kingdom_R210018",
-      "company": "Shell",
-      "title": "Finance - Shell Graduate Programme 2027 - United Kingdom",
-      "location": "London - Shell Centre",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/London---Shell-Centre/Finance---Shell-Graduate-Programme-2027---United-Kingdom_R210018",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "new-grad",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -338933,7 +338824,7 @@
       "location": "London - Shell Centre",
       "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/London---Shell-Centre/Information---Digital-Technology--IDT----Shell-Graduate-Programme-2027---United-Kingdom_R210016",
       "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
+      "posted_at": "Posted 18 Days Ago",
       "category": "new-grad",
       "tags": [
         "commodities",
@@ -338941,7 +338832,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -338960,7 +338851,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -338979,26 +338870,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:shell:/job/Rotterdam---Weena/Category-Management-Intern---Food-Service_R208570",
-      "company": "Shell",
-      "title": "Category Management Intern - Food Service",
-      "location": "Rotterdam - Weena",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Rotterdam---Weena/Category-Management-Intern---Food-Service_R208570",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -339009,7 +338881,7 @@
       "location": "3 Locations",
       "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Scotford/Shell-Assessed-Internship-Programme--January-May-2027----Programme-de-stages-valus-de-Shell--janvier---mai-2027----Canada_R205117",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
@@ -339017,7 +338889,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -339036,7 +338908,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -339055,7 +338927,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -339074,7 +338946,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -339093,7 +338965,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -339104,7 +338976,7 @@
       "location": "4 Locations",
       "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Rotterdam/Shell-Graduate-Programme-2027---Netherlands_R205055",
       "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "new-grad",
       "tags": [
         "commodities",
@@ -339112,7 +338984,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -339131,45 +339003,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:shell:/job/Beijing/Shell-Assessed-Internship-Programme-2027---China_R205120",
-      "company": "Shell",
-      "title": "Shell Assessed Internship Programme 2027 - China",
-      "location": "2 Locations",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Beijing/Shell-Assessed-Internship-Programme-2027---China_R205120",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "internship",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:shell:/job/Singapore---Metropolis/Shell-Graduate-Programme-2027---Singapore_R205152",
-      "company": "Shell",
-      "title": "Shell Graduate Programme 2027 - Singapore",
-      "location": "Singapore - Metropolis",
-      "url": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Singapore---Metropolis/Shell-Graduate-Programme-2027---Singapore_R205152",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "new-grad",
-      "tags": [
-        "commodities",
-        "swe",
-        "europe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-01T06:15:36.787660+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -361251,14 +361085,14 @@
       "location": "London",
       "url": "https://cmcmarkets.wd3.myworkdayjobs.com/en-US/CMC_Markets_Careers/job/London/ML-Ops-Engineer_CMC5599",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech",
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -361276,7 +361110,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -361294,25 +361128,7 @@
         "uk"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:cmcmarkets:/job/London/Front-Office-Software-Engineer_CMC5628",
-      "company": "CMC Markets",
-      "title": "Front Office Software Engineer",
-      "location": "London",
-      "url": "https://cmcmarkets.wd3.myworkdayjobs.com/en-US/CMC_Markets_Careers/job/London/Front-Office-Software-Engineer_CMC5628",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech",
-        "uk"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -413788,23 +413604,6 @@
       "backfill": true
     },
     {
-      "uid": "amazon:10553727",
-      "company": "Amazon",
-      "title": "Data Engineer II, WW Ops Finance S&A ",
-      "location": "Bellevue, Washington, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10553727/data-engineer-ii-ww-ops-finance-s-a",
-      "ats": "amazon",
-      "posted_at": "2026-09-18",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "amazon:10534615",
       "company": "Amazon",
       "title": "Data Engineer II, PXT EXR-Ops Tech",
@@ -415687,7 +415486,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -420209,7 +420008,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T16:58:52.978256+00:00",
       "active": true,
       "backfill": true
     },
@@ -477909,7 +477708,7 @@
       "location": "Remote - Singapore",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8114393",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:29:59-05:00",
+      "posted_at": "2027-01-01T10:30:05-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -481174,23 +480973,6 @@
       "active": true
     },
     {
-      "uid": "greenhouse:FlowTraders:8195974",
-      "company": "Flow Traders",
-      "title": "Infrastructure Platform Engineer",
-      "location": "Amsterdam",
-      "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8195974",
-      "ats": "greenhouse",
-      "posted_at": "2026-12-24T04:13:30-05:00",
-      "category": "full-time",
-      "tags": [
-        "quant",
-        "europe"
-      ],
-      "first_seen": "2026-09-18T15:22:52.070961+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:stripe:8174984",
       "company": "Stripe",
       "title": "Security Engineer, ACE",
@@ -483772,7 +483554,7 @@
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8194576",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T07:14:10-05:00",
+      "posted_at": "2027-01-01T07:18:00-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -493967,7 +493749,7 @@
       "location": "Remote - Ireland",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:29:22-05:00",
+      "posted_at": "2027-01-01T10:29:26-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -497281,7 +497063,7 @@
       "location": "Remote - United Kingdom",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8064090",
       "ats": "greenhouse",
-      "posted_at": "2026-12-31T10:30:42-05:00",
+      "posted_at": "2027-01-01T10:30:35-05:00",
       "category": "full-time",
       "tags": [
         "swe"
