@@ -1,7 +1,72 @@
 {
-  "generated_at": "2027-01-01T16:58:52.978256+00:00",
-  "count": 31473,
+  "generated_at": "2027-01-01T22:32:18.964744+00:00",
+  "count": 31463,
   "postings": [
+    {
+      "uid": "workday:bostondynamics:/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565",
+      "company": "Boston Dynamics",
+      "title": "Systems Test Engineer Co-Op",
+      "location": "Waltham Office (POST)",
+      "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565",
+      "ats": "workday",
+      "posted_at": null,
+      "category": "internship",
+      "tags": [
+        "ai",
+        "swe"
+      ],
+      "first_seen": "2027-01-01T22:32:18.964744+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
+      "active": true
+    },
+    {
+      "uid": "amazon:10635424",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Textract Engineering",
+      "location": "Bellevue, Washington, USA",
+      "url": "https://www.amazon.jobs/en/jobs/10635424/software-development-engineer-textract-engineering",
+      "ats": "amazon",
+      "posted_at": "2027-01-01",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2027-01-01T22:32:18.964744+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
+      "active": true
+    },
+    {
+      "uid": "oraclecloud:eeho:355311",
+      "company": "Oracle",
+      "title": "Support Engineer 1",
+      "location": "Ireland",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355311",
+      "ats": "oraclecloud",
+      "posted_at": "2026-12-23",
+      "category": "full-time",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2027-01-01T22:32:18.964744+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
+      "active": true
+    },
+    {
+      "uid": "workday:ncr:/job/BATH-GBR/Software-Engineer-Intern-_R0159242",
+      "company": "NCR",
+      "title": "Software Engineer Intern ",
+      "location": "BATH, GBR",
+      "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242",
+      "ats": "workday",
+      "posted_at": "Posted 11 Days Ago",
+      "category": "internship",
+      "tags": [
+        "swe"
+      ],
+      "first_seen": "2027-01-01T22:32:18.964744+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
+      "active": true
+    },
     {
       "uid": "oraclecloud:jpmc:210814467",
       "company": "J.P. Morgan",
@@ -893,22 +958,6 @@
       "title": "Software Dev Engineer II - AMZ10593785",
       "location": "Seattle, Washington, USA",
       "url": "https://www.amazon.jobs/en/jobs/10640257/software-dev-engineer-ii-amz10593785",
-      "ats": "amazon",
-      "posted_at": "2026-12-31",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-31T20:17:51.703757+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10640266",
-      "company": "Amazon",
-      "title": "Software Development Engineer II - Amazon MSK, Managed Streaming Kafka (MSK)",
-      "location": "Seattle, Washington, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10640266/software-development-engineer-ii-amazon-msk-managed-streaming-kafka-msk",
       "ats": "amazon",
       "posted_at": "2026-12-31",
       "category": "full-time",
@@ -3692,22 +3741,6 @@
       "location": "Sunnyvale, California, USA",
       "url": "https://www.amazon.jobs/en/jobs/10623535/software-development-engineer-ii",
       "ats": "amazon",
-      "posted_at": "2026-12-29",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-29T22:30:41.719676+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
-      "uid": "oraclecloud:eeho:355441",
-      "company": "Oracle",
-      "title": "Software Developer 3",
-      "location": "Austin, TX, United States",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355441",
-      "ats": "oraclecloud",
       "posted_at": "2026-12-29",
       "category": "full-time",
       "tags": [
@@ -8886,14 +8919,14 @@
       "location": "Borders",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Borders/Gas-Service-and-Repair-Engineer_R0093814",
       "ats": "workday",
-      "posted_at": "Posted 7 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -8903,14 +8936,14 @@
       "location": "Reading",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Reading/Procurement-Summer-Intern_R0093735",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -8920,14 +8953,14 @@
       "location": "Reading",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Reading/People-Summer-Intern_R0093724-1",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -8937,14 +8970,14 @@
       "location": "Reading",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Reading/Finance-Summer-Intern_R0093722",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -8954,14 +8987,14 @@
       "location": "Reading",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Reading/Business-Management-Summer-Intern_R0093721",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -8971,14 +9004,14 @@
       "location": "Reading",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -8988,14 +9021,14 @@
       "location": "Reading",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -9005,14 +9038,14 @@
       "location": "Reading",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Reading/Engineering-Summer-Intern_R0093693",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -9022,14 +9055,14 @@
       "location": "Greater London",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Greater-London/LNG-Engineer_R0093237-1",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 14 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -9039,14 +9072,14 @@
       "location": "2 Locations",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Reading/Cloud-Defence-Associate-Engineer_R0092949",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -9056,14 +9089,14 @@
       "location": "Aalborg",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Aalborg/Pre-Trade-Data-Developer_R0093009-1",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -9097,7 +9130,7 @@
         "swe"
       ],
       "first_seen": "2026-12-24T09:02:48.030675+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -12047,23 +12080,6 @@
       "active": true
     },
     {
-      "uid": "oraclecloud:egug:26018265",
-      "company": "American Express",
-      "title": "Apprentice",
-      "location": "Gurugram, HR, India",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018265",
-      "ats": "oraclecloud",
-      "posted_at": "2026-12-23",
-      "category": "internship",
-      "tags": [
-        "fintech",
-        "bank"
-      ],
-      "first_seen": "2026-12-23T09:36:59.060500+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
       "uid": "oraclecloud:eofe:84743",
       "company": "BNY",
       "title": "Associate, Full-Stack Engineer",
@@ -14039,45 +14055,13 @@
       "location": "2 Locations",
       "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Software-Developer---APIs-and-Data-Services_R0121677",
       "ats": "workday",
-      "posted_at": "Posted Today",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-12-22T22:36:09.362318+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:usaa:/job/Phoenix-Campus-Main/Application-Support-Engineer---Mid-Level_R0123181",
-      "company": "USAA",
-      "title": "Application Support Engineer - Mid Level",
-      "location": "Phoenix Campus (Main)",
-      "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Phoenix-Campus-Main/Application-Support-Engineer---Mid-Level_R0123181",
-      "ats": "workday",
-      "posted_at": "Posted Today",
-      "category": "full-time",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-12-22T22:36:09.362318+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:usaa:/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst-I---Stress-Testing-and-Scenario-Design_R0123236",
-      "company": "USAA",
-      "title": "Quantitative Risk Analyst I – Stress Testing and Scenario Design",
-      "location": "3 Locations",
-      "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst-I---Stress-Testing-and-Scenario-Design_R0123236",
-      "ats": "workday",
-      "posted_at": "Posted Yesterday",
-      "category": "full-time",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-12-22T22:36:09.362318+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -16301,13 +16285,13 @@
       "location": "Mississauga, Canada – Meadowvale Office (HQ)",
       "url": "https://soti.wd3.myworkdayjobs.com/en-US/Careers/job/Mississauga-Canada--Meadowvale-Office-HQ/Data-Scientist--Aerospace-_R10819-1",
       "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-22T10:33:34.534974+00:00",
-      "last_seen": "2026-12-31T12:33:40.548139+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -20692,7 +20676,7 @@
         "swe"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -20709,7 +20693,7 @@
         "swe"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -20726,7 +20710,7 @@
         "swe"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -20743,7 +20727,7 @@
         "swe"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -20760,7 +20744,7 @@
         "swe"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -21036,35 +21020,19 @@
       "active": true
     },
     {
-      "uid": "workday:lowes:/job/Lowes-Charlotte-Technology-Hub-3505/Software-Engineer--IAM-AI_JR-02733539-1",
-      "company": "Lowe's",
-      "title": "Software Engineer, IAM AI",
-      "location": "Lowe's Charlotte Technology Hub 3505",
-      "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Software-Engineer--IAM-AI_JR-02733539-1",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-31T12:33:40.548139+00:00",
-      "active": true
-    },
-    {
       "uid": "workday:ncr:/job/DAYTON-OH-USA/Data-Center-Engineer_R0159239",
       "company": "NCR",
       "title": "Data Center Engineer",
       "location": "DAYTON, OH, USA",
       "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/DAYTON-OH-USA/Data-Center-Engineer_R0159239",
       "ats": "workday",
-      "posted_at": "Posted 3 Days Ago",
+      "posted_at": "Posted 10 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -21074,13 +21042,13 @@
       "location": "IRVING, TX, USA",
       "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/IRVING-TX-USA/Software-Quality-Engineer_R0158765",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -21090,13 +21058,13 @@
       "location": "BELGRADE, SRB",
       "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_non_us/job/BELGRADE-SRB/Hyperautomation-Engineer-I_R0159581",
       "ats": "workday",
-      "posted_at": "Posted 4 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -21106,13 +21074,13 @@
       "location": "BELGRADE, SRB",
       "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_non_us/job/BELGRADE-SRB/Platform-Operations-Engineer-II---Platform-Management_R0159377",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -21122,13 +21090,13 @@
       "location": "BELGRADE, SRB",
       "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_non_us/job/BELGRADE-SRB/Level-2-Support-Engineer---French-Speaker_R0157692-2",
       "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -21138,13 +21106,13 @@
       "location": "Phoenix Campus (Main)",
       "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Phoenix-Campus-Main/Infrastructure-Support-Engineer--Intermediate-Level_R0123184",
       "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -21154,45 +21122,13 @@
       "location": "Phoenix Campus (Main)",
       "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Phoenix-Campus-Main/Infrastructure-Engineer-I_R0123183-1",
       "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:usaa:/job/San-Antonio-Home-Office-I/Data-Engineer---Intermediate_R0123027",
-      "company": "USAA",
-      "title": "Data Engineer - Intermediate",
-      "location": "3 Locations",
-      "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Engineer---Intermediate_R0123027",
-      "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:usaa:/job/San-Antonio-Home-Office-I/Data-Engineer---Mid-Level_R0123025",
-      "company": "USAA",
-      "title": "Data Engineer - Mid Level",
-      "location": "3 Locations",
-      "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Engineer---Mid-Level_R0123025",
-      "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-12-19T22:26:32.194163+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -21418,14 +21354,14 @@
       "location": "Remote - Austin Metro",
       "url": "https://dimensional.wd5.myworkdayjobs.com/en-US/DFA_Careers/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
         "quant"
       ],
       "first_seen": "2026-12-19T11:12:07.797842+00:00",
-      "last_seen": "2026-12-29T22:30:41.719676+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -23882,14 +23818,14 @@
       "location": "New York City, NY – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers/job/New-York-City-NY--US/Associate---Investment-Banking--Infrastructure_15020",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-18T21:14:37.100750+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -23899,14 +23835,14 @@
       "location": "New York City, NY – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers/job/New-York-City-NY--US/Equity-Research-Analyst--Software_15012",
       "ats": "workday",
-      "posted_at": "Posted 18 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "full-time",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-18T21:14:37.100750+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -23916,14 +23852,14 @@
       "location": "New York City, NY – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Financial-Sponsors-Advisory---FSA--_15016",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-18T21:14:37.100750+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -28491,7 +28427,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-28T00:23:43.975085+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -29606,13 +29542,13 @@
       "location": "India - Bangalore",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -29622,13 +29558,13 @@
       "location": "United States - San Mateo, CA",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---San-Mateo-CA/Software-Engineer-III---Cloud-Platform_JR_15560",
       "ats": "workday",
-      "posted_at": "Posted 12 Days Ago",
+      "posted_at": "Posted 19 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -29638,13 +29574,13 @@
       "location": "India - Bangalore",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/India---Bangalore/Software-Engineer-III--Java--backend--Microservices-_JR_15471",
       "ats": "workday",
-      "posted_at": "Posted 14 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -29654,13 +29590,13 @@
       "location": "India - Bangalore",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/India---Bangalore/Software-Engineer-III---Java--Microservices--Agentic-AI_JR_15493-1",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -29670,13 +29606,13 @@
       "location": "India - Bangalore",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/India---Bangalore/Release-Compliance-Intern_JR_15564",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 9 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -29686,13 +29622,13 @@
       "location": "United States - San Mateo, CA",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---San-Mateo-CA/Software-Engineer---Cloud-Data-Platform_JR_15529",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -29702,13 +29638,13 @@
       "location": "United States - San Mateo, CA",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---San-Mateo-CA/Software-Engineer-III---Cloud-Data-Platform_JR_15530",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -29718,13 +29654,13 @@
       "location": "Canada - Toronto",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/Canada---Toronto/Site-Reliability-Engineer-III--Application_JR_15483-1",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -29734,13 +29670,13 @@
       "location": "India - Bangalore",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/India---Bangalore/Java-Developer---Japanese-speaking_JR_15466",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -29750,13 +29686,13 @@
       "location": "Krakow Office, Poland",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/Krakow-Office-Poland/Site-Reliability-Engineer-III_JR_15018",
       "ats": "workday",
-      "posted_at": "Posted 24 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-17T20:58:11.411325+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -32096,14 +32032,14 @@
       "location": "Brighton",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Brighton/Gas-Installation-Engineer_R0093430",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-17T03:49:46.521549+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -32113,14 +32049,14 @@
       "location": "Windsor",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Windsor/Air-Source-Heat-Pump-Engineer---Service---Repair_R0085418-1",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-17T03:49:46.521549+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -32130,14 +32066,14 @@
       "location": "East Riding of Yorkshire",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/East-Riding-of-Yorkshire/Engineering-Coordinator---Military-and-Athlete-Placement_R0092863",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "internship",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-17T03:49:46.521549+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -32147,14 +32083,14 @@
       "location": "Windsor",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Windsor/Software-Engineer_R0083273-1",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-17T03:49:46.521549+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -32164,14 +32100,14 @@
       "location": "Leicester",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Leicester/PHJ---Service-and-Repair-Engineer--Domestic-_R0092566",
       "ats": "workday",
-      "posted_at": "Posted 21 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-17T03:49:46.521549+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -32181,14 +32117,14 @@
       "location": "Manchester",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Manchester/Gas-Service-and-Repair-Engineer---Wigan_R0092052",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-12-17T03:49:46.521549+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -47152,7 +47088,7 @@
         "swe"
       ],
       "first_seen": "2026-12-12T23:34:17.689625+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -47169,7 +47105,7 @@
         "swe"
       ],
       "first_seen": "2026-12-12T23:34:17.689625+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -47186,7 +47122,7 @@
         "swe"
       ],
       "first_seen": "2026-12-12T23:34:17.689625+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -62538,6 +62474,23 @@
       "active": true
     },
     {
+      "uid": "workday:jlp:/job/Bracknell/Productivity-Engineer_R-218211",
+      "company": "John Lewis Partnership",
+      "title": "Productivity Engineer",
+      "location": "Bracknell",
+      "url": "https://jlp.wd3.myworkdayjobs.com/en-US/JLPjobs_careers/job/Bracknell/Productivity-Engineer_R-218211",
+      "ats": "workday",
+      "posted_at": "Posted Yesterday",
+      "category": "full-time",
+      "tags": [
+        "swe",
+        "uk"
+      ],
+      "first_seen": "2026-12-08T07:46:28.067843+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
+      "active": true
+    },
+    {
       "uid": "smartrecruiters:deliveryhero:744000165901939",
       "company": "Delivery Hero",
       "title": "Intern, FBS (O2C Processes)",
@@ -63073,13 +63026,13 @@
       "location": "Lowe's Charlotte Technology Hub 3505",
       "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Software-Engineer_JR-02710790",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted Yesterday",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-12-08T07:46:28.067843+00:00",
-      "last_seen": "2026-12-31T12:33:40.548139+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -73384,14 +73337,14 @@
       "location": "Chicago, IL – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/Chicago-IL--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---Chicago-Technology---Services_14970",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -73401,14 +73354,14 @@
       "location": "Richmond, VA – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/Richmond-VA--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---Richmond-Healthcare_14979",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -73418,14 +73371,14 @@
       "location": "New York City, NY – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Structured-Products-Origination_14977",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -73435,14 +73388,14 @@
       "location": "New York City, NY – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Private-Capital-Solutions_14975",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -73452,14 +73405,14 @@
       "location": "New York City, NY – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Leveraged-Finance---Debt-Advisory_14978",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -73469,14 +73422,14 @@
       "location": "New York City, NY – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Generalist-Program_14974",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -73486,14 +73439,14 @@
       "location": "New York City, NY – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Equity-Capital-Markets_14972",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -73503,14 +73456,14 @@
       "location": "New York City, NY – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Capital-Structure-Advisory-Group--Restructuring-_14976-1",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -73520,14 +73473,14 @@
       "location": "Boston, MA – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/Boston-MA--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---Boston-Technology_14969",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -73537,14 +73490,14 @@
       "location": "Atlanta, GA – U.S.",
       "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/Atlanta-GA--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---Atlanta-Business-Services_14968",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "internship",
       "tags": [
         "bank",
         "asset-mgmt"
       ],
       "first_seen": "2026-12-03T02:46:52.353141+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -80449,7 +80402,7 @@
         "swe"
       ],
       "first_seen": "2026-12-01T06:15:36.787660+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -95398,14 +95351,14 @@
       "location": "Wiltshire",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Wiltshire/Gas-Service-and-Repair-Engineer_R0092063-1",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-11-26T20:19:17.112460+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -100703,13 +100656,13 @@
       "location": "United States - San Mateo, CA",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---San-Mateo-CA/Software-Engineer-III---Cloud-Platform_JR_15501",
       "ats": "workday",
-      "posted_at": "Posted 20 Days Ago",
+      "posted_at": "Posted 27 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-26T02:21:27.361382+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -104306,13 +104259,13 @@
       "location": "United States - San Mateo, CA",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---San-Mateo-CA/Software-Development-Engineer-in-Test_JR_15487",
       "ats": "workday",
-      "posted_at": "Posted 30 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-25T19:28:33.876852+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -104402,13 +104355,13 @@
       "location": "Plano Legacy",
       "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Plano-Legacy/Infrastructure-Engineer-II_R0122825",
       "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-11-25T19:28:33.876852+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -104418,13 +104371,13 @@
       "location": "Plano Legacy",
       "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Plano-Legacy/Software-Engineer-I_R0122824",
       "ats": "workday",
-      "posted_at": "Posted 27 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-11-25T19:28:33.876852+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -106311,13 +106264,13 @@
       "location": "India - Bangalore",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/India---Bangalore/Software-Engineer-II--AWS--Kubernetes-_JR_15258-1",
       "ats": "workday",
-      "posted_at": "Posted 15 Days Ago",
+      "posted_at": "Posted 22 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-25T09:23:33.575773+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -106327,13 +106280,13 @@
       "location": "Malaysia - Kuala Lumpur",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/Malaysia---Kuala-Lumpur/Cloud-Platform-Support-Engineer-II--English--Japanese-speaking-_JR_15489",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-25T09:23:33.575773+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -135301,13 +135254,13 @@
       "location": "ATLANTA, GA, USA",
       "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/ATLANTA-GA-USA/Information-Security-Engineer_R0159248",
       "ats": "workday",
-      "posted_at": "Posted 16 Days Ago",
+      "posted_at": "Posted 29 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-19T18:43:28.290471+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -136544,7 +136497,7 @@
         "swe"
       ],
       "first_seen": "2026-11-19T09:39:26.502598+00:00",
-      "last_seen": "2026-12-31T12:33:40.548139+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -138479,7 +138432,7 @@
         "swe"
       ],
       "first_seen": "2026-11-19T01:55:41.895469+00:00",
-      "last_seen": "2026-12-31T12:33:40.548139+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -142121,7 +142074,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-11-18T11:59:17.977791+00:00",
-      "last_seen": "2026-12-29T08:42:50.229904+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -144630,13 +144583,13 @@
       "location": "India - Bangalore",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 30 Days Ago",
       "category": "internship",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-18T11:59:17.977791+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -144784,7 +144737,7 @@
         "swe"
       ],
       "first_seen": "2026-11-18T03:18:40.521319+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -145866,7 +145819,7 @@
         "quant"
       ],
       "first_seen": "2026-11-17T21:58:28.567882+00:00",
-      "last_seen": "2026-12-29T22:30:41.719676+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -152095,7 +152048,7 @@
         "swe"
       ],
       "first_seen": "2026-11-17T04:39:18.172531+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -160960,7 +160913,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-11-13T22:16:35.467080+00:00",
-      "last_seen": "2026-12-28T00:23:43.975085+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -168449,13 +168402,13 @@
       "location": "United States - Bedford, MA",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---Bedford-MA/Software-Engineer-II_JR_15406",
       "ats": "workday",
-      "posted_at": "Posted 10 Days Ago",
+      "posted_at": "Posted 17 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-12T20:11:27.039892+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -171397,7 +171350,7 @@
       "uid": "rippling:rippling:35f68af6-df23-45f0-a2cf-8a609a972c5c",
       "company": "Rippling",
       "title": "Security Engineer II- Infrastructure",
-      "location": "Seattle, WA",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/35f68af6-df23-45f0-a2cf-8a609a972c5c",
       "ats": "rippling",
       "posted_at": null,
@@ -174507,7 +174460,7 @@
         "swe"
       ],
       "first_seen": "2026-11-11T16:44:23.995023+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -180562,7 +180515,7 @@
         "swe"
       ],
       "first_seen": "2026-11-10T15:54:47.212766+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -184142,7 +184095,7 @@
         "europe"
       ],
       "first_seen": "2026-11-09T17:01:03.323661+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -191605,7 +191558,7 @@
         "swe"
       ],
       "first_seen": "2026-11-06T17:35:13.889281+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -195805,22 +195758,6 @@
       "active": true
     },
     {
-      "uid": "workday:ncr:/job/ATLANTA-GA-USA/AI-Engineer_R0158787",
-      "company": "NCR",
-      "title": "AI Engineer",
-      "location": "ATLANTA, GA, USA",
-      "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/ATLANTA-GA-USA/AI-Engineer_R0158787",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-05T22:26:07.779751+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
-      "active": true
-    },
-    {
       "uid": "greenhouse:ManGroup:4978867101",
       "company": "Man Group",
       "title": "Technology Graduate Programme – Software Engineer (C#/.Net)",
@@ -199371,7 +199308,7 @@
         "swe"
       ],
       "first_seen": "2026-11-05T01:20:29.751230+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -200753,14 +200690,14 @@
       "location": "Shrewsbury",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Shrewsbury/Gas-Service-and-Repair-Engineer_R0086004",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-11-04T20:59:58.645968+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -202668,13 +202605,13 @@
       "location": "United States - Exton, PA",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---Exton-PA/Software-Engineer_JR_15376-1",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-11-04T20:59:58.645968+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -202690,7 +202627,7 @@
         "swe"
       ],
       "first_seen": "2026-11-04T20:59:58.645968+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -204413,7 +204350,7 @@
         "swe"
       ],
       "first_seen": "2026-11-04T14:56:15.690358+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -205555,7 +205492,7 @@
         "quant"
       ],
       "first_seen": "2026-11-04T00:15:30.217337+00:00",
-      "last_seen": "2026-12-29T22:30:41.719676+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -210136,7 +210073,7 @@
         "swe"
       ],
       "first_seen": "2026-11-03T12:10:11.822220+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -212201,22 +212138,6 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Software-Engineering-SMTS_JR365866",
       "ats": "workday",
       "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-11-02T23:43:39.110149+00:00",
-      "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
-      "uid": "amazon:10594846",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Infrastructure Security",
-      "location": "Minneapolis, Minnesota, USA",
-      "url": "https://www.amazon.jobs/en/jobs/10594846/software-development-engineer-infrastructure-security",
-      "ats": "amazon",
-      "posted_at": "2026-11-02",
       "category": "full-time",
       "tags": [
         "swe"
@@ -221108,7 +221029,7 @@
         "swe"
       ],
       "first_seen": "2026-10-30T16:04:51.221953+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -223495,22 +223416,6 @@
       ],
       "first_seen": "2026-10-29T23:26:00.947476+00:00",
       "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:usaa:/job/San-Antonio-Home-Office-I/AI-Ops-Research-Engineer-Mid--Level_R0121945",
-      "company": "USAA",
-      "title": "AI Ops Research Engineer-Mid -Level",
-      "location": "San Antonio Home Office I",
-      "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/AI-Ops-Research-Engineer-Mid--Level_R0121945",
-      "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-10-29T23:26:00.947476+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
       "active": true
     },
     {
@@ -229848,14 +229753,14 @@
       "location": "Derby",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Derby/Gas-Installation-Engineer_R0090403-1",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -229865,14 +229770,14 @@
       "location": "Croydon",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Croydon/Gas-Installation-Engineer_R0091313",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -229882,14 +229787,14 @@
       "location": "Croydon",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Croydon/Gas-Service-and-Repair-Engineer_R0088628",
       "ats": "workday",
-      "posted_at": "Posted 19 Days Ago",
+      "posted_at": "Posted 21 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -229899,14 +229804,14 @@
       "location": "Leicester",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Leicester/Service-and-Repair-Engineer_R0083409",
       "ats": "workday",
-      "posted_at": "Posted 21 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -229916,14 +229821,14 @@
       "location": "Birmingham",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Birmingham/Gas-Service-and-Repair-Engineer_R0088173",
       "ats": "workday",
-      "posted_at": "Posted 23 Days Ago",
+      "posted_at": "Posted 25 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -229933,14 +229838,14 @@
       "location": "Wolverhampton",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Wolverhampton/Gas-Service-and-Repair-Engineer_R0090412",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 24 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -229957,7 +229862,7 @@
         "europe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -229967,14 +229872,14 @@
       "location": "Cheltenham",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Cheltenham/Service-and-Repair-Engineer_R0084823",
       "ats": "workday",
-      "posted_at": "Posted 21 Days Ago",
+      "posted_at": "Posted 23 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -229991,7 +229896,7 @@
         "europe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -230008,7 +229913,7 @@
         "europe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -230061,7 +229966,7 @@
         "swe"
       ],
       "first_seen": "2026-10-28T15:35:36.986736+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -237506,22 +237411,6 @@
       ],
       "first_seen": "2026-10-27T02:14:07.910965+00:00",
       "last_seen": "2027-01-01T01:28:40.095921+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:mfs:/job/Boston/Equity-Research-Analyst---REITs_MFS-231999",
-      "company": "MFS Investment Management",
-      "title": "Equity Research Analyst - REITs",
-      "location": "Boston",
-      "url": "https://mfs.wd1.myworkdayjobs.com/en-US/MFS-Careers/job/Boston/Equity-Research-Analyst---REITs_MFS-231999",
-      "ats": "workday",
-      "posted_at": null,
-      "category": "full-time",
-      "tags": [
-        "asset-mgmt"
-      ],
-      "first_seen": "2026-10-26T23:26:14.748659+00:00",
-      "last_seen": "2026-12-28T00:23:43.975085+00:00",
       "active": true
     },
     {
@@ -247542,7 +247431,7 @@
         "swe"
       ],
       "first_seen": "2026-10-23T07:46:06.639789+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -249394,22 +249283,6 @@
       ],
       "first_seen": "2026-10-22T20:39:19.816833+00:00",
       "last_seen": "2026-12-17T03:49:46.521549+00:00",
-      "active": true
-    },
-    {
-      "uid": "workday:usaa:/job/San-Antonio-Home-Office-I/Software-Engineer---Mid-level_R0121056",
-      "company": "USAA",
-      "title": "Software Engineer - Mid level",
-      "location": "2 Locations",
-      "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Software-Engineer---Mid-level_R0121056",
-      "ats": "workday",
-      "posted_at": "Posted 6 Days Ago",
-      "category": "full-time",
-      "tags": [
-        "fintech"
-      ],
-      "first_seen": "2026-10-22T20:39:19.816833+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
       "active": true
     },
     {
@@ -265319,7 +265192,7 @@
         "swe"
       ],
       "first_seen": "2026-10-19T17:04:10.375074+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -267720,7 +267593,7 @@
       "uid": "rippling:rippling:86e4b180-a27e-4b86-bc80-6b7cefa2e1c9",
       "company": "Rippling",
       "title": "Software Engineer II, Backend - HR Product",
-      "location": "San Francisco, CA",
+      "location": "Seattle, WA",
       "url": "https://ats.rippling.com/rippling/jobs/86e4b180-a27e-4b86-bc80-6b7cefa2e1c9",
       "ats": "rippling",
       "posted_at": null,
@@ -270907,7 +270780,7 @@
       "location": "Canada",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7791815003",
       "ats": "greenhouse",
-      "posted_at": "2027-01-01T12:01:30-05:00",
+      "posted_at": "2027-01-01T16:46:25-05:00",
       "category": "full-time",
       "tags": [
         "swe"
@@ -275512,7 +275385,7 @@
         "swe"
       ],
       "first_seen": "2026-10-15T11:47:24.357669+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -279983,13 +279856,13 @@
       "location": "India - Bangalore",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/India---Bangalore/Site-Reliability-Engineer-III--Kubernetes-Platform-_JR_15060",
       "ats": "workday",
-      "posted_at": "Posted 28 Days Ago",
+      "posted_at": "Posted 30+ Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-10-14T05:35:50.372452+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -283165,7 +283038,7 @@
         "swe"
       ],
       "first_seen": "2026-10-13T16:33:42.291434+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -286294,13 +286167,13 @@
       "location": "2 Locations",
       "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Mid-Level-Infrastructure-Engineer---Database-Administrator_R0119934",
       "ats": "workday",
-      "posted_at": "Posted 5 Days Ago",
+      "posted_at": "Posted 4 Days Ago",
       "category": "full-time",
       "tags": [
         "fintech"
       ],
       "first_seen": "2026-10-12T19:33:20.038416+00:00",
-      "last_seen": "2026-12-22T22:36:09.362318+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -287362,7 +287235,7 @@
         "swe"
       ],
       "first_seen": "2026-10-12T09:56:54.503580+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -296757,7 +296630,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-07T21:41:16.789453+00:00",
-      "last_seen": "2026-12-28T00:23:43.975085+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -299039,7 +298912,7 @@
         "swe"
       ],
       "first_seen": "2026-10-07T21:41:16.789453+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -299055,7 +298928,7 @@
         "swe"
       ],
       "first_seen": "2026-10-07T21:41:16.789453+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -299065,13 +298938,13 @@
       "location": "WARSAW, POL",
       "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_non_us/job/WARSAW-POL/L2-Support-Engineer_R0158808",
       "ats": "workday",
-      "posted_at": "Posted 2 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-10-07T21:41:16.789453+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -303339,7 +303212,7 @@
         "swe"
       ],
       "first_seen": "2026-10-06T13:44:59.696249+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true
     },
     {
@@ -321260,14 +321133,14 @@
       "location": "Austin",
       "url": "https://dimensional.wd5.myworkdayjobs.com/en-US/DFA_Careers/job/Austin/Researcher--Fixed-Income-_2026-9044",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-29T22:30:41.719676+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -321285,7 +321158,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-29T22:30:41.719676+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -321303,7 +321176,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-29T22:30:41.719676+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -321314,14 +321187,14 @@
       "location": "Austin",
       "url": "https://dimensional.wd5.myworkdayjobs.com/en-US/DFA_Careers/job/Austin/Researcher_2026-8957",
       "ats": "workday",
-      "posted_at": "Posted 13 Days Ago",
+      "posted_at": "Posted 16 Days Ago",
       "category": "full-time",
       "tags": [
         "asset-mgmt",
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-29T22:30:41.719676+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -321339,7 +321212,7 @@
         "quant"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-29T22:30:41.719676+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -336672,7 +336545,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -336690,7 +336563,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -336708,7 +336581,7 @@
         "asset-mgmt"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-29T16:51:52.942851+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -338750,14 +338623,14 @@
       "location": "Flexible",
       "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Flexible/Trainee-Kitchen-Appliance-Engineer_R0088945",
       "ats": "workday",
-      "posted_at": "Posted 9 Days Ago",
+      "posted_at": "Posted 11 Days Ago",
       "category": "full-time",
       "tags": [
         "commodities",
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -338775,7 +338648,7 @@
         "europe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -358399,24 +358272,6 @@
       "backfill": true
     },
     {
-      "uid": "workday:bostondynamics:/job/Waltham-Office-POST/Research-Scientist--Spatial-AI---Perception_R2871",
-      "company": "Boston Dynamics",
-      "title": "Atlas Research Engineer, SLAM & Spatial AI",
-      "location": "Waltham Office (POST)",
-      "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Research-Scientist--Spatial-AI---Perception_R2871",
-      "ats": "workday",
-      "posted_at": null,
-      "category": "full-time",
-      "tags": [
-        "ai",
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
       "uid": "workday:bostondynamics:/job/Waltham-MA/Atlas-ML-Software-Engineer---Large-Scale-Behavior-Cloning_R3020",
       "company": "Boston Dynamics",
       "title": "Atlas ML Software Engineer - Large Scale Behavior Cloning",
@@ -358430,7 +358285,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-31T04:12:53.949190+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -470259,7 +470114,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -470270,13 +470125,13 @@
       "location": "2 Locations",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/Canada---Toronto/Software-Engineer-II_JR_15217",
       "ats": "workday",
-      "posted_at": "Posted 8 Days Ago",
+      "posted_at": "Posted 15 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -470287,13 +470142,13 @@
       "location": "2 Locations",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/Canada---Toronto/SBT-Content-Software-Engineer-II_JR_14933",
       "ats": "workday",
-      "posted_at": "Posted 22 Days Ago",
+      "posted_at": "Posted 29 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -470310,7 +470165,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -470327,7 +470182,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -470344,7 +470199,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -470361,7 +470216,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -470378,7 +470233,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -470395,7 +470250,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-25T16:03:57.463458+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -471449,7 +471304,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -471466,7 +471321,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -471483,7 +471338,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -471500,7 +471355,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -471517,7 +471372,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -471528,30 +471383,13 @@
       "location": "BELGRADE, SRB",
       "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_non_us/job/BELGRADE-SRB/Level-2-Support-Engineer--French-English-_R0158010-2",
       "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
+      "posted_at": "Posted 8 Days Ago",
       "category": "full-time",
       "tags": [
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
-      "active": true,
-      "backfill": true
-    },
-    {
-      "uid": "workday:ncr:/job/BELGRADE-SRB/Procurement-Professional--Indirect---IT---Software_R0156126",
-      "company": "NCR",
-      "title": "Procurement Professional, Indirect – IT & Software",
-      "location": "BELGRADE, SRB",
-      "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_non_us/job/BELGRADE-SRB/Procurement-Professional--Indirect---IT---Software_R0156126",
-      "ats": "workday",
-      "posted_at": "Posted 30+ Days Ago",
-      "category": "full-time",
-      "tags": [
-        "swe"
-      ],
-      "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-19T22:26:32.194163+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -473098,7 +472936,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-31T12:33:40.548139+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -473115,7 +472953,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-31T12:33:40.548139+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
@@ -473132,7 +472970,7 @@
         "swe"
       ],
       "first_seen": "2026-10-04T22:31:38.852569+00:00",
-      "last_seen": "2026-12-31T12:33:40.548139+00:00",
+      "last_seen": "2027-01-01T22:32:18.964744+00:00",
       "active": true,
       "backfill": true
     },
